@@ -48,13 +48,13 @@ node --check sw.js
 - GitHub Actions 已於 2026-12-13 完成一次真實 Gemini 生成：三種難度教材與 MP3 均已產生並提交到 Repository。可查看[成功的執行紀錄](https://github.com/maz313331/daily15-english/actions/runs/49111552866)及[教材提交](https://github.com/maz313331/daily15-english/commit/2ef6b959f07b7d97134b5a33d3a41cf3de92f647)。
 - `GEMINI_API_KEY` 已在 GitHub Actions 執行期使用。手動強制重新生成會再次呼叫 Gemini 並使用額度。
 - Telegram 通知尚未設定；它是選配。啟用成功通知需 `TELEGRAM_BOT_TOKEN` 與 `TELEGRAM_CHAT_ID`，管理員失敗告警另需 `TELEGRAM_ADMIN_CHAT_ID`。
-- PWA 尚未部署到 GitHub Pages；截至 2026-12-13，預定網址 <https://maz313331.github.io/daily15-english/> 回應 404。AI 批改與跨裝置雲端同步也尚未完成。
+- PWA 尚未部署到 GitHub Pages；Repository 目前為 Private，現有方案不允許直接啟用 Pages。已選擇「改為 Public 並使用 GitHub Pages」，但可見度仍待 Repository 管理者手動變更。AI 批改與跨裝置雲端同步也尚未完成。
 
 ## 建議下一步
 
-1. 在 GitHub Repository 開啟 **Settings → Pages**，選擇 **Deploy from a branch**、`main`、`/(root)` 並儲存。
-2. 等待部署完成後，開啟 <https://maz313331.github.io/daily15-english/>，確認首頁、三種難度教材與音檔均可載入。
-3. 網站可用後，再於 Android Chrome 或 iPhone Safari 加入主畫面；先在線上開啟各教材，再測試離線啟動與朗讀。
-4. 若需要通知，再設定 Telegram Secrets；跨裝置同步則留待確認服務商、費用與隱私需求後另行規劃。
+1. 先檢查 Repository 內容與 Git 歷史，確認沒有要保留私密的資料或曾提交的憑證。改成 Public 後，程式碼、教材、音檔及整段 Git 歷史都會公開；GitHub Actions Secrets 本身不會因此顯示。
+2. 在 **Settings → General → Danger Zone → Change repository visibility** 將 Repository 改為 Public。
+3. 再到 **Settings → Pages**，選擇 **Deploy from a branch**、`main`、`/(root)` 並儲存。
+4. 等待部署完成，開啟 <https://maz313331.github.io/daily15-english/>，確認首頁、三種難度教材與音檔均可載入；之後再於 Android Chrome 或 iPhone Safari 測試安裝與離線啟動。
 
 本機伺服器仍可不設定任何 API Key 使用。GitHub Actions 的教材生成 Secret 與前端個人 AI 教練使用的 Key 是不同用途；目前 AI 批改尚未完成。

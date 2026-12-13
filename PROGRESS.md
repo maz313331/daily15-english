@@ -63,10 +63,11 @@
 - 加入明確詞彙數提示；schema 驗證失敗時回傳錯誤摘要並要求原模型修正一次，再試備援模型。Gemini mock 測試 6 項、Telegram mock 測試 3 項，共 9 項通過
 - 第三次 Actions run [49111552866](https://github.com/maz313331/daily15-english/actions/runs/49111552866) 使用修正後版本成功；教材生成及提交步驟皆通過
 - 自動提交 [2ef6b959](https://github.com/maz313331/daily15-english/commit/2ef6b959f07b7d97134b5a33d3a41cf3de92f647)，包含 2026-12-13 basic／intermediate／advanced 三版 JSON、三個 MP3、索引與來源歷史更新
-- GitHub Pages 網址目前回應 404，Repository 目前只有每日教材 workflow，尚未設定 PWA 網站部署；Telegram 仍未設定
+- GitHub Pages 尚未部署：Repository 是 Private，現有 GitHub 方案要求升級或將 Repository 改為 Public；使用者已選擇改為 Public，但可見度變更尚待管理者操作。Telegram 仍未設定
 
 ### 後續建議順序
-- 在 Repository Settings → Pages 設定 `main` 分支、`/(root)` 部署，讓 PWA 可透過 HTTPS 公開使用
+- 檢查 Repository 與 Git 歷史沒有私密資料或憑證後，在 Settings → General → Danger Zone 將 Repository 改為 Public；這會公開程式碼、教材、音檔及提交歷史，GitHub Actions Secrets 本身不會公開
+- 改為 Public 後，在 Settings → Pages 設定 `main` 分支、`/(root)` 部署
 - 網站上線後，確認首頁、三種難度教材與 MP3 均可載入，再於 Android／iPhone 測試安裝及離線啟動
 - 若需要每日 Telegram 通知，再設定 `TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`；失敗告警另需 `TELEGRAM_ADMIN_CHAT_ID`，目前通知仍為選配
 - 已將不同電腦／手機登入同步進度列入 `SPEC.MD` 後續階段，並比較 Supabase、Firebase、Appwrite、自建後端、GitHub 與 JSON 備份；Supabase 暫列首選候選，尚未申請、建立專案或上傳資料
