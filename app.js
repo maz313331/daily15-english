@@ -603,11 +603,13 @@ async function startPlacementTest() {
       validatePlacementQuestions(questions);
       state.placementQuestions = questions;
     }
+    if (state.placement?.timeoutId) clearTimeout(state.placement.timeoutId);
     state.placement = {
       asked: new Set(),
       responses: [],
       currentDifficulty: 1,
       timeoutId: null,
+      feedbackPending: false,
     };
     $("#placementQuestionView").hidden = false;
     $("#placementResultView").hidden = true;
@@ -651,7 +653,9 @@ function renderPlacementQuestion() {
     `第 ${state.placement.responses.length + 1} / ${PLACEMENT_QUESTION_COUNT} 題`;
   $("#placementPassage").textContent = question.passage;
   $("#placementPrompt").textContent = question.question;
-  $("#placementFeedback").textContent = "";
+  const feedback = $("#placementFeedback");
+  feedback.textContent = "";
+  feedback.classList.remove("correct", "incorrect");
   const options = $("#placementOptions");
   options.replaceChildren();
   const shuffledOptions = question.options.map((text, originalIndex) => ({
@@ -668,6 +672,7 @@ function renderPlacementQuestion() {
     button.type = "button";
     button.className = "placement-option";
     button.textContent = text;
+    button.dataset.answerIndex = String(originalIndex);
     button.addEventListener("click", () => answerPlacementQuestion(originalIndex));
     options.append(button);
   });
@@ -675,16 +680,26 @@ function renderPlacementQuestion() {
 
 function answerPlacementQuestion(selectedIndex) {
   const question = state.placement?.currentQuestion;
-  if (!question) return;
+  if (!question || state.placement.feedbackPending) return;
+  state.placement.feedbackPending = true;
   const correct = selectedIndex === question.answer_index;
+  const correctAnswer = question.options[question.answer_index];
   state.placement.responses.push({
     level: question.level,
     correct,
   });
   $("#placementOptions").querySelectorAll("button").forEach((button) => {
     button.disabled = true;
+    const optionIndex = Number(button.dataset.answerIndex);
+    if (optionIndex === question.answer_index) button.classList.add("correct");
+    if (optionIndex === selectedIndex && !correct) button.classList.add("incorrect");
   });
-  $("#placementFeedback").textContent = "答案已記錄";
+  const feedback = $("#placementFeedback");
+  feedback.textContent = correct
+    ? `答對了！正確答案：${correctAnswer}`
+    : `答錯了。正確答案是：${correctAnswer}`;
+  feedback.classList.toggle("correct", correct);
+  feedback.classList.toggle("incorrect", !correct);
   state.placement.currentDifficulty = Math.max(
     0,
     Math.min(
@@ -692,7 +707,11 @@ function answerPlacementQuestion(selectedIndex) {
       state.placement.currentDifficulty + (correct ? 1 : -1)
     )
   );
-  state.placement.timeoutId = setTimeout(renderPlacementQuestion, 300);
+  state.placement.timeoutId = setTimeout(() => {
+    if (!state.placement || !$("#placementDialog").open) return;
+    state.placement.feedbackPending = false;
+    renderPlacementQuestion();
+  }, 2000);
 }
 
 function determineReadingLevel(responses) {
@@ -726,8 +745,13 @@ function finishPlacementTest() {
 
   $("#levelBadge").textContent = `閱讀估級 ${level}`;
   $("#placementResultLevel").textContent = `你的初步閱讀估級：${level}`;
+  const tierLabel = {
+    basic: "基礎",
+    intermediate: "中級",
+    advanced: "高級",
+  }[tier];
   $("#placementResultSummary").textContent =
-    `答對 ${correctCount} / ${PLACEMENT_QUESTION_COUNT} 題，已建議 ${tier} 閱讀教材。此結果只供閱讀分級參考，非正式 CEFR 檢定。`;
+    `答對 ${correctCount} / ${PLACEMENT_QUESTION_COUNT} 題，已先載入${tierLabel}練習教材。關閉後可隨時從上方切換基礎／中級／高級，不受估級限制。此結果只供閱讀分級參考，非正式 CEFR 檢定。`;
   $("#placementQuestionView").hidden = true;
   $("#placementResultView").hidden = false;
   loadLesson(tier).catch(handleLoadError);

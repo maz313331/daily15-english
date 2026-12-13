@@ -365,6 +365,8 @@ textarea {
 .placement-option.correct { border-color: #22c55e; background: #ecfdf3; }
 .placement-option.incorrect { border-color: #ef4444; background: #fff1f1; }
 .placement-feedback { min-height: 24px; color: var(--muted); }
+.placement-feedback.correct { color: #15803d; font-weight: 700; }
+.placement-feedback.incorrect { color: #b91c1c; font-weight: 700; }
 .placement-result { padding: 22px 0 0; line-height: 1.7; }
 .profile-form { display: grid; gap: 10px; margin-top: 20px; }
 .profile-form label { font-weight: 700; }
