@@ -61,10 +61,13 @@
 - 對照 Google 官方模型生命週期：`gemini-2.0-flash` 已於 2026-06-01 關閉，`gemini-2.5-flash` 已於 2026-12-01 退役；改用仍支援結構化輸出的 `gemini-3.5-flash-lite` 與 `gemini-3.6-flash`
 - 第二次 Actions run（49110953258）已成功收到 Gemini JSON，但 `glossary` 只有 4 筆，未達 15 筆下限，因此未產生教材或提交
 - 加入明確詞彙數提示；schema 驗證失敗時回傳錯誤摘要並要求原模型修正一次，再試備援模型。Gemini mock 測試 6 項、Telegram mock 測試 3 項，共 9 項通過
-- 詞彙修正流程尚未推送或於 Actions 真實驗證；重跑 `force=true` 會再次呼叫 Gemini 並使用額度；Telegram 仍未設定
+- 第三次 Actions run [49111552866](https://github.com/maz313331/daily15-english/actions/runs/49111552866) 使用修正後版本成功；教材生成及提交步驟皆通過
+- 自動提交 [2ef6b959](https://github.com/maz313331/daily15-english/commit/2ef6b959f07b7d97134b5a33d3a41cf3de92f647)，包含 2026-12-13 basic／intermediate／advanced 三版 JSON、三個 MP3、索引與來源歷史更新
+- GitHub Pages 網址目前回應 404，Repository 目前只有每日教材 workflow，尚未設定 PWA 網站部署；Telegram 仍未設定
 
 ### 後續建議順序
-- 重新執行 GitHub Actions（`force=true`）驗證新模型可完成三版教材並提交；確認 Google AI Studio 用量
-- 在實際 Android／iPhone 裝置確認安裝與離線啟動體驗
+- 在 Repository Settings → Pages 設定 `main` 分支、`/(root)` 部署，讓 PWA 可透過 HTTPS 公開使用
+- 網站上線後，確認首頁、三種難度教材與 MP3 均可載入，再於 Android／iPhone 測試安裝及離線啟動
+- 若需要每日 Telegram 通知，再設定 `TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`；失敗告警另需 `TELEGRAM_ADMIN_CHAT_ID`，目前通知仍為選配
 - 已將不同電腦／手機登入同步進度列入 `SPEC.MD` 後續階段，並比較 Supabase、Firebase、Appwrite、自建後端、GitHub 與 JSON 備份；Supabase 暫列首選候選，尚未申請、建立專案或上傳資料
-- Gemini Secret 已由使用者確認設定；Telegram 整體為選配，若啟用，成功群組通知使用 `TELEGRAM_CHAT_ID`，管理員失敗通知使用 `TELEGRAM_ADMIN_CHAT_ID`
+- Gemini 教材生成已由 Actions 真實驗證成功；強制重跑仍會呼叫 Gemini 並使用額度。AI 批改及跨裝置雲端同步尚未完成
