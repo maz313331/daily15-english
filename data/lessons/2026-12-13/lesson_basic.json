@@ -3,50 +3,271 @@
   "date": "2026-12-13",
   "tier": "basic",
   "target_cefr": "A2-B1",
-  "word_count": 226,
-  "source_url": "https://example.com/daily15-sample",
+  "word_count": 146,
+  "source_url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
   "category": "Technology",
-  "title": "A Small Device Helps Students Learn",
-  "audio_url": null,
+  "title": "Download with care: fake mobile apps can cost you dear",
+  "audio_url": "./data/lessons/2026-12-13/audio_basic.mp3",
   "sentences": [
-    {"id": 1, "paragraph_index": 0, "text": "A new study shows that short daily learning sessions can improve memory.", "start_ms": 0, "end_ms": 4200},
-    {"id": 2, "paragraph_index": 0, "text": "The researchers asked students to practice for fifteen minutes each day.", "start_ms": 4200, "end_ms": 7800},
-    {"id": 3, "paragraph_index": 1, "text": "Many students also used audio recordings to hear the sentences again.", "start_ms": 7800, "end_ms": 11200},
-    {"id": 4, "paragraph_index": 1, "text": "Listening and repeating helped them remember difficult words.", "start_ms": 11200, "end_ms": 14800},
-    {"id": 5, "paragraph_index": 2, "text": "Teachers say the best routine is simple and easy to keep.", "start_ms": 14800, "end_ms": 18200},
-    {"id": 6, "paragraph_index": 2, "text": "A little practice every day is more useful than one long study session.", "start_ms": 18200, "end_ms": 22600}
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Imagine your child wants to play a popular game like Roblox on your phone.",
+      "start_ms": 0,
+      "end_ms": 5460
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "You let them download it.",
+      "start_ms": 5460,
+      "end_ms": 7410
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "The icon looks real, but it is actually a trick.",
+      "start_ms": 7410,
+      "end_ms": 11310
+    },
+    {
+      "id": 4,
+      "paragraph_index": 0,
+      "text": "Cybersecurity experts at McAfee found that criminals made thousands of fake apps in a large-scale scam.",
+      "start_ms": 11310,
+      "end_ms": 17550
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "These malicious apps look very similar to famous brands such as Netflix, PayPal, and Roblox.",
+      "start_ms": 17550,
+      "end_ms": 23400
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Fraudsters released up to 25 fake apps every day.",
+      "start_ms": 23400,
+      "end_ms": 26520
+    },
+    {
+      "id": 7,
+      "paragraph_index": 1,
+      "text": "Many of these fake apps targeted children because kids easily trust familiar pictures and logos.",
+      "start_ms": 26520,
+      "end_ms": 32370
+    },
+    {
+      "id": 8,
+      "paragraph_index": 1,
+      "text": "In total, people downloaded them on 500,000 devices around the world.",
+      "start_ms": 32370,
+      "end_ms": 36270
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Once opened, the fake apps often show many ads or take users to gambling sites.",
+      "start_ms": 36270,
+      "end_ms": 42120
+    },
+    {
+      "id": 10,
+      "paragraph_index": 2,
+      "text": "Some apps ask for credit card details for a fake free trial.",
+      "start_ms": 42120,
+      "end_ms": 46800
+    },
+    {
+      "id": 11,
+      "paragraph_index": 2,
+      "text": "Google has removed these dangerous apps from the Play Store.",
+      "start_ms": 46800,
+      "end_ms": 50700
+    },
+    {
+      "id": 12,
+      "paragraph_index": 2,
+      "text": "Experts advise users to check official websites before downloading financial or gaming apps to stay safe.",
+      "start_ms": 50700,
+      "end_ms": 56940
+    }
   ],
   "glossary": {
-    "study": {"word": "study", "pos": "noun", "ipa": "/ˈstʌdi/", "meaning_zh": "研究"},
-    "memory": {"word": "memory", "pos": "noun", "ipa": "/ˈmeməri/", "meaning_zh": "記憶"},
-    "session": {"word": "session", "pos": "noun", "ipa": "/ˈseʃən/", "meaning_zh": "一段活動時間"},
-    "researcher": {"word": "researcher", "pos": "noun", "ipa": "/rɪˈsɜːrtʃər/", "meaning_zh": "研究人員"},
-    "student": {"word": "student", "pos": "noun", "ipa": "/ˈstuːdnt/", "meaning_zh": "學生"},
-    "practice": {"word": "practice", "pos": "verb", "ipa": "/ˈpræktɪs/", "meaning_zh": "練習"},
-    "recording": {"word": "recording", "pos": "noun", "ipa": "/rɪˈkɔːrdɪŋ/", "meaning_zh": "錄音"},
-    "difficult": {"word": "difficult", "pos": "adjective", "ipa": "/ˈdɪfɪkəlt/", "meaning_zh": "困難的"},
-    "listen": {"word": "listen", "pos": "verb", "ipa": "/ˈlɪsən/", "meaning_zh": "聆聽"},
-    "repeat": {"word": "repeat", "pos": "verb", "ipa": "/rɪˈpiːt/", "meaning_zh": "重複"},
-    "remember": {"word": "remember", "pos": "verb", "ipa": "/rɪˈmembər/", "meaning_zh": "記得"},
-    "teacher": {"word": "teacher", "pos": "noun", "ipa": "/ˈtiːtʃər/", "meaning_zh": "教師"},
-    "routine": {"word": "routine", "pos": "noun", "ipa": "/ruːˈtiːn/", "meaning_zh": "例行做法"},
-    "simple": {"word": "simple", "pos": "adjective", "ipa": "/ˈsɪmpəl/", "meaning_zh": "簡單的"},
-    "useful": {"word": "useful", "pos": "adjective", "ipa": "/ˈjuːsfəl/", "meaning_zh": "有用的"}
+    "fraudster": {
+      "word": "fraudster",
+      "pos": "noun",
+      "ipa": "/ˈfrɔːdstər/",
+      "meaning_zh": "骗子，诈骗者"
+    },
+    "malicious": {
+      "word": "malicious",
+      "pos": "adjective",
+      "ipa": "/məˈlɪʃəs/",
+      "meaning_zh": "恶意的"
+    },
+    "device": {
+      "word": "device",
+      "pos": "noun",
+      "ipa": "/dɪˈvaɪs/",
+      "meaning_zh": "设备，装置"
+    },
+    "legitimate": {
+      "word": "legitimate",
+      "pos": "adjective",
+      "ipa": "/lɪˈdʒɪtəmət/",
+      "meaning_zh": "合法的，正规的"
+    },
+    "brand": {
+      "word": "brand",
+      "pos": "noun",
+      "ipa": "/brænd/",
+      "meaning_zh": "品牌"
+    },
+    "cybersecurity": {
+      "word": "cybersecurity",
+      "pos": "noun",
+      "ipa": "/ˈsaɪbərsɪkjʊrəti/",
+      "meaning_zh": "网络安全"
+    },
+    "campaign": {
+      "word": "campaign",
+      "pos": "noun",
+      "ipa": "/kæmˈpeɪn/",
+      "meaning_zh": "活动，运动"
+    },
+    "dupe": {
+      "word": "dupe",
+      "pos": "verb",
+      "ipa": "/duːp/",
+      "meaning_zh": "欺骗，愚弄"
+    },
+    "icon": {
+      "word": "icon",
+      "pos": "noun",
+      "ipa": "/ˈaɪkɑːn/",
+      "meaning_zh": "图标"
+    },
+    "credit": {
+      "word": "credit",
+      "pos": "noun",
+      "ipa": "/ˈkredɪt/",
+      "meaning_zh": "信用（卡的）"
+    },
+    "gambling": {
+      "word": "gambling",
+      "pos": "noun",
+      "ipa": "/ˈɡæmbəlɪŋ/",
+      "meaning_zh": "赌博"
+    },
+    "suspicious": {
+      "word": "suspicious",
+      "pos": "adjective",
+      "ipa": "/səˈspɪʃəs/",
+      "meaning_zh": "可疑的"
+    },
+    "expert": {
+      "word": "expert",
+      "pos": "noun",
+      "ipa": "/ˈekspɜːrt/",
+      "meaning_zh": "专家"
+    },
+    "stream": {
+      "word": "stream",
+      "pos": "verb",
+      "ipa": "/striːm/",
+      "meaning_zh": "流媒体播放"
+    },
+    "policy": {
+      "word": "policy",
+      "pos": "noun",
+      "ipa": "/ˈpɑːləsi/",
+      "meaning_zh": "政策，方针"
+    }
   },
   "vocabulary": [
-    {"word": "memory", "pos": "noun", "ipa": "/ˈmeməri/", "meaning_zh": "記憶", "example": "Short practice can improve your memory."},
-    {"word": "session", "pos": "noun", "ipa": "/ˈseʃən/", "meaning_zh": "一段活動時間", "example": "Each session lasts fifteen minutes."},
-    {"word": "practice", "pos": "verb", "ipa": "/ˈpræktɪs/", "meaning_zh": "練習", "example": "Students practice English every day."},
-    {"word": "routine", "pos": "noun", "ipa": "/ruːˈtiːn/", "meaning_zh": "例行做法", "example": "A simple routine is easier to keep."},
-    {"word": "difficult", "pos": "adjective", "ipa": "/ˈdɪfɪkəlt/", "meaning_zh": "困難的", "example": "They review difficult words."}
+    {
+      "word": "fraudster",
+      "pos": "noun",
+      "ipa": "/ˈfrɔːdstər/",
+      "meaning_zh": "骗子",
+      "example": "The fraudster tried to steal money using a fake app."
+    },
+    {
+      "word": "malicious",
+      "pos": "adjective",
+      "ipa": "/məˈlɪʃəs/",
+      "meaning_zh": "恶意的",
+      "example": "Do not download malicious software onto your phone."
+    },
+    {
+      "word": "legitimate",
+      "pos": "adjective",
+      "ipa": "/lɪˈdʒɪtəmət/",
+      "meaning_zh": "正规的，合法的",
+      "example": "Always make sure the website is legitimate before you buy."
+    },
+    {
+      "word": "device",
+      "pos": "noun",
+      "ipa": "/dɪˈvaɪs/",
+      "meaning_zh": "设备",
+      "example": "Thousands of devices were infected by the scam."
+    },
+    {
+      "word": "suspicious",
+      "pos": "adjective",
+      "ipa": "/səˈspɪʃəs/",
+      "meaning_zh": "可疑的",
+      "example": "That text message looks very suspicious."
+    }
   ],
-  "key_pattern": {"pattern": "more useful than", "explanation_zh": "用來比較兩者的效用。", "example": "Daily practice is more useful than one long session."},
+  "key_pattern": {
+    "pattern": "Instead of + verb-ing",
+    "explanation_zh": "用来表示“而不是……”或“代替……”，常用于对比两种不同的做法。",
+    "example": "Criminals try to exploit people's trust instead of creating complex malware."
+  },
   "quiz": [
-    {"question": "Why did the students listen to recordings?", "options": ["To remember difficult words", "To find a new device", "To stop studying", "To take a test"], "answer_index": 0},
-    {"question": "What routine do teachers recommend?", "options": ["One long weekly session", "No study at all", "Short daily practice", "Only reading books"], "answer_index": 2}
+    {
+      "question": "What did the fake apps look like?",
+      "options": [
+        "Real games and popular brand apps",
+        "Pictures of animals",
+        "Bank websites only",
+        "Empty screens"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Why were many fake apps aimed at children?",
+      "options": [
+        "Children have a lot of money",
+        "Children easily trust familiar pictures and logos",
+        "Children make the best apps",
+        "Schools asked for them"
+      ],
+      "answer_index": 1
+    }
   ],
   "discussion_prompts": [
-    {"question": "What is one study habit that works for you?", "sample_answer": "I review new words for fifteen minutes every day.", "checklist": ["Use one clear example", "Explain why it helps", "Use the present tense"]},
-    {"question": "Would you prefer a short daily session or a long weekly session?", "sample_answer": "I prefer a short daily session because it is easy to keep.", "checklist": ["State your preference", "Give a reason", "Use a complete sentence"]}
+    {
+      "question": "Have you ever downloaded an app that looked fake or suspicious? What did you do?",
+      "sample_answer": "Once I downloaded a game that asked for too many personal details, so I deleted it immediately and checked my phone settings.",
+      "checklist": [
+        "Mentioned a personal experience",
+        "Used past tense verbs",
+        "Described the action taken"
+      ]
+    },
+    {
+      "question": "How can parents protect children from fake apps on phones?",
+      "sample_answer": "Parents should download apps for their children and only use official app stores like Google Play or Apple App Store.",
+      "checklist": [
+        "Gave practical advice",
+        "Mentioned app stores",
+        "Used modal verbs like should"
+      ]
+    }
   ]
 }

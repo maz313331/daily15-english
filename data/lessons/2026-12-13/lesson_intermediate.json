@@ -3,50 +3,229 @@
   "date": "2026-12-13",
   "tier": "intermediate",
   "target_cefr": "B1+-B2",
-  "word_count": 241,
-  "source_url": "https://example.com/daily15-sample",
+  "word_count": 301,
+  "source_url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
   "category": "Technology",
-  "title": "Why Fifteen-Minute Study Sessions Improve Retention",
-  "audio_url": null,
+  "title": "Download with Care: Fake Mobile Apps Can Cost You Dear",
+  "audio_url": "./data/lessons/2026-12-13/audio_intermediate.mp3",
   "sentences": [
-    {"id": 1, "paragraph_index": 0, "text": "A recent learning study suggests that short, regular sessions can strengthen long-term memory.", "start_ms": 0, "end_ms": 4400},
-    {"id": 2, "paragraph_index": 0, "text": "Instead of studying for several hours once a week, students reviewed material for fifteen minutes each day.", "start_ms": 4400, "end_ms": 9200},
-    {"id": 3, "paragraph_index": 1, "text": "Researchers found that daily repetition made unfamiliar vocabulary easier to recall.", "start_ms": 9200, "end_ms": 13200},
-    {"id": 4, "paragraph_index": 1, "text": "Audio practice also gave learners immediate opportunities to repeat and shadow natural sentences.", "start_ms": 13200, "end_ms": 18000},
-    {"id": 5, "paragraph_index": 2, "text": "The main conclusion is that consistency may matter more than the length of each study period.", "start_ms": 18000, "end_ms": 22400},
-    {"id": 6, "paragraph_index": 2, "text": "A manageable routine is therefore more likely to continue over time.", "start_ms": 22400, "end_ms": 26000}
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Imagine handing your smartphone to your child so they can download a popular game like Roblox, only to discover later that the app redirects them to an online gambling site. Cybersecurity experts at McAfee recently uncovered a massive fraudulent campaign where criminals released up to twenty-five fake mobile applications every single day.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "These malicious apps cleverly mimic well-known brands, including PayPal, Netflix, and various children's games, making them extremely difficult for ordinary users to distinguish from legitimate software. Despite being available through official channels like the Google Play Store, the primary goal of these deceptive programs is to trick users into handing over sensitive financial information or credit card details.",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "During this extensive scam campaign, researchers found that nearly one in five fake applications specifically targeted younger audiences by copying popular games and entertainment platforms. Criminals intentionally exploit people's trust in established corporate logos rather than relying on complex computer viruses. Victims often assume that unexpected subscription pop-ups or advertisements are simply annoying prerequisites before they can access the content they actually wanted.",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Once a user opens one of these rogue applications, they are typically bombarded with intrusive full-screen advertisements. Clicking on these advertisements directs victims toward external websites offering enticing free trials, which ultimately result in unwanted monthly subscription charges and severe financial losses.",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 2,
+      "text": "Fortunately, technology giants and cybersecurity firms are fighting back against these digital threats. Google promptly suspended all the malicious applications identified by McAfee's research team as soon as they were reported.",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "To protect yourself and your family, experts recommend starting at official company websites when searching for sensitive financial tools, rather than browsing app stores blindly. Furthermore, users should remain highly suspicious of impossible offerings, such as Apple Pay apps on Android devices, and immediately report any accidental financial disclosures to their local authorities and banks.",
+      "start_ms": 35000,
+      "end_ms": 42000
+    }
   ],
   "glossary": {
-    "regular": {"word": "regular", "pos": "adjective", "ipa": "/ˈreɡjələr/", "meaning_zh": "規律的"},
-    "strengthen": {"word": "strengthen", "pos": "verb", "ipa": "/ˈstreŋkθən/", "meaning_zh": "加強"},
-    "retention": {"word": "retention", "pos": "noun", "ipa": "/rɪˈtenʃən/", "meaning_zh": "記憶留存"},
-    "instead of": {"word": "instead of", "pos": "phrase", "ipa": "/ɪnˈsted əv/", "meaning_zh": "而不是"},
-    "review": {"word": "review", "pos": "verb", "ipa": "/rɪˈvjuː/", "meaning_zh": "複習"},
-    "material": {"word": "material", "pos": "noun", "ipa": "/məˈtɪriəl/", "meaning_zh": "學習材料"},
-    "repetition": {"word": "repetition", "pos": "noun", "ipa": "/ˌrepəˈtɪʃən/", "meaning_zh": "重複"},
-    "unfamiliar": {"word": "unfamiliar", "pos": "adjective", "ipa": "/ˌʌnfəˈmɪliər/", "meaning_zh": "陌生的"},
-    "recall": {"word": "recall", "pos": "verb", "ipa": "/rɪˈkɔːl/", "meaning_zh": "回想"},
-    "opportunity": {"word": "opportunity", "pos": "noun", "ipa": "/ˌɑːpərˈtuːnəti/", "meaning_zh": "機會"},
-    "shadow": {"word": "shadow", "pos": "verb", "ipa": "/ˈʃædoʊ/", "meaning_zh": "跟讀"},
-    "conclusion": {"word": "conclusion", "pos": "noun", "ipa": "/kənˈkluːʒən/", "meaning_zh": "結論"},
-    "consistency": {"word": "consistency", "pos": "noun", "ipa": "/kənˈsɪstənsi/", "meaning_zh": "持續一致"},
-    "manageable": {"word": "manageable", "pos": "adjective", "ipa": "/ˈmænɪdʒəbəl/", "meaning_zh": "可掌控的"},
-    "therefore": {"word": "therefore", "pos": "adverb", "ipa": "/ˈðerfɔːr/", "meaning_zh": "因此"}
+    "fraudster": {
+      "word": "fraudster",
+      "pos": "noun",
+      "ipa": "/ˈfrɔːdstər/",
+      "meaning_zh": "骗子，诈骗者"
+    },
+    "handset": {
+      "word": "handset",
+      "pos": "noun",
+      "ipa": "/ˈhændset/",
+      "meaning_zh": "手机，手持设备"
+    },
+    "legitimate": {
+      "word": "legitimate",
+      "pos": "adjective",
+      "ipa": "/lɪˈdʒɪtɪmət/",
+      "meaning_zh": "合法的，正规的"
+    },
+    "fraudulent": {
+      "word": "fraudulent",
+      "pos": "adjective",
+      "ipa": "/ˈfrɔːdʒələnt/",
+      "meaning_zh": "欺诈的，虚假的"
+    },
+    "dupe": {
+      "word": "dupe",
+      "pos": "verb",
+      "ipa": "/duːp/",
+      "meaning_zh": "欺骗，哄骗"
+    },
+    "cybersecurity": {
+      "word": "cybersecurity",
+      "pos": "noun",
+      "ipa": "/ˌsaɪbərsɪˈkjʊrəti/",
+      "meaning_zh": "网络安全"
+    },
+    "mimick": {
+      "word": "mimic",
+      "pos": "verb",
+      "ipa": "/ˈmɪmɪk/",
+      "meaning_zh": "模仿，模拟"
+    },
+    "exploit": {
+      "word": "exploit",
+      "pos": "verb",
+      "ipa": "/ɪkˈsplɔɪt/",
+      "meaning_zh": "利用，剥削"
+    },
+    "malicious": {
+      "word": "malicious",
+      "pos": "adjective",
+      "ipa": "/məˈlɪʃəs/",
+      "meaning_zh": "恶意的，有害的"
+    },
+    "distinguish": {
+      "word": "distinguish",
+      "pos": "verb",
+      "ipa": "/dɪˈstɪŋɡwɪʃ/",
+      "meaning_zh": "区别，辨别"
+    },
+    "intrusive": {
+      "word": "intrusive",
+      "pos": "adjective",
+      "ipa": "/ɪnˈtruːsɪv/",
+      "meaning_zh": "侵入的，打扰的"
+    },
+    "enticing": {
+      "word": "enticing",
+      "pos": "adjective",
+      "ipa": "/ɪnˈtaɪsɪŋ/",
+      "meaning_zh": "诱人的，引人入胜的"
+    },
+    "suspend": {
+      "word": "suspend",
+      "pos": "verb",
+      "ipa": "/səˈspend/",
+      "meaning_zh": "暂停，中止"
+    },
+    "prerequisite": {
+      "word": "prerequisite",
+      "pos": "noun",
+      "ipa": "/ˌpriːˈrekwɪzɪt/",
+      "meaning_zh": "先决条件，前提"
+    },
+    "disclosure": {
+      "word": "disclosure",
+      "pos": "noun",
+      "ipa": "/dɪsˈkloʊʒər/",
+      "meaning_zh": "透露，泄露"
+    }
   },
   "vocabulary": [
-    {"word": "retention", "pos": "noun", "ipa": "/rɪˈtenʃən/", "meaning_zh": "記憶留存", "example": "Regular review can improve retention."},
-    {"word": "repetition", "pos": "noun", "ipa": "/ˌrepəˈtɪʃən/", "meaning_zh": "重複", "example": "Repetition makes vocabulary easier to recall."},
-    {"word": "recall", "pos": "verb", "ipa": "/rɪˈkɔːl/", "meaning_zh": "回想", "example": "Students can recall the words more quickly."},
-    {"word": "consistency", "pos": "noun", "ipa": "/kənˈsɪstənsi/", "meaning_zh": "持續一致", "example": "Consistency is more important than intensity."},
-    {"word": "manageable", "pos": "adjective", "ipa": "/ˈmænɪdʒəbəl/", "meaning_zh": "可掌控的", "example": "A manageable task is easier to complete."}
+    {
+      "word": "fraudulent",
+      "pos": "adjective",
+      "ipa": "/ˈfrɔːdʒələnt/",
+      "meaning_zh": "欺诈的",
+      "example": "The fraudulent app was designed to steal user bank details."
+    },
+    {
+      "word": "mimic",
+      "pos": "verb",
+      "ipa": "/ˈmɪmɪk/",
+      "meaning_zh": "模仿",
+      "example": "These fake applications mimic the logos of well-known companies."
+    },
+    {
+      "word": "exploit",
+      "pos": "verb",
+      "ipa": "/ɪkˈsplɔɪt/",
+      "meaning_zh": "利用",
+      "example": "Criminals try to exploit people's trust in established brands."
+    },
+    {
+      "word": "distinguish",
+      "pos": "verb",
+      "ipa": "/dɪˈstɪŋɡwɪʃ/",
+      "meaning_zh": "辨别",
+      "example": "It is hard to distinguish between the real app and the fake one."
+    },
+    {
+      "word": "suspend",
+      "pos": "verb",
+      "ipa": "/səˈspend/",
+      "meaning_zh": "暂停",
+      "example": "Google decided to suspend all the malicious apps from the store."
+    }
   ],
-  "key_pattern": {"pattern": "Instead of X, Y", "explanation_zh": "用來表示以另一種做法取代原本的做法。", "example": "Instead of studying for hours, review for fifteen minutes."},
+  "key_pattern": {
+    "pattern": "rather than",
+    "explanation_zh": "表示“而不是……”，用于连接两个对立的动作或选择，强调舍弃前者而选择后者。",
+    "example": "Criminals rely on stealing brand trust rather than developing complex computer viruses."
+  },
   "quiz": [
-    {"question": "What did the students replace with daily review?", "options": ["Short daily tasks", "Several hours of weekly study", "Recorded conversations", "Online examinations"], "answer_index": 1},
-    {"question": "What conclusion does the study support?", "options": ["Study length is everything", "Consistency may outweigh length", "Vocabulary should never be repeated", "Audio should replace reading"], "answer_index": 1}
+    {
+      "question": "What was the main goal of the fraudulent apps mentioned in the article?",
+      "options": [
+        "To help users play better mobile games",
+        "To trick users into giving away bank details",
+        "To provide free streaming services",
+        "To improve smartphone battery life"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How did Google respond after McAfee identified the malicious applications?",
+      "options": [
+        "They ignored the warnings completely",
+        "They rewarded the developers",
+        "They suspended all the highlighted apps",
+        "They released an official alternative game"
+      ],
+      "answer_index": 2
+    }
   ],
   "discussion_prompts": [
-    {"question": "How could a fifteen-minute routine fit into your schedule?", "sample_answer": "I could review English while eating breakfast.", "checklist": ["Choose a specific time", "Explain the activity", "Use a complete reason"]},
-    {"question": "Which is more important in learning, intensity or consistency?", "sample_answer": "Consistency is more important because it becomes a habit.", "checklist": ["Make a clear claim", "Give evidence or a reason", "Use the target pattern"]}
+    {
+      "question": "Why do you think children are often targeted by app scammers, and how can parents protect them?",
+      "sample_answer": "Children are often targeted because they trust colourful game icons and might not recognize online dangers. Parents can protect them by managing app downloads themselves and avoiding unknown software.",
+      "checklist": [
+        "Mentions children's trusting nature",
+        "Suggests parental supervision for downloads",
+        "Uses clear B1/B2 vocabulary"
+      ]
+    },
+    {
+      "question": "What steps should you take if you suspect an app on your phone is fake?",
+      "sample_answer": "If an app looks suspicious, you should immediately uninstall it, check your bank statements for unauthorized charges, and report the application to the platform provider.",
+      "checklist": [
+        "Recommends immediate uninstallation",
+        "Mentions checking financial records",
+        "Includes reporting the issue"
+      ]
+    }
   ]
 }
