@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+.tmp/
+node_modules/
+dist/
+.DS_Store
+.vscode/
+Tree.txt
+新文字文件.txt

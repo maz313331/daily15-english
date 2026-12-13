@@ -1,0 +1,52 @@
+{
+  "lesson_id": "2026-12-13_basic",
+  "date": "2026-12-13",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 226,
+  "source_url": "https://example.com/daily15-sample",
+  "category": "Technology",
+  "title": "A Small Device Helps Students Learn",
+  "audio_url": null,
+  "sentences": [
+    {"id": 1, "paragraph_index": 0, "text": "A new study shows that short daily learning sessions can improve memory.", "start_ms": 0, "end_ms": 4200},
+    {"id": 2, "paragraph_index": 0, "text": "The researchers asked students to practice for fifteen minutes each day.", "start_ms": 4200, "end_ms": 7800},
+    {"id": 3, "paragraph_index": 1, "text": "Many students also used audio recordings to hear the sentences again.", "start_ms": 7800, "end_ms": 11200},
+    {"id": 4, "paragraph_index": 1, "text": "Listening and repeating helped them remember difficult words.", "start_ms": 11200, "end_ms": 14800},
+    {"id": 5, "paragraph_index": 2, "text": "Teachers say the best routine is simple and easy to keep.", "start_ms": 14800, "end_ms": 18200},
+    {"id": 6, "paragraph_index": 2, "text": "A little practice every day is more useful than one long study session.", "start_ms": 18200, "end_ms": 22600}
+  ],
+  "glossary": {
+    "study": {"word": "study", "pos": "noun", "ipa": "/ˈstʌdi/", "meaning_zh": "研究"},
+    "memory": {"word": "memory", "pos": "noun", "ipa": "/ˈmeməri/", "meaning_zh": "記憶"},
+    "session": {"word": "session", "pos": "noun", "ipa": "/ˈseʃən/", "meaning_zh": "一段活動時間"},
+    "researcher": {"word": "researcher", "pos": "noun", "ipa": "/rɪˈsɜːrtʃər/", "meaning_zh": "研究人員"},
+    "student": {"word": "student", "pos": "noun", "ipa": "/ˈstuːdnt/", "meaning_zh": "學生"},
+    "practice": {"word": "practice", "pos": "verb", "ipa": "/ˈpræktɪs/", "meaning_zh": "練習"},
+    "recording": {"word": "recording", "pos": "noun", "ipa": "/rɪˈkɔːrdɪŋ/", "meaning_zh": "錄音"},
+    "difficult": {"word": "difficult", "pos": "adjective", "ipa": "/ˈdɪfɪkəlt/", "meaning_zh": "困難的"},
+    "listen": {"word": "listen", "pos": "verb", "ipa": "/ˈlɪsən/", "meaning_zh": "聆聽"},
+    "repeat": {"word": "repeat", "pos": "verb", "ipa": "/rɪˈpiːt/", "meaning_zh": "重複"},
+    "remember": {"word": "remember", "pos": "verb", "ipa": "/rɪˈmembər/", "meaning_zh": "記得"},
+    "teacher": {"word": "teacher", "pos": "noun", "ipa": "/ˈtiːtʃər/", "meaning_zh": "教師"},
+    "routine": {"word": "routine", "pos": "noun", "ipa": "/ruːˈtiːn/", "meaning_zh": "例行做法"},
+    "simple": {"word": "simple", "pos": "adjective", "ipa": "/ˈsɪmpəl/", "meaning_zh": "簡單的"},
+    "useful": {"word": "useful", "pos": "adjective", "ipa": "/ˈjuːsfəl/", "meaning_zh": "有用的"}
+  },
+  "vocabulary": [
+    {"word": "memory", "pos": "noun", "ipa": "/ˈmeməri/", "meaning_zh": "記憶", "example": "Short practice can improve your memory."},
+    {"word": "session", "pos": "noun", "ipa": "/ˈseʃən/", "meaning_zh": "一段活動時間", "example": "Each session lasts fifteen minutes."},
+    {"word": "practice", "pos": "verb", "ipa": "/ˈpræktɪs/", "meaning_zh": "練習", "example": "Students practice English every day."},
+    {"word": "routine", "pos": "noun", "ipa": "/ruːˈtiːn/", "meaning_zh": "例行做法", "example": "A simple routine is easier to keep."},
+    {"word": "difficult", "pos": "adjective", "ipa": "/ˈdɪfɪkəlt/", "meaning_zh": "困難的", "example": "They review difficult words."}
+  ],
+  "key_pattern": {"pattern": "more useful than", "explanation_zh": "用來比較兩者的效用。", "example": "Daily practice is more useful than one long session."},
+  "quiz": [
+    {"question": "Why did the students listen to recordings?", "options": ["To remember difficult words", "To find a new device", "To stop studying", "To take a test"], "answer_index": 0},
+    {"question": "What routine do teachers recommend?", "options": ["One long weekly session", "No study at all", "Short daily practice", "Only reading books"], "answer_index": 2}
+  ],
+  "discussion_prompts": [
+    {"question": "What is one study habit that works for you?", "sample_answer": "I review new words for fifteen minutes every day.", "checklist": ["Use one clear example", "Explain why it helps", "Use the present tense"]},
+    {"question": "Would you prefer a short daily session or a long weekly session?", "sample_answer": "I prefer a short daily session because it is easy to keep.", "checklist": ["State your preference", "Give a reason", "Use a complete sentence"]}
+  ]
+}

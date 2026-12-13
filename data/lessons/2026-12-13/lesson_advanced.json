@@ -1,0 +1,52 @@
+{
+  "lesson_id": "2026-12-13_advanced",
+  "date": "2026-12-13",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 252,
+  "source_url": "https://example.com/daily15-sample",
+  "category": "Technology",
+  "title": "The Compounding Effect of Microlearning",
+  "audio_url": null,
+  "sentences": [
+    {"id": 1, "paragraph_index": 0, "text": "Contemporary learning research increasingly emphasizes brief, deliberately repeated practice over intermittent, intensive sessions.", "start_ms": 0, "end_ms": 5200},
+    {"id": 2, "paragraph_index": 0, "text": "In one study, participants who reviewed information for fifteen minutes each day retained unfamiliar vocabulary more effectively.", "start_ms": 5200, "end_ms": 10400},
+    {"id": 3, "paragraph_index": 1, "text": "The explanation is not that time is inconsequential, but that repetition distributes cognitive effort across several encounters.", "start_ms": 10400, "end_ms": 15800},
+    {"id": 4, "paragraph_index": 1, "text": "Listening, shadowing, and retrieving a sentence also engage complementary mechanisms of comprehension and production.", "start_ms": 15800, "end_ms": 21400},
+    {"id": 5, "paragraph_index": 2, "text": "For this reason, the most sustainable routine may be one that minimizes friction while preserving a stable interval.", "start_ms": 21400, "end_ms": 26800},
+    {"id": 6, "paragraph_index": 2, "text": "Over time, modest consistency can produce a cumulative advantage that ambitious but irregular schedules rarely achieve.", "start_ms": 26800, "end_ms": 32400}
+  ],
+  "glossary": {
+    "contemporary": {"word": "contemporary", "pos": "adjective", "ipa": "/kənˈtempəreri/", "meaning_zh": "當代的"},
+    "emphasize": {"word": "emphasize", "pos": "verb", "ipa": "/ˈemfəsaɪz/", "meaning_zh": "強調"},
+    "deliberately": {"word": "deliberately", "pos": "adverb", "ipa": "/dɪˈlɪbərətli/", "meaning_zh": "刻意地"},
+    "intermittent": {"word": "intermittent", "pos": "adjective", "ipa": "/ˌɪntərˈmɪtənt/", "meaning_zh": "間歇的"},
+    "participant": {"word": "participant", "pos": "noun", "ipa": "/pɑːrˈtɪsɪpənt/", "meaning_zh": "參與者"},
+    "retain": {"word": "retain", "pos": "verb", "ipa": "/rɪˈteɪn/", "meaning_zh": "保留、記住"},
+    "inconsequential": {"word": "inconsequential", "pos": "adjective", "ipa": "/ˌɪnkɑːnsəˈkwenʃəl/", "meaning_zh": "不重要的"},
+    "distribute": {"word": "distribute", "pos": "verb", "ipa": "/dɪˈstrɪbjuːt/", "meaning_zh": "分散"},
+    "encounter": {"word": "encounter", "pos": "noun", "ipa": "/ɪnˈkaʊntər/", "meaning_zh": "接觸、遭遇"},
+    "complementary": {"word": "complementary", "pos": "adjective", "ipa": "/ˌkɑːmpləˈmentəri/", "meaning_zh": "互補的"},
+    "comprehension": {"word": "comprehension", "pos": "noun", "ipa": "/ˌkɑːmprɪˈhenʃən/", "meaning_zh": "理解"},
+    "sustainable": {"word": "sustainable", "pos": "adjective", "ipa": "/səˈsteɪnəbəl/", "meaning_zh": "可持續的"},
+    "friction": {"word": "friction", "pos": "noun", "ipa": "/ˈfrɪkʃən/", "meaning_zh": "阻力"},
+    "cumulative": {"word": "cumulative", "pos": "adjective", "ipa": "/ˈkjuːmjələtɪv/", "meaning_zh": "累積的"},
+    "irregular": {"word": "irregular", "pos": "adjective", "ipa": "/ɪˈreɡjələr/", "meaning_zh": "不規律的"}
+  },
+  "vocabulary": [
+    {"word": "retain", "pos": "verb", "ipa": "/rɪˈteɪn/", "meaning_zh": "保留、記住", "example": "Learners retain information through repeated retrieval."},
+    {"word": "distribute", "pos": "verb", "ipa": "/dɪˈstrɪbjuːt/", "meaning_zh": "分散", "example": "Practice distributes cognitive effort over time."},
+    {"word": "complementary", "pos": "adjective", "ipa": "/ˌkɑːmpləˈmentəri/", "meaning_zh": "互補的", "example": "Listening and speaking are complementary skills."},
+    {"word": "sustainable", "pos": "adjective", "ipa": "/səˈsteɪnəbəl/", "meaning_zh": "可持續的", "example": "The routine is sustainable even on busy days."},
+    {"word": "cumulative", "pos": "adjective", "ipa": "/ˈkjuːmjələtɪv/", "meaning_zh": "累積的", "example": "Small gains can create a cumulative advantage."}
+  ],
+  "key_pattern": {"pattern": "not X, but Y", "explanation_zh": "否定一種解釋並提出更精確的替代解釋。", "example": "The effect is not immediate, but cumulative."},
+  "quiz": [
+    {"question": "According to the article, why can repeated practice be effective?", "options": ["It eliminates the need for recall", "It distributes effort across encounters", "It reduces reading to visual recognition", "It makes sessions longer"], "answer_index": 1},
+    {"question": "What makes a routine most sustainable?", "options": ["Minimal friction and a stable interval", "Maximum intensity", "Occasional long sessions", "Constantly changing activities"], "answer_index": 0}
+  ],
+  "discussion_prompts": [
+    {"question": "How should learning systems balance intensity and consistency?", "sample_answer": "They should maintain a manageable baseline and increase intensity gradually.", "checklist": ["Define both concepts", "Explain the trade-off", "Use a nuanced conclusion"]},
+    {"question": "Do you think microlearning can replace longer study periods?", "sample_answer": "It can complement longer study, but it may not replace deep reading for every subject.", "checklist": ["Take a qualified position", "Use a concession", "Support the conclusion"]}
+  ]
+}

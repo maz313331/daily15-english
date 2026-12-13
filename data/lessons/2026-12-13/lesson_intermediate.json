@@ -1,0 +1,52 @@
+{
+  "lesson_id": "2026-12-13_intermediate",
+  "date": "2026-12-13",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 241,
+  "source_url": "https://example.com/daily15-sample",
+  "category": "Technology",
+  "title": "Why Fifteen-Minute Study Sessions Improve Retention",
+  "audio_url": null,
+  "sentences": [
+    {"id": 1, "paragraph_index": 0, "text": "A recent learning study suggests that short, regular sessions can strengthen long-term memory.", "start_ms": 0, "end_ms": 4400},
+    {"id": 2, "paragraph_index": 0, "text": "Instead of studying for several hours once a week, students reviewed material for fifteen minutes each day.", "start_ms": 4400, "end_ms": 9200},
+    {"id": 3, "paragraph_index": 1, "text": "Researchers found that daily repetition made unfamiliar vocabulary easier to recall.", "start_ms": 9200, "end_ms": 13200},
+    {"id": 4, "paragraph_index": 1, "text": "Audio practice also gave learners immediate opportunities to repeat and shadow natural sentences.", "start_ms": 13200, "end_ms": 18000},
+    {"id": 5, "paragraph_index": 2, "text": "The main conclusion is that consistency may matter more than the length of each study period.", "start_ms": 18000, "end_ms": 22400},
+    {"id": 6, "paragraph_index": 2, "text": "A manageable routine is therefore more likely to continue over time.", "start_ms": 22400, "end_ms": 26000}
+  ],
+  "glossary": {
+    "regular": {"word": "regular", "pos": "adjective", "ipa": "/ˈreɡjələr/", "meaning_zh": "規律的"},
+    "strengthen": {"word": "strengthen", "pos": "verb", "ipa": "/ˈstreŋkθən/", "meaning_zh": "加強"},
+    "retention": {"word": "retention", "pos": "noun", "ipa": "/rɪˈtenʃən/", "meaning_zh": "記憶留存"},
+    "instead of": {"word": "instead of", "pos": "phrase", "ipa": "/ɪnˈsted əv/", "meaning_zh": "而不是"},
+    "review": {"word": "review", "pos": "verb", "ipa": "/rɪˈvjuː/", "meaning_zh": "複習"},
+    "material": {"word": "material", "pos": "noun", "ipa": "/məˈtɪriəl/", "meaning_zh": "學習材料"},
+    "repetition": {"word": "repetition", "pos": "noun", "ipa": "/ˌrepəˈtɪʃən/", "meaning_zh": "重複"},
+    "unfamiliar": {"word": "unfamiliar", "pos": "adjective", "ipa": "/ˌʌnfəˈmɪliər/", "meaning_zh": "陌生的"},
+    "recall": {"word": "recall", "pos": "verb", "ipa": "/rɪˈkɔːl/", "meaning_zh": "回想"},
+    "opportunity": {"word": "opportunity", "pos": "noun", "ipa": "/ˌɑːpərˈtuːnəti/", "meaning_zh": "機會"},
+    "shadow": {"word": "shadow", "pos": "verb", "ipa": "/ˈʃædoʊ/", "meaning_zh": "跟讀"},
+    "conclusion": {"word": "conclusion", "pos": "noun", "ipa": "/kənˈkluːʒən/", "meaning_zh": "結論"},
+    "consistency": {"word": "consistency", "pos": "noun", "ipa": "/kənˈsɪstənsi/", "meaning_zh": "持續一致"},
+    "manageable": {"word": "manageable", "pos": "adjective", "ipa": "/ˈmænɪdʒəbəl/", "meaning_zh": "可掌控的"},
+    "therefore": {"word": "therefore", "pos": "adverb", "ipa": "/ˈðerfɔːr/", "meaning_zh": "因此"}
+  },
+  "vocabulary": [
+    {"word": "retention", "pos": "noun", "ipa": "/rɪˈtenʃən/", "meaning_zh": "記憶留存", "example": "Regular review can improve retention."},
+    {"word": "repetition", "pos": "noun", "ipa": "/ˌrepəˈtɪʃən/", "meaning_zh": "重複", "example": "Repetition makes vocabulary easier to recall."},
+    {"word": "recall", "pos": "verb", "ipa": "/rɪˈkɔːl/", "meaning_zh": "回想", "example": "Students can recall the words more quickly."},
+    {"word": "consistency", "pos": "noun", "ipa": "/kənˈsɪstənsi/", "meaning_zh": "持續一致", "example": "Consistency is more important than intensity."},
+    {"word": "manageable", "pos": "adjective", "ipa": "/ˈmænɪdʒəbəl/", "meaning_zh": "可掌控的", "example": "A manageable task is easier to complete."}
+  ],
+  "key_pattern": {"pattern": "Instead of X, Y", "explanation_zh": "用來表示以另一種做法取代原本的做法。", "example": "Instead of studying for hours, review for fifteen minutes."},
+  "quiz": [
+    {"question": "What did the students replace with daily review?", "options": ["Short daily tasks", "Several hours of weekly study", "Recorded conversations", "Online examinations"], "answer_index": 1},
+    {"question": "What conclusion does the study support?", "options": ["Study length is everything", "Consistency may outweigh length", "Vocabulary should never be repeated", "Audio should replace reading"], "answer_index": 1}
+  ],
+  "discussion_prompts": [
+    {"question": "How could a fifteen-minute routine fit into your schedule?", "sample_answer": "I could review English while eating breakfast.", "checklist": ["Choose a specific time", "Explain the activity", "Use a complete reason"]},
+    {"question": "Which is more important in learning, intensity or consistency?", "sample_answer": "Consistency is more important because it becomes a habit.", "checklist": ["Make a clear claim", "Give evidence or a reason", "Use the target pattern"]}
+  ]
+}

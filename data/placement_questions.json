@@ -1,0 +1,185 @@
+[
+  {
+    "id": "a2-01",
+    "level": "A2",
+    "question": "Mina ___ breakfast at seven every morning.",
+    "options": ["eat", "eats", "eating", "ate"],
+    "answer_index": 1
+  },
+  {
+    "id": "a2-02",
+    "level": "A2",
+    "question": "There ___ two books on the table.",
+    "options": ["is", "are", "was", "be"],
+    "answer_index": 1
+  },
+  {
+    "id": "a2-03",
+    "level": "A2",
+    "question": "They went home ___ the meeting ended.",
+    "options": ["after", "during", "between", "until"],
+    "answer_index": 0
+  },
+  {
+    "id": "a2-04",
+    "level": "A2",
+    "question": "I have lived here ___ 2022.",
+    "options": ["for", "since", "at", "from"],
+    "answer_index": 1
+  },
+  {
+    "id": "a2-05",
+    "level": "A2",
+    "question": "The blue bag is ___ than the black one.",
+    "options": ["light", "lighter", "lightest", "more light"],
+    "answer_index": 1
+  },
+  {
+    "id": "a2-06",
+    "level": "A2",
+    "question": "What does “borrow” mean?",
+    "options": [
+      "Give something away forever",
+      "Take something and return it later",
+      "Buy something at a lower price",
+      "Make something by hand"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": "b1-01",
+    "level": "B1",
+    "question": "If it rains tomorrow, we ___ at home.",
+    "options": ["stayed", "would stay", "will stay", "have stayed"],
+    "answer_index": 2
+  },
+  {
+    "id": "b1-02",
+    "level": "B1",
+    "question": "He asked me where I ___ the keys.",
+    "options": ["put", "have put", "had put", "will put"],
+    "answer_index": 2
+  },
+  {
+    "id": "b1-03",
+    "level": "B1",
+    "question": "“Although the train was late, we arrived on time.” What does “although” show?",
+    "options": ["A contrast", "A result", "A reason", "A choice"],
+    "answer_index": 0
+  },
+  {
+    "id": "b1-04",
+    "level": "B1",
+    "question": "I wish I ___ more time to read.",
+    "options": ["have", "will have", "had", "am having"],
+    "answer_index": 2
+  },
+  {
+    "id": "b1-05",
+    "level": "B1",
+    "question": "The company is considering ___ a smaller office.",
+    "options": ["move", "to move", "moving", "moved"],
+    "answer_index": 2
+  },
+  {
+    "id": "b1-06",
+    "level": "B1",
+    "question": "By the time we arrived, the film ___.",
+    "options": ["starts", "has started", "had started", "will start"],
+    "answer_index": 2
+  },
+  {
+    "id": "b2-01",
+    "level": "B2",
+    "question": "Had she known about the delay, she ___ an earlier train.",
+    "options": ["takes", "would have taken", "will take", "has taken"],
+    "answer_index": 1
+  },
+  {
+    "id": "b2-02",
+    "level": "B2",
+    "question": "The report, ___ was released on Monday, contains new findings.",
+    "options": ["that", "what", "which", "who"],
+    "answer_index": 2
+  },
+  {
+    "id": "b2-03",
+    "level": "B2",
+    "question": "Her explanation was plausible, but the evidence was ___ to confirm it.",
+    "options": ["insufficient", "inevitable", "reluctant", "conventional"],
+    "answer_index": 0
+  },
+  {
+    "id": "b2-04",
+    "level": "B2",
+    "question": "Not until the lights went out ___ the problem.",
+    "options": ["we noticed", "did we notice", "we had noticed", "noticed we"],
+    "answer_index": 1
+  },
+  {
+    "id": "b2-05",
+    "level": "B2",
+    "question": "The new rule may inadvertently create extra work. What does “inadvertently” mean?",
+    "options": ["Intentionally", "Without meaning to", "Only temporarily", "In a careful way"],
+    "answer_index": 1
+  },
+  {
+    "id": "b2-06",
+    "level": "B2",
+    "question": "Despite ___ several warnings, the team continued with the plan.",
+    "options": ["receive", "received", "having received", "to receive"],
+    "answer_index": 2
+  },
+  {
+    "id": "c1-01",
+    "level": "C1",
+    "question": "Seldom ___ such a complex challenge.",
+    "options": ["we have faced", "have we faced", "we faced", "did faced we"],
+    "answer_index": 1
+  },
+  {
+    "id": "c1-02",
+    "level": "C1",
+    "question": "Her argument rests on the ___ that access alone guarantees success.",
+    "options": ["premise", "aftermath", "outcome", "threshold"],
+    "answer_index": 0
+  },
+  {
+    "id": "c1-03",
+    "level": "C1",
+    "question": "The findings are not so much disputed ___ interpreted differently.",
+    "options": ["than", "as", "but", "or"],
+    "answer_index": 1
+  },
+  {
+    "id": "c1-04",
+    "level": "C1",
+    "question": "___ the proposal to pass, additional funding would still be required.",
+    "options": ["Were", "Would", "Had", "Should have"],
+    "answer_index": 0
+  },
+  {
+    "id": "c1-05",
+    "level": "C1",
+    "question": "The spokesperson gave an equivocal response. What does “equivocal” mean?",
+    "options": [
+      "Clear and direct",
+      "Open to more than one interpretation",
+      "Strongly emotional",
+      "Based on recent evidence"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": "c1-06",
+    "level": "C1",
+    "question": "The project was postponed, ostensibly because of budget constraints. What does “ostensibly” suggest?",
+    "options": [
+      "Apparently or as stated",
+      "Without any possible reason",
+      "After careful measurement",
+      "Against everyone's advice"
+    ],
+    "answer_index": 0
+  }
+]

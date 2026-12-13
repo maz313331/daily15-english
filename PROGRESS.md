@@ -1,0 +1,66 @@
+# Daily15 English - 專案進度
+
+## 2026-12-13
+
+### 已完成
+- 建立專案目錄與規格骨架
+- 建立 GitHub Actions 每日排程
+- 建立每日教材管線與 Telegram 推播腳本
+- 建立 2026-12-13 的三個難度教材範例
+- 建立本機 Python `.venv`
+- 安裝 `scripts/requirements.txt` 所列套件
+- 新增專案資料驗證腳本 `scripts/validate_project.py`
+- 建立可本機執行的 Vanilla JS PWA：難度切換、15 分鐘計時、精讀、離線詞彙、測驗與草稿儲存
+- 建立本機伺服器腳本 `scripts/serve_local.py`
+- 建立 PWA Manifest 與 Service Worker 離線快取
+- 新增 IndexedDB 單字複習：到期排序、每日最多 8 張、不認識 1 天／模糊 3 天／熟練 7 天後 21 天並可標記掌握
+- 閱讀滿 60 秒且完成 2 題測驗後，當日核心單字自動加入字庫；閱讀 glossary 可手動收藏
+- 支援逐句點播、0.8x／1.0x／1.2x 語速與循環跟讀（瀏覽器原生語音）
+- 新增 A2／B1／B2／C1 題庫（每級 6 題）與 10 題自適應程度測驗
+- 測驗會將估級保存於本機，並自動載入對應 basic／intermediate／advanced 教材；重新測驗可更新結果
+- 加入最多 50 位成員的 slug 管理；目前成員各自隔離程度、IndexedDB 複習卡、閱讀完成狀態及草稿
+- 加入成員專屬 JSON 備份匯出／匯入，白名單輸出學習資料，不輸出 API Key；匯入驗證 schema_version 並按更新時間戳合併
+- 新增本機啟動說明 `README.md`
+
+### 已驗證
+- Python 腳本語法編譯：通過
+- `data/index.json` 與最新三版教材結構一致性：通過
+- 必要欄位、詞彙表數量、測驗數量與難度標記：通過
+- 驗證執行：`python scripts/validate_project.py`
+- 本機 PWA：首頁、索引及基礎教材 JSON 均回傳 HTTP 200
+- JavaScript 語法：通過 `node --check app.js`
+- 自適應程度測驗：24 題題庫結構驗證通過；瀏覽器完成 10 題流程、估級及本機保存測試
+- 瀏覽器實測：新增 `Test Profile` 後收藏單字，只在該成員顯示；切回 `default` 字庫仍為空
+- 瀏覽器實測：基礎／中級難度切換成功
+- 瀏覽器實測：精讀頁、離線詞彙與雙題測驗成功載入
+- 瀏覽器實測：glossary 收藏後複習卡立即出現；評為熟練後排入 7 天並重新載入後保留
+- 瀏覽器實測：兩題完成後，未滿 60 秒不結算；滿 60 秒自動將 5 個核心單字加入字庫
+- Service Worker：App Shell 使用 stale-while-revalidate、索引 3 秒網路優先、教材資產 cache-first
+- 瀏覽器實測：逐句點播按鈕、語速選項與循環跟讀控制已載入；點播操作成功
+- 驗證完成後已移除此次測試新增的複習資料與完成標記，保留乾淨的本機學習狀態
+- 程度測驗測試完成後已清除測試等級，保留「尚未測驗」的乾淨狀態
+- 成員隔離測試結束後已移除臨時測試成員與測試單字，保留乾淨的 default 成員
+- 預設成員保留舊版程度鍵與草稿／完成標記相容讀取，避免升級後遺失先前本機資料
+- 前端靜態資產加入版本化路徑，避免 Service Worker 持續提供舊 JavaScript
+
+備份功能驗證：
+- 匯入較新的設定、SRS 卡、完成標記與草稿成功；隨後匯入較舊備份，0 筆更新，較新資料未被覆蓋
+- 匯出 JSON Blob 可解析，schema_version 與欄位白名單正確；API Key／測試哨兵字串未輸出，成功提示已顯示
+- `node --check app.js`、`node --check sw.js`、Python `compileall` 與 `python scripts/validate_project.py` 均通過
+- 驗證後已清除測試複習卡、程度、草稿與完成標記
+- 新增 PWA 192／512 PNG 圖示、Manifest 安裝資訊、iOS 主畫面圖示與瀏覽器安裝提示按鈕；Service Worker 快取版號更新為 `daily15-v9`
+- 瀏覽器驗證兩種圖示載入及尺寸正確；Service Worker 控制頁面且快取版本為 `daily15-v9`
+- 離線瀏覽器測試：`navigator.onLine` 為 false 時，索引 JSON、程度題庫及 PWA 圖示仍由快取回應 HTTP 200
+- 安裝流程以模擬 `beforeinstallprompt` 事件驗證按鈕顯示及成功提示；整合瀏覽器未提供真實作業系統安裝提示，尚未做實機安裝確認
+- Windows 執行每日腳本時發現缺少 IANA 時區資料；新增 `tzdata>=2025.1` 並安裝至 `.venv`，之後可正確載入 `Asia/Taipei`
+- 無 Secrets 執行管線時，確認當日教材已存在會安全略過，未呼叫 RSS、Gemini、TTS 或 Telegram；教材結構驗證通過
+- 修正 Telegram 失敗通知不得退回群組的路由，新增管理員專用 `TELEGRAM_ADMIN_CHAT_ID`；3 個 mock 單元測試通過（無真實網路請求）
+- 公開 RSS 候選擷取實測找到 3 篇合格候選（Guardian、NPR），未寫入教材或歷史紀錄
+- `edge-tts` 使用合成英文測試成功，產生 313,200-byte 暫存 MP3 後已刪除
+- 真實 Gemini 生成與 Telegram 訊息尚未執行；需待最後設定 Secrets 並經確認後再測
+
+### 後續建議順序（API / Secrets 留到最後）
+- 在實際 Android／iPhone 裝置確認安裝與離線啟動體驗
+- 設定 Secrets 前先確認 Gemini／Telegram 服務與費用；之後才執行真實教材管線及推播驗證
+- 已將不同電腦／手機登入同步進度列入 `SPEC.MD` 後續階段，並比較 Supabase、Firebase、Appwrite、自建後端、GitHub 與 JSON 備份；Supabase 暫列首選候選，尚未申請、建立專案或上傳資料
+- 最後才設定 GitHub Repository Secrets：`GEMINI_API_KEY`；Telegram 整體為選配，啟用時成功群組通知使用 `TELEGRAM_CHAT_ID`，管理員失敗通知使用 `TELEGRAM_ADMIN_CHAT_ID`

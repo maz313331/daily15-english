@@ -1,0 +1,7 @@
+google-genai>=1.0.0
+feedparser>=6.0.11
+edge-tts>=6.1.18
+pydantic>=2.10.0
+beautifulsoup4>=4.12.3
+requests>=2.32.3
+tzdata>=2025.1

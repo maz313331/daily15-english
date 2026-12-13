@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f766e" />
+    <meta name="description" content="Daily15 English - 每天十五分鐘英文閱讀練習" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/daily15-192.png" />
+    <link rel="stylesheet" href="./styles.css?v=2" />
+    <title>Daily15 English</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">DAILY15 ENGLISH</p>
+          <h1 id="lessonTitle">載入今日教材中...</h1>
+          <p id="levelBadge" class="level-badge">尚未測驗</p>
+        </div>
+        <div class="topbar-actions">
+          <button id="profileButton" class="secondary-button" type="button">成員：default</button>
+          <button id="backupButton" class="secondary-button" type="button">資料備份</button>
+          <button id="placementButton" class="secondary-button" type="button">程度測驗</button>
+          <button id="installApp" class="secondary-button" type="button" aria-label="安裝 Daily15 App" hidden>安裝 App</button>
+          <div class="timer" aria-live="polite">
+            <span id="timerText">15:00</span>
+            <small>剩餘時間</small>
+          </div>
+        </div>
+      </header>
+
+      <section class="tier-row" aria-label="教材難度">
+        <button class="tier-button" data-tier="basic">A2-B1 基礎</button>
+        <button class="tier-button" data-tier="intermediate">B1+-B2 中級</button>
+        <button class="tier-button" data-tier="advanced">B2+-C1 高級</button>
+      </section>
+
+      <nav class="phase-progress" aria-label="學習階段">
+        <button class="phase active" data-phase="1"><span>01</span>SRS 單字</button>
+        <button class="phase" data-phase="2"><span>02</span>精讀跟讀</button>
+        <button class="phase" data-phase="3"><span>03</span>AI 輸出</button>
+      </nav>
+
+      <section id="phase1" class="phase-panel active">
+        <div class="card">
+          <p class="section-label">階段 1 · 3 分鐘</p>
+          <h2>待複習單字</h2>
+          <div id="vocabularyGrid" class="vocabulary-grid"></div>
+          <p id="srsStatus" class="empty-state">完成精讀後，今日 5 個重點單字會加入複習字庫。</p>
+        </div>
+      </section>
+
+      <section id="phase2" class="phase-panel">
+        <div class="learning-layout">
+          <article class="card article-card">
+            <p class="section-label">階段 2 · 7 分鐘</p>
+            <div class="article-meta">
+              <span id="lessonDate"></span>
+              <span id="wordCount"></span>
+            </div>
+            <div id="articleText" class="article-text"></div>
+            <div class="audio-controls">
+              <button id="listenButton" type="button" class="primary-button">朗讀文章</button>
+              <button id="stopButton" type="button" class="secondary-button">停止朗讀</button>
+              <label class="speed-control">
+                語速
+                <select id="speechRate" aria-label="朗讀語速">
+                  <option value="0.8">0.8x</option>
+                  <option value="1" selected>1.0x</option>
+                  <option value="1.2">1.2x</option>
+                </select>
+              </label>
+              <label class="loop-control">
+                <input id="repeatSentence" type="checkbox" />
+                循環跟讀
+              </label>
+            </div>
+          </article>
+
+          <aside class="card glossary-card">
+            <p class="section-label">離線詞彙</p>
+            <div id="glossaryList" class="glossary-list"></div>
+            <div id="glossaryDetail" class="glossary-detail">點擊單字查看解釋</div>
+          </aside>
+        </div>
+
+        <div class="card quiz-card">
+          <p class="section-label">快速測驗</p>
+          <div id="quiz"></div>
+          <p id="lessonCompletion" class="completion-status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section id="phase3" class="phase-panel">
+        <div class="card">
+          <p class="section-label">階段 3 · 5 分鐘</p>
+          <h2 id="discussionQuestion">思考並寫下你的答案</h2>
+          <textarea id="answerText" rows="8" placeholder="Write in English..."></textarea>
+          <div class="action-row">
+            <button id="saveAnswer" type="button" class="primary-button">儲存草稿</button>
+            <button id="showChecklist" type="button" class="secondary-button">顯示自我檢核</button>
+          </div>
+          <div id="checklist" class="checklist"></div>
+          <div id="fallbackSample" class="fallback-sample"></div>
+        </div>
+      </section>
+    </main>
+
+    <button id="startButton" class="start-button" type="button">開始 15 分鐘練習</button>
+    <div id="statusToast" class="toast" role="status"></div>
+    <dialog id="placementDialog" class="placement-dialog" aria-labelledby="placementTitle">
+      <div class="placement-content">
+        <div class="placement-heading">
+          <div>
+            <p class="section-label">初始程度評估</p>
+            <h2 id="placementTitle">英文程度測驗</h2>
+          </div>
+          <button id="closePlacement" class="icon-button" type="button" aria-label="關閉程度測驗">×</button>
+        </div>
+        <div id="placementQuestionView">
+          <p class="placement-intro">共 10 題，會依答題結果調整題目難度。結果只保存在這台裝置，不會呼叫 AI。</p>
+          <p id="placementProgress" class="placement-progress"></p>
+          <h3 id="placementPrompt" class="placement-prompt"></h3>
+          <div id="placementOptions" class="placement-options"></div>
+          <p id="placementFeedback" class="placement-feedback" aria-live="polite"></p>
+        </div>
+        <div id="placementResultView" class="placement-result" hidden>
+          <p class="section-label">評估完成</p>
+          <h3 id="placementResultLevel"></h3>
+          <p id="placementResultSummary"></p>
+          <button id="restartPlacement" class="secondary-button" type="button">重新測驗</button>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="profileDialog" class="placement-dialog profile-dialog" aria-labelledby="profileTitle">
+      <div class="placement-content">
+        <div class="placement-heading">
+          <div>
+            <p class="section-label">本機成員</p>
+            <h2 id="profileTitle">成員與進度</h2>
+          </div>
+          <button id="closeProfile" class="icon-button" type="button" aria-label="關閉成員管理">×</button>
+        </div>
+        <div class="profile-form">
+          <label for="memberSelect">切換成員</label>
+          <select id="memberSelect"></select>
+          <button id="switchMember" class="primary-button" type="button">切換並載入進度</button>
+          <hr />
+          <label for="newMemberName">新增成員名稱</label>
+          <input id="newMemberName" maxlength="60" autocomplete="off" placeholder="例如：Family Member" />
+          <button id="createMember" class="secondary-button" type="button">新增成員</button>
+          <p class="placement-intro">最多 50 位。名稱會正規化為 slug；所有程度、草稿與複習資料只存在此瀏覽器。</p>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="backupDialog" class="placement-dialog backup-dialog" aria-labelledby="backupTitle">
+      <div class="placement-content">
+        <div class="placement-heading">
+          <div>
+            <p class="section-label">資料只保存在本機</p>
+            <h2 id="backupTitle">匯出／匯入進度</h2>
+          </div>
+          <button id="closeBackup" class="icon-button" type="button" aria-label="關閉資料備份">×</button>
+        </div>
+        <div class="profile-form">
+          <p class="placement-intro">備份包含目前成員「<strong id="backupMemberName"></strong>」的程度、SRS 字庫、完成課程與草稿；不會包含 API Key。匯入資料會合併到目前成員，不會覆蓋較新的資料。</p>
+          <button id="exportBackup" class="primary-button" type="button">下載 JSON 備份</button>
+          <hr />
+          <label for="backupFile">選擇備份檔</label>
+          <input id="backupFile" type="file" accept="application/json,.json" />
+          <button id="importBackup" class="secondary-button" type="button" disabled>合併匯入</button>
+        </div>
+      </div>
+    </dialog>
+    <script src="./app.js?v=6"></script>
+  </body>
+</html>

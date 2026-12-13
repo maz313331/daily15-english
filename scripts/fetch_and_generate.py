@@ -1,0 +1,378 @@
+import asyncio
+import hashlib
+import json
+import os
+import random
+import re
+import shutil
+import sys
+import time
+from datetime import datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import feedparser
+import requests
+from bs4 import BeautifulSoup
+from pydantic import BaseModel, Field, ValidationError, field_validator
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = ROOT / "data"
+LESSONS_DIR = DATA_DIR / "lessons"
+TMP_DIR = ROOT / ".tmp"
+TZ = ZoneInfo("Asia/Taipei")
+
+RSS_FEEDS = [
+    "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "https://feeds.npr.org/1007/rss.xml",
+    "https://www.theguardian.com/uk/technology/rss",
+    "https://news.mit.edu/topic/mitarticles",
+]
+
+TIER_CONFIG = {
+    "basic": ("A2-B1", "A2-B1 vocabulary, short clear sentences, and common explanations."),
+    "intermediate": ("B1+-B2", "B1+-B2 vocabulary, varied sentence patterns, and clear transitions."),
+    "advanced": ("B2+-C1", "B2+-C1 vocabulary, nuanced ideas, and sophisticated sentence patterns."),
+}
+
+
+class GlossaryEntry(BaseModel):
+    word: str
+    pos: str
+    ipa: str
+    meaning_zh: str
+
+
+class Sentence(BaseModel):
+    id: int
+    paragraph_index: int
+    text: str
+    start_ms: int = 0
+    end_ms: int = 0
+
+
+class VocabularyEntry(BaseModel):
+    word: str
+    pos: str
+    ipa: str
+    meaning_zh: str
+    example: str
+
+
+class KeyPattern(BaseModel):
+    pattern: str
+    explanation_zh: str
+    example: str
+
+
+class QuizItem(BaseModel):
+    question: str
+    options: list[str] = Field(min_length=4, max_length=4)
+    answer_index: int = Field(ge=0, le=3)
+
+
+class DiscussionPrompt(BaseModel):
+    question: str
+    sample_answer: str
+    checklist: list[str]
+
+
+class LessonDraft(BaseModel):
+    title: str
+    paragraph_index: list[list[str]] = Field(min_length=3)
+    glossary: dict[str, GlossaryEntry] = Field(min_length=15, max_length=25)
+    vocabulary: list[VocabularyEntry] = Field(min_length=5, max_length=5)
+    key_pattern: KeyPattern
+    quiz: list[QuizItem] = Field(min_length=2, max_length=2)
+    discussion_prompts: list[DiscussionPrompt] = Field(min_length=2, max_length=2)
+
+    @field_validator("glossary")
+    @classmethod
+    def normalize_glossary_keys(cls, value):
+        normalized = {}
+        for key, entry in value.items():
+            normalized[key.lower().strip()] = entry
+        return normalized
+
+
+def today_key() -> str:
+    return datetime.now(TZ).strftime("%Y-%m-%d")
+
+
+def word_count(text: str) -> int:
+    return len(re.findall(r"[A-Za-z]+(?:[-'][A-Za-z]+)*", text))
+
+
+def extract_article(entry) -> str:
+    html = entry.get("summary", "") or entry.get("description", "")
+    soup = BeautifulSoup(html, "html.parser")
+    text = " ".join(soup.stripped_strings)
+    if len(text.split()) < 180:
+        link = entry.get("link")
+        if link:
+            response = requests.get(link, timeout=12, headers={"User-Agent": "Daily15-English/1.0"})
+            response.raise_for_status()
+            soup = BeautifulSoup(response.text, "html.parser")
+            for tag in soup(["script", "style", "nav", "header", "footer", "aside"]):
+                tag.decompose()
+            candidates = soup.find_all(["article", "main"])
+            container = candidates[0] if candidates else soup
+            text = " ".join(part.strip() for part in container.stripped_strings)
+    return text
+
+
+def find_candidates() -> list[dict]:
+    history_path = DATA_DIR / "history_urls.json"
+    history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else []
+    cutoff_24 = datetime.now(TZ) - timedelta(hours=24)
+    cutoff_72 = datetime.now(TZ) - timedelta(hours=72)
+    candidates_24 = []
+    candidates_72 = []
+
+    for feed_url in RSS_FEEDS:
+        feed = feedparser.parse(feed_url)
+        for entry in feed.entries:
+            link = entry.get("link")
+            if not link or link in history:
+                continue
+            parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+            published = datetime(*parsed[:6], tzinfo=TZ) if parsed else datetime.now(TZ)
+            text = extract_article(entry)
+            if word_count(text) < 180:
+                continue
+            candidate = {"title": entry.get("title", "Untitled"), "url": link, "text": text[:9000], "category": "Technology"}
+            if published >= cutoff_24:
+                candidates_24.append(candidate)
+            elif published >= cutoff_72:
+                candidates_72.append(candidate)
+
+    pool = candidates_24 or candidates_72
+    random.shuffle(pool)
+    return pool[:3]
+
+
+def gemini_generate(api_key: str, candidate: dict, tier: str) -> LessonDraft:
+    try:
+        from google import genai
+        from google.genai import types
+    except ImportError as exc:
+        raise RuntimeError("google-genai is required") from exc
+
+    client = genai.Client(api_key=api_key)
+    target, level_instruction = TIER_CONFIG[tier]
+    prompt = f"""
+Rewrite this technology news article for English learners at {target}.
+{level_instruction}
+Produce approximately 220-280 words in 3-6 paragraphs. Preserve factual accuracy.
+Return the structured result only.
+
+Title: {candidate['title']}
+Source text: {candidate['text'][:8000]}
+"""
+    models = ["gemini-2.5-flash", "gemini-2.0-flash"]
+    for model in models:
+        try:
+            response = client.models.generate_content(
+                model=model,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_json_schema=LessonDraft.model_json_schema(),
+                ),
+            )
+            return LessonDraft.model_validate_json(response.text)
+        except Exception as exc:
+            message = str(exc)
+            if "404" not in message and "429" not in message and "500" not in message and "503" not in message:
+                raise
+    raise RuntimeError("Gemini generation failed after fallback models")
+
+
+def gemini_with_retry(api_key: str, candidate: dict, tier: str) -> LessonDraft:
+    for attempt in range(5):
+        try:
+            return gemini_generate(api_key, candidate, tier)
+        except Exception as exc:
+            message = str(exc)
+            if not any(code in message for code in ("429", "500", "503")):
+                raise
+            time.sleep(2 ** attempt)
+    raise RuntimeError(f"Gemini retries exhausted for {tier}")
+
+
+async def generate_audio(text: str, destination: Path) -> bool:
+    import edge_tts
+
+    communicate = edge_tts.Communicate(text, "en-US-JennyNeural")
+    for attempt in range(3):
+        try:
+            await communicate.save(str(destination))
+            if destination.stat().st_size > 30_000:
+                return True
+        except Exception:
+            pass
+        await asyncio.sleep(2 ** attempt)
+    return False
+
+
+def build_lesson(date: str, tier: str, candidate: dict, draft: LessonDraft) -> dict:
+    sentences = []
+    sentence_id = 1
+    cumulative_ms = 0
+    for paragraph_index, paragraph in enumerate(draft.paragraph_index):
+        for text in paragraph:
+            duration_ms = max(700, min(7000, word_count(text) * 390))
+            sentences.append({
+                "id": sentence_id,
+                "paragraph_index": paragraph_index,
+                "text": text,
+                "start_ms": cumulative_ms,
+                "end_ms": cumulative_ms + duration_ms,
+            })
+            cumulative_ms += duration_ms
+            sentence_id += 1
+
+    full_text = "\n\n".join(" ".join(paragraph) for paragraph in draft.paragraph_index)
+    target, _ = TIER_CONFIG[tier]
+    return {
+        "lesson_id": f"{date}_{tier}",
+        "date": date,
+        "tier": tier,
+        "target_cefr": target,
+        "word_count": word_count(full_text),
+        "source_url": candidate["url"],
+        "category": candidate["category"],
+        "title": draft.title,
+        "audio_url": f"./data/lessons/{date}/audio_{tier}.mp3",
+        "sentences": sentences,
+        "glossary": {key: entry.model_dump() for key, entry in draft.glossary.items()},
+        "vocabulary": [entry.model_dump() for entry in draft.vocabulary],
+        "key_pattern": draft.key_pattern.model_dump(),
+        "quiz": [item.model_dump() for item in draft.quiz],
+        "discussion_prompts": [item.model_dump() for item in draft.discussion_prompts],
+    }
+
+
+def validate_lesson(lesson: dict) -> None:
+    required = {
+        "lesson_id", "date", "tier", "target_cefr", "word_count", "source_url",
+        "category", "title", "audio_url", "sentences", "glossary", "vocabulary",
+        "key_pattern", "quiz", "discussion_prompts",
+    }
+    missing = required - lesson.keys()
+    if missing:
+        raise ValueError(f"Missing lesson fields: {sorted(missing)}")
+    if lesson["word_count"] <= 0:
+        raise ValueError("word_count must be positive")
+    if len(lesson["glossary"]) < 15 or len(lesson["glossary"]) > 25:
+        raise ValueError("glossary must contain 15-25 entries")
+    if len(lesson["vocabulary"]) != 5:
+        raise ValueError("vocabulary must contain 5 entries")
+
+
+def prune_history(directory: Path, keep_days: int = 30) -> None:
+    cutoff = datetime.now(TZ).date() - timedelta(days=keep_days)
+    if not directory.exists():
+        return
+    for date_dir in directory.iterdir():
+        if not date_dir.is_dir():
+            continue
+        try:
+            date_value = datetime.strptime(date_dir.name, "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        if date_value < cutoff:
+            shutil.rmtree(date_dir)
+
+
+def update_history(history_path: Path, url: str) -> None:
+    history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else []
+    history = [item for item in history if isinstance(item, str)]
+    if url not in history:
+        history.append(url)
+    history = history[-14:]
+    history_path.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def main() -> int:
+    force = os.getenv("FORCE_REGENERATE", "").lower() in ("1", "true", "yes")
+    date = today_key()
+    lesson_dir = LESSONS_DIR / date
+    if lesson_dir.exists() and not force:
+        index_path = DATA_DIR / "index.json"
+        if index_path.exists():
+            index = json.loads(index_path.read_text(encoding="utf-8"))
+            if any(item["date"] == date for item in index["lessons"]):
+                print(f"Today's lesson already exists: {date}")
+                return 0
+
+    api_key = os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        print("GEMINI_API_KEY is not configured", file=sys.stderr)
+        return 2
+
+    candidates = find_candidates()
+    if not candidates:
+        print("No suitable RSS candidates found", file=sys.stderr)
+        return 3
+
+    TMP_DIR.mkdir(parents=True, exist_ok=True)
+    candidate = candidates[0]
+    drafts = {}
+    for tier in ("basic", "intermediate", "advanced"):
+        drafts[tier] = gemini_with_retry(api_key, candidate, tier)
+        if tier != "advanced":
+            time.sleep(5)
+
+    lesson_dir.mkdir(parents=True, exist_ok=True)
+    lessons = {}
+    for tier, draft in drafts.items():
+        lesson = build_lesson(date, tier, candidate, draft)
+        validate_lesson(lesson)
+        lesson_path = lesson_dir / f"lesson_{tier}.json"
+        lesson_path.write_text(json.dumps(lesson, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+        audio_path = lesson_dir / f"audio_{tier}.mp3"
+        full_text = draft.title + "\n" + "\n".join(" ".join(p) for p in draft.paragraph_index)
+        try:
+            audio_ready = asyncio.run(generate_audio(full_text, TMP_DIR / f"audio_{tier}.mp3"))
+            if audio_ready:
+                shutil.copyfile(TMP_DIR / f"audio_{tier}.mp3", audio_path)
+            else:
+                lesson["audio_url"] = None
+                lesson_path.write_text(json.dumps(lesson, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        except Exception as exc:
+            lesson["audio_url"] = None
+            lesson_path.write_text(json.dumps(lesson, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            print(f"Audio fallback for {tier}: {exc}", file=sys.stderr)
+        lessons[tier] = lesson
+
+    index_path = DATA_DIR / "index.json"
+    index = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {"latest_date": date, "lessons": []}
+    entry = {
+        "date": date,
+        "title": lessons["basic"]["title"],
+        "category": candidate["category"],
+        "tiers": {
+            tier: f"data/lessons/{date}/lesson_{tier}.json"
+            for tier in ("basic", "intermediate", "advanced")
+        },
+    }
+    index["lessons"] = [item for item in index["lessons"] if item["date"] != date]
+    index["lessons"].insert(0, entry)
+    index["lessons"] = index["lessons"][:30]
+    index["latest_date"] = date
+    index_path.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    prune_history(LESSONS_DIR)
+    update_history(DATA_DIR / "history_urls.json", candidate["url"])
+    shutil.rmtree(TMP_DIR, ignore_errors=True)
+
+    if os.getenv("TELEGRAM_BOT_TOKEN") and os.getenv("TELEGRAM_CHAT_ID"):
+        os.system(f'python "{ROOT / "scripts" / "notify_telegram.py"}" success "Daily15 new lesson: {date}"')
+    print(f"Generated Daily15 lesson: {date}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

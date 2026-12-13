@@ -1,0 +1,15 @@
+{
+  "latest_date": "2026-12-13",
+  "lessons": [
+    {
+      "date": "2026-12-13",
+      "title": "Everyday Technology and Learning",
+      "category": "Technology",
+      "tiers": {
+        "basic": "data/lessons/2026-12-13/lesson_basic.json",
+        "intermediate": "data/lessons/2026-12-13/lesson_intermediate.json",
+        "advanced": "data/lessons/2026-12-13/lesson_advanced.json"
+      }
+    }
+  ]
+}
