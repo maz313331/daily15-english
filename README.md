@@ -43,6 +43,8 @@ node --check sw.js
 - PWA 192／512 安裝圖示與瀏覽器安裝入口
 - 作答草稿儲存於本機瀏覽器
 
+多人試用步驟與回報表單請參考[小規模試用 SOP](./BETA_TESTING_SOP.md)。
+
 ## 教材管線與部署狀態
 
 - GitHub Actions 已於 2026-12-13 完成一次真實 Gemini 生成：三種難度教材與 MP3 均已產生並提交到 Repository。可查看[成功的執行紀錄](https://github.com/maz313331/daily15-english/actions/runs/49111552866)及[教材提交](https://github.com/maz313331/daily15-english/commit/2ef6b959f07b7d97134b5a33d3a41cf3de92f647)。

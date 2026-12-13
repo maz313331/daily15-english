@@ -64,8 +64,10 @@
 - 第三次 Actions run [49111552866](https://github.com/maz313331/daily15-english/actions/runs/49111552866) 使用修正後版本成功；教材生成及提交步驟皆通過
 - 自動提交 [2ef6b959](https://github.com/maz313331/daily15-english/commit/2ef6b959f07b7d97134b5a33d3a41cf3de92f647)，包含 2026-12-13 basic／intermediate／advanced 三版 JSON、三個 MP3、索引與來源歷史更新
 - Repository 已改為 Public，GitHub Pages 已上線；瀏覽器確認首頁可讀取 2026-12-13 最新教材，basic／intermediate／advanced 三個難度均載入成功。實機手機安裝及離線播放尚未測試；Telegram 仍未設定
+- 已建立多人試用 SOP：包含 10 題初步程度測驗、建議級別對照、手機／離線測試及回報格式；測驗只供教材分級參考，非正式 CEFR 檢定
 
 ### 後續建議順序
+- 將 [小規模試用 SOP](./BETA_TESTING_SOP.md) 分享給 2–5 位試用者，收集不同程度的難度回饋與問題重現步驟
 - 在 Android Chrome 或 iPhone Safari 開啟 <https://maz313331.github.io/daily15-english/>，加入主畫面並測試三種難度、閱讀測驗與音檔
 - 先在線上載入每一級教材並播放音檔，再切換飛航模式測試 PWA 離線啟動、教材快取與朗讀
 - 若需要每日 Telegram 通知，再設定 `TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`；失敗告警另需 `TELEGRAM_ADMIN_CHAT_ID`，目前通知仍為選配
