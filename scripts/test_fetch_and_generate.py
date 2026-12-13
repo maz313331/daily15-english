@@ -1,3 +1,4 @@
+import json
 import unittest
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
@@ -63,6 +64,42 @@ def sample_draft() -> pipeline.LessonDraft:
 
 
 class GeminiGenerationTests(unittest.TestCase):
+    def test_invalid_glossary_gets_one_correction_before_model_fallback(self):
+        draft = sample_draft()
+        invalid_data = json.loads(draft.model_dump_json())
+        invalid_data["glossary"] = dict(list(invalid_data["glossary"].items())[:4])
+        invalid_response = json.dumps(invalid_data)
+        client = SimpleNamespace(
+            models=SimpleNamespace(
+                generate_content=Mock(
+                    side_effect=[
+                        SimpleNamespace(text=invalid_response),
+                        SimpleNamespace(text=invalid_response),
+                        SimpleNamespace(text=draft.model_dump_json()),
+                    ]
+                )
+            )
+        )
+
+        with patch("google.genai.Client", return_value=client):
+            result = pipeline.gemini_generate(
+                "test-key",
+                {"title": "Test article", "text": "Test source"},
+                "basic",
+            )
+
+        calls = client.models.generate_content.call_args_list
+        self.assertEqual(
+            [item.kwargs["model"] for item in calls],
+            [
+                pipeline.GEMINI_MODELS[0],
+                pipeline.GEMINI_MODELS[0],
+                pipeline.GEMINI_MODELS[1],
+            ],
+        )
+        self.assertIn("exactly 15 distinct entries", calls[1].kwargs["contents"])
+        self.assertEqual(result.title, draft.title)
+
     def test_404_uses_the_current_fallback_model(self):
         draft = sample_draft()
         client = SimpleNamespace(

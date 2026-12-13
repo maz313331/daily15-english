@@ -59,8 +59,9 @@
 - `edge-tts` 使用合成英文測試成功，產生 313,200-byte 暫存 MP3 後已刪除
 - GitHub Actions 首次真實生成嘗試（run 49109246623）在 Gemini 模型請求失敗，未產生教材或提交資料；log 顯示 `GEMINI_API_KEY` 已注入但遮蔽，不能據此確認 Key 有效
 - 對照 Google 官方模型生命週期：`gemini-2.0-flash` 已於 2026-06-01 關閉，`gemini-2.5-flash` 已於 2026-12-01 退役；改用仍支援結構化輸出的 `gemini-3.5-flash-lite` 與 `gemini-3.6-flash`
-- 新增 Gemini 錯誤碼／模型名稱診斷並遮蔽日誌中的 Key；5 項 Gemini mock 測試加上 3 項 Telegram mock 測試共 8 項通過
-- 修正後尚未重新執行 Actions；重跑 `force=true` 會再次呼叫 Gemini 並使用額度；Telegram 仍未設定
+- 第二次 Actions run（49110953258）已成功收到 Gemini JSON，但 `glossary` 只有 4 筆，未達 15 筆下限，因此未產生教材或提交
+- 加入明確詞彙數提示；schema 驗證失敗時回傳錯誤摘要並要求原模型修正一次，再試備援模型。Gemini mock 測試 6 項、Telegram mock 測試 3 項，共 9 項通過
+- 詞彙修正流程尚未推送或於 Actions 真實驗證；重跑 `force=true` 會再次呼叫 Gemini 並使用額度；Telegram 仍未設定
 
 ### 後續建議順序
 - 重新執行 GitHub Actions（`force=true`）驗證新模型可完成三版教材並提交；確認 Google AI Studio 用量

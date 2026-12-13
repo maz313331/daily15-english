@@ -220,32 +220,61 @@ Rewrite this technology news article for English learners at {target}.
 {level_instruction}
 Produce approximately 220-280 words in 3-6 paragraphs. Preserve factual accuracy.
 Return the structured result only.
+The glossary must contain exactly 15 distinct entries (the valid range is 15-25).
 
 Title: {candidate['title']}
 Source text: {candidate['text'][:8000]}
 """
     failures = []
     for model in GEMINI_MODELS:
-        try:
-            response = client.models.generate_content(
-                model=model,
-                contents=prompt,
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    response_json_schema=LessonDraft.model_json_schema(),
-                ),
-            )
-            return LessonDraft.model_validate_json(response.text)
-        except Exception as exc:
-            status = gemini_status_code(exc)
-            if (
-                status not in FALLBACK_GEMINI_CODES
-                and not is_retryable_gemini_status(status)
-            ):
-                raise RuntimeError(
-                    f"Gemini request failed for {model}: {safe_gemini_error(exc)}"
-                ) from exc
-            failures.append((model, exc))
+        current_prompt = prompt
+        for correction_attempt in range(2):
+            try:
+                response = client.models.generate_content(
+                    model=model,
+                    contents=current_prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        response_json_schema=LessonDraft.model_json_schema(),
+                    ),
+                )
+            except Exception as exc:
+                status = gemini_status_code(exc)
+                if (
+                    status not in FALLBACK_GEMINI_CODES
+                    and not is_retryable_gemini_status(status)
+                ):
+                    raise RuntimeError(
+                        f"Gemini request failed for {model}: {safe_gemini_error(exc)}"
+                    ) from exc
+                failures.append((model, exc))
+                break
+
+            response_text = response.text or ""
+            try:
+                return LessonDraft.model_validate_json(response_text)
+            except ValidationError as exc:
+                failures.append((model, exc))
+                if correction_attempt == 1:
+                    break
+
+                issues = "\n".join(
+                    f"- {'.'.join(map(str, issue['loc']))}: {issue['msg']}"
+                    for issue in exc.errors(include_input=False)
+                )
+                current_prompt = (
+                    f"{prompt}\n\n"
+                    "Your previous JSON failed validation. Return a complete corrected "
+                    "JSON object that matches the schema. The glossary must contain "
+                    "exactly 15 distinct entries.\n"
+                    f"Validation errors:\n{issues}\n\n"
+                    f"Previous response:\n{response_text[:12000]}"
+                )
+                print(
+                    f"Gemini output from {model} failed schema validation; "
+                    "requesting one correction.",
+                    file=sys.stderr,
+                )
 
     details = "; ".join(
         f"{model}: {safe_gemini_error(error)}" for model, error in failures
@@ -263,7 +292,9 @@ Source text: {candidate['text'][:8000]}
             f"Gemini models temporarily unavailable: {details}"
         ) from retryable
     cause = failures[-1][1]
-    raise RuntimeError(f"No configured Gemini model is available: {details}") from cause
+    raise RuntimeError(
+        f"Gemini generation failed across configured models: {details}"
+    ) from cause
 
 
 def gemini_with_retry(api_key: str, candidate: dict, tier: str) -> LessonDraft:
