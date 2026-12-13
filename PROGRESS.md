@@ -70,6 +70,7 @@
 - 將 [小規模試用 SOP](./BETA_TESTING_SOP.md) 分享給 2–5 位試用者，收集不同程度的難度回饋與問題重現步驟
 - 在 Android Chrome 或 iPhone Safari 開啟 <https://maz313331.github.io/daily15-english/>，加入主畫面並測試三種難度、閱讀測驗與音檔
 - 先在線上載入每一級教材並播放音檔，再切換飛航模式測試 PWA 離線啟動、教材快取與朗讀
+- 試用回饋後評估加入「刪除單一成員／重置該成員進度」功能；目前只能新增或切換本機成員，無法逐一刪除
 - 若需要每日 Telegram 通知，再設定 `TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`；失敗告警另需 `TELEGRAM_ADMIN_CHAT_ID`，目前通知仍為選配
 - 已將不同電腦／手機登入同步進度列入 `SPEC.MD` 後續階段，並比較 Supabase、Firebase、Appwrite、自建後端、GitHub 與 JSON 備份；Supabase 暫列首選候選，尚未申請、建立專案或上傳資料
 - Gemini 教材生成已由 Actions 真實驗證成功；強制重跑仍會呼叫 Gemini 並使用額度。AI 批改及跨裝置雲端同步尚未完成
