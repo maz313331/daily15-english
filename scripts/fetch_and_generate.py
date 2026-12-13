@@ -34,6 +34,8 @@ TIER_CONFIG = {
     "intermediate": ("B1+-B2", "B1+-B2 vocabulary, varied sentence patterns, and clear transitions."),
     "advanced": ("B2+-C1", "B2+-C1 vocabulary, nuanced ideas, and sophisticated sentence patterns."),
 }
+GEMINI_MODELS = ("gemini-3.5-flash-lite", "gemini-3.6-flash")
+FALLBACK_GEMINI_CODES = {"404"}
 
 
 class GlossaryEntry(BaseModel):
@@ -151,6 +153,59 @@ def find_candidates() -> list[dict]:
     return pool[:3]
 
 
+def gemini_status_code(error: BaseException) -> str | None:
+    for attribute in ("code", "status_code"):
+        value = getattr(error, attribute, None)
+        if value is not None:
+            match = re.search(r"\b([1-5]\d{2})\b", str(value))
+            if match:
+                return match.group(1)
+
+    message = str(error)
+    match = re.search(
+        r"(?i)\b(?:HTTP(?:\s+status)?|status(?:_code)?(?:\s+code)?)"
+        r"\s*[:=]?\s*([1-5]\d{2})\b",
+        message,
+    )
+    if not match:
+        match = re.search(
+            r"(?i)\b([1-5]\d{2})\s+"
+            r"(?:NOT_FOUND|RESOURCE_EXHAUSTED|UNAVAILABLE|INTERNAL)\b",
+            message,
+        )
+    return match.group(1) if match else None
+
+
+def is_retryable_gemini_status(status: str | None) -> bool:
+    return status == "429" or bool(status and status.startswith("5"))
+
+
+def safe_gemini_error(error: BaseException) -> str:
+    message = str(error)
+    message = re.sub(r"AIza[0-9A-Za-z_-]{20,}", "[REDACTED_API_KEY]", message)
+    message = re.sub(r"(?i)([?&]key=)[^&\s]+", r"\1[REDACTED]", message)
+    message = re.sub(
+        r"(?i)(x-goog-api-key\s*[:=]\s*)[^\s,]+",
+        r"\1[REDACTED]",
+        message,
+    )
+    message = re.sub(r"\s+", " ", message).strip()
+    status = gemini_status_code(error)
+    prefix = f"HTTP {status}: " if status else ""
+    return f"{type(error).__name__}: {prefix}{message[:300]}"
+
+
+def has_retryable_gemini_cause(error: Exception) -> bool:
+    current: BaseException | None = error
+    seen = set()
+    while current is not None and id(current) not in seen:
+        seen.add(id(current))
+        if is_retryable_gemini_status(gemini_status_code(current)):
+            return True
+        current = current.__cause__ or current.__context__
+    return False
+
+
 def gemini_generate(api_key: str, candidate: dict, tier: str) -> LessonDraft:
     try:
         from google import genai
@@ -169,8 +224,8 @@ Return the structured result only.
 Title: {candidate['title']}
 Source text: {candidate['text'][:8000]}
 """
-    models = ["gemini-2.5-flash", "gemini-2.0-flash"]
-    for model in models:
+    failures = []
+    for model in GEMINI_MODELS:
         try:
             response = client.models.generate_content(
                 model=model,
@@ -182,10 +237,33 @@ Source text: {candidate['text'][:8000]}
             )
             return LessonDraft.model_validate_json(response.text)
         except Exception as exc:
-            message = str(exc)
-            if "404" not in message and "429" not in message and "500" not in message and "503" not in message:
-                raise
-    raise RuntimeError("Gemini generation failed after fallback models")
+            status = gemini_status_code(exc)
+            if (
+                status not in FALLBACK_GEMINI_CODES
+                and not is_retryable_gemini_status(status)
+            ):
+                raise RuntimeError(
+                    f"Gemini request failed for {model}: {safe_gemini_error(exc)}"
+                ) from exc
+            failures.append((model, exc))
+
+    details = "; ".join(
+        f"{model}: {safe_gemini_error(error)}" for model, error in failures
+    )
+    retryable = next(
+        (
+            error
+            for _, error in failures
+            if is_retryable_gemini_status(gemini_status_code(error))
+        ),
+        None,
+    )
+    if retryable:
+        raise RuntimeError(
+            f"Gemini models temporarily unavailable: {details}"
+        ) from retryable
+    cause = failures[-1][1]
+    raise RuntimeError(f"No configured Gemini model is available: {details}") from cause
 
 
 def gemini_with_retry(api_key: str, candidate: dict, tier: str) -> LessonDraft:
@@ -193,9 +271,17 @@ def gemini_with_retry(api_key: str, candidate: dict, tier: str) -> LessonDraft:
         try:
             return gemini_generate(api_key, candidate, tier)
         except Exception as exc:
-            message = str(exc)
-            if not any(code in message for code in ("429", "500", "503")):
+            if not has_retryable_gemini_cause(exc):
                 raise
+            if attempt == 4:
+                raise RuntimeError(
+                    f"Gemini retries exhausted for {tier}: {safe_gemini_error(exc)}"
+                ) from exc
+            print(
+                f"Gemini transient error for {tier}, retry "
+                f"{attempt + 1}/5: {safe_gemini_error(exc)}",
+                file=sys.stderr,
+            )
             time.sleep(2 ** attempt)
     raise RuntimeError(f"Gemini retries exhausted for {tier}")
 

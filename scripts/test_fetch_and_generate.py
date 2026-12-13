@@ -1,0 +1,154 @@
+import unittest
+from types import SimpleNamespace
+from unittest.mock import Mock, patch
+
+import fetch_and_generate as pipeline
+
+
+class GeminiApiError(Exception):
+    def __init__(self, code: int, message: str):
+        self.code = code
+        super().__init__(message)
+
+
+def sample_draft() -> pipeline.LessonDraft:
+    return pipeline.LessonDraft(
+        title="Daily English Practice",
+        paragraph_index=[
+            ["Daily practice helps learners build confidence."],
+            ["Short lessons make new words easier to remember."],
+            ["Regular review can support steady progress."],
+        ],
+        glossary={
+            f"term{index}": {
+                "word": f"term{index}",
+                "pos": "noun",
+                "ipa": "/tɜːm/",
+                "meaning_zh": "詞語",
+            }
+            for index in range(15)
+        },
+        vocabulary=[
+            {
+                "word": f"word{index}",
+                "pos": "noun",
+                "ipa": "/wɜːd/",
+                "meaning_zh": "單字",
+                "example": "A useful example sentence.",
+            }
+            for index in range(5)
+        ],
+        key_pattern={
+            "pattern": "This helps learners.",
+            "explanation_zh": "說明",
+            "example": "Practice helps learners.",
+        },
+        quiz=[
+            {
+                "question": "What supports learning?",
+                "options": ["Practice", "Noise", "Delay", "None"],
+                "answer_index": 0,
+            },
+            {
+                "question": "What can review help with?",
+                "options": ["Memory", "Weather", "Traffic", "None"],
+                "answer_index": 0,
+            },
+        ],
+        discussion_prompts=[
+            {"question": "How do you study?", "sample_answer": "I read daily.", "checklist": ["clear"]},
+            {"question": "What helps memory?", "sample_answer": "Regular review.", "checklist": ["relevant"]},
+        ],
+    )
+
+
+class GeminiGenerationTests(unittest.TestCase):
+    def test_404_uses_the_current_fallback_model(self):
+        draft = sample_draft()
+        client = SimpleNamespace(
+            models=SimpleNamespace(
+                generate_content=Mock(
+                    side_effect=[
+                        GeminiApiError(404, "HTTP 404 model unavailable"),
+                        SimpleNamespace(text=draft.model_dump_json()),
+                    ]
+                )
+            )
+        )
+        with patch("google.genai.Client", return_value=client):
+            result = pipeline.gemini_generate(
+                "test-key",
+                {"title": "Test article", "text": "Test source"},
+                "basic",
+            )
+
+        model_names = [
+            item.kwargs["model"]
+            for item in client.models.generate_content.call_args_list
+        ]
+        self.assertEqual(model_names, list(pipeline.GEMINI_MODELS))
+        self.assertEqual(result.title, draft.title)
+
+    def test_exhausted_model_fallback_reports_models_and_status(self):
+        client = SimpleNamespace(
+            models=SimpleNamespace(
+                generate_content=Mock(
+                    side_effect=[
+                        GeminiApiError(404, "HTTP 404 model unavailable"),
+                        GeminiApiError(404, "HTTP 404 model unavailable"),
+                    ]
+                )
+            )
+        )
+        with patch("google.genai.Client", return_value=client):
+            with self.assertRaisesRegex(RuntimeError, "HTTP 404") as error:
+                pipeline.gemini_generate(
+                    "test-key",
+                    {"title": "Test article", "text": "Test source"},
+                    "basic",
+                )
+
+        for model in pipeline.GEMINI_MODELS:
+            self.assertIn(model, str(error.exception))
+
+    def test_transient_api_error_is_retried(self):
+        draft = sample_draft()
+        with (
+            patch.object(
+                pipeline,
+                "gemini_generate",
+                side_effect=[GeminiApiError(429, "HTTP 429 quota"), draft],
+            ) as generate,
+            patch.object(pipeline.time, "sleep") as sleep,
+        ):
+            result = pipeline.gemini_with_retry(
+                "test-key",
+                {"title": "Test article", "text": "Test source"},
+                "basic",
+            )
+
+        self.assertEqual(result.title, draft.title)
+        self.assertEqual(generate.call_count, 2)
+        sleep.assert_called_once_with(1)
+
+    def test_safe_error_summary_redacts_api_keys(self):
+        api_key = "AIza" + "A" * 35
+        message = pipeline.safe_gemini_error(
+            GeminiApiError(403, f"Request rejected for key={api_key}")
+        )
+
+        self.assertNotIn(api_key, message)
+        self.assertIn("[REDACTED", message)
+
+    def test_status_parser_ignores_unrelated_numbers(self):
+        self.assertIsNone(
+            pipeline.gemini_status_code(RuntimeError("Invalid response at column 404"))
+        )
+        self.assertEqual(
+            pipeline.gemini_status_code(RuntimeError("429 RESOURCE_EXHAUSTED")),
+            "429",
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

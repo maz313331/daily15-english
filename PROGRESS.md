@@ -57,10 +57,13 @@
 - 修正 Telegram 失敗通知不得退回群組的路由，新增管理員專用 `TELEGRAM_ADMIN_CHAT_ID`；3 個 mock 單元測試通過（無真實網路請求）
 - 公開 RSS 候選擷取實測找到 3 篇合格候選（Guardian、NPR），未寫入教材或歷史紀錄
 - `edge-tts` 使用合成英文測試成功，產生 313,200-byte 暫存 MP3 後已刪除
-- 真實 Gemini 生成與 Telegram 訊息尚未執行；需待最後設定 Secrets 並經確認後再測
+- GitHub Actions 首次真實生成嘗試（run 49109246623）在 Gemini 模型請求失敗，未產生教材或提交資料；log 顯示 `GEMINI_API_KEY` 已注入但遮蔽，不能據此確認 Key 有效
+- 對照 Google 官方模型生命週期：`gemini-2.0-flash` 已於 2026-06-01 關閉，`gemini-2.5-flash` 已於 2026-12-01 退役；改用仍支援結構化輸出的 `gemini-3.5-flash-lite` 與 `gemini-3.6-flash`
+- 新增 Gemini 錯誤碼／模型名稱診斷並遮蔽日誌中的 Key；5 項 Gemini mock 測試加上 3 項 Telegram mock 測試共 8 項通過
+- 修正後尚未重新執行 Actions；重跑 `force=true` 會再次呼叫 Gemini 並使用額度；Telegram 仍未設定
 
-### 後續建議順序（API / Secrets 留到最後）
+### 後續建議順序
+- 重新執行 GitHub Actions（`force=true`）驗證新模型可完成三版教材並提交；確認 Google AI Studio 用量
 - 在實際 Android／iPhone 裝置確認安裝與離線啟動體驗
-- 設定 Secrets 前先確認 Gemini／Telegram 服務與費用；之後才執行真實教材管線及推播驗證
 - 已將不同電腦／手機登入同步進度列入 `SPEC.MD` 後續階段，並比較 Supabase、Firebase、Appwrite、自建後端、GitHub 與 JSON 備份；Supabase 暫列首選候選，尚未申請、建立專案或上傳資料
-- 最後才設定 GitHub Repository Secrets：`GEMINI_API_KEY`；Telegram 整體為選配，啟用時成功群組通知使用 `TELEGRAM_CHAT_ID`，管理員失敗通知使用 `TELEGRAM_ADMIN_CHAT_ID`
+- Gemini Secret 已由使用者確認設定；Telegram 整體為選配，若啟用，成功群組通知使用 `TELEGRAM_CHAT_ID`，管理員失敗通知使用 `TELEGRAM_ADMIN_CHAT_ID`
