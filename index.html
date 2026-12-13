@@ -7,7 +7,7 @@
     <meta name="description" content="Daily15 English - 每天十五分鐘英文閱讀練習" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icons/daily15-192.png" />
-    <link rel="stylesheet" href="./styles.css?v=2" />
+    <link rel="stylesheet" href="./styles.css?v=3" />
     <title>Daily15 English</title>
   </head>
   <body>
@@ -16,12 +16,12 @@
         <div>
           <p class="eyebrow">DAILY15 ENGLISH</p>
           <h1 id="lessonTitle">載入今日教材中...</h1>
-          <p id="levelBadge" class="level-badge">尚未測驗</p>
+          <p id="levelBadge" class="level-badge">尚未估級</p>
         </div>
         <div class="topbar-actions">
           <button id="profileButton" class="secondary-button" type="button">成員：default</button>
           <button id="backupButton" class="secondary-button" type="button">資料備份</button>
-          <button id="placementButton" class="secondary-button" type="button">程度測驗</button>
+          <button id="placementButton" class="secondary-button" type="button">閱讀估級</button>
           <button id="installApp" class="secondary-button" type="button" aria-label="安裝 Daily15 App" hidden>安裝 App</button>
           <div class="timer" aria-live="polite">
             <span id="timerText">15:00</span>
@@ -113,20 +113,21 @@
       <div class="placement-content">
         <div class="placement-heading">
           <div>
-            <p class="section-label">初始程度評估</p>
-            <h2 id="placementTitle">英文程度測驗</h2>
+            <p class="section-label">非正式閱讀程度評估</p>
+            <h2 id="placementTitle">閱讀程度估級</h2>
           </div>
           <button id="closePlacement" class="icon-button" type="button" aria-label="關閉程度測驗">×</button>
         </div>
         <div id="placementQuestionView">
-          <p class="placement-intro">共 10 題，會依答題結果調整題目難度。結果只保存在這台裝置，不會呼叫 AI。</p>
+          <p class="placement-intro">共 12 題，依答題結果調整難度，建議預留約 10 分鐘。題庫涵蓋 A2–C1 閱讀理解；結果只供選教材參考，不是正式 CEFR 檢定，也不評量聽力、口說或寫作。結果只保存在這台裝置，不會呼叫 AI。</p>
           <p id="placementProgress" class="placement-progress"></p>
+          <p id="placementPassage" class="placement-passage"></p>
           <h3 id="placementPrompt" class="placement-prompt"></h3>
           <div id="placementOptions" class="placement-options"></div>
           <p id="placementFeedback" class="placement-feedback" aria-live="polite"></p>
         </div>
         <div id="placementResultView" class="placement-result" hidden>
-          <p class="section-label">評估完成</p>
+          <p class="section-label">閱讀估級完成</p>
           <h3 id="placementResultLevel"></h3>
           <p id="placementResultSummary"></p>
           <button id="restartPlacement" class="secondary-button" type="button">重新測驗</button>
@@ -173,6 +174,6 @@
         </div>
       </div>
     </dialog>
-    <script src="./app.js?v=6"></script>
+    <script src="./app.js?v=7"></script>
   </body>
 </html>

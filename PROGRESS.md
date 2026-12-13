@@ -16,7 +16,7 @@
 - 新增 IndexedDB 單字複習：到期排序、每日最多 8 張、不認識 1 天／模糊 3 天／熟練 7 天後 21 天並可標記掌握
 - 閱讀滿 60 秒且完成 2 題測驗後，當日核心單字自動加入字庫；閱讀 glossary 可手動收藏
 - 支援逐句點播、0.8x／1.0x／1.2x 語速與循環跟讀（瀏覽器原生語音）
-- 新增 A2／B1／B2／C1 題庫（每級 6 題）與 10 題自適應程度測驗
+- 新增 CEFR 參照的閱讀程度估級：40 篇原創題（A2／B1／B2／C1 各 10 題），每次自適應作答 12 題
 - 測驗會將估級保存於本機，並自動載入對應 basic／intermediate／advanced 教材；重新測驗可更新結果
 - 加入最多 50 位成員的 slug 管理；目前成員各自隔離程度、IndexedDB 複習卡、閱讀完成狀態及草稿
 - 加入成員專屬 JSON 備份匯出／匯入，白名單輸出學習資料，不輸出 API Key；匯入驗證 schema_version 並按更新時間戳合併
@@ -29,7 +29,9 @@
 - 驗證執行：`python scripts/validate_project.py`
 - 本機 PWA：首頁、索引及基礎教材 JSON 均回傳 HTTP 200
 - JavaScript 語法：通過 `node --check app.js`
-- 自適應程度測驗：24 題題庫結構驗證通過；瀏覽器完成 10 題流程、估級及本機保存測試
+- 閱讀估級測驗：題庫包含主旨、細節、推論及語境詞義；結果標示為非正式閱讀估級，不提供 CEFR 證書或聽說寫評量
+- 瀏覽器實測完成 12 題閱讀估級流程，結果顯示並建議對應教材；測驗中的回饋不揭露答案正誤，測試後已還原本機估級資料
+- 專案驗證腳本、9 項 Python 單元測試、`node --check app.js`、`node --check sw.js` 及 `git diff --check` 全部通過
 - 瀏覽器實測：新增 `Test Profile` 後收藏單字，只在該成員顯示；切回 `default` 字庫仍為空
 - 瀏覽器實測：基礎／中級難度切換成功
 - 瀏覽器實測：精讀頁、離線詞彙與雙題測驗成功載入
@@ -64,7 +66,7 @@
 - 第三次 Actions run [49111552866](https://github.com/maz313331/daily15-english/actions/runs/49111552866) 使用修正後版本成功；教材生成及提交步驟皆通過
 - 自動提交 [2ef6b959](https://github.com/maz313331/daily15-english/commit/2ef6b959f07b7d97134b5a33d3a41cf3de92f647)，包含 2026-12-13 basic／intermediate／advanced 三版 JSON、三個 MP3、索引與來源歷史更新
 - Repository 已改為 Public，GitHub Pages 已上線；瀏覽器確認首頁可讀取 2026-12-13 最新教材，basic／intermediate／advanced 三個難度均載入成功。實機手機安裝及離線播放尚未測試；Telegram 仍未設定
-- 已建立多人試用 SOP：包含 10 題初步程度測驗、建議級別對照、手機／離線測試及回報格式；測驗只供教材分級參考，非正式 CEFR 檢定
+- 已建立多人試用 SOP：包含 12 題閱讀估級、建議級別對照、手機／離線測試及回報格式；估級只供教材分級參考，非正式 CEFR 檢定
 
 ### 後續建議順序
 - 將 [小規模試用 SOP](./BETA_TESTING_SOP.md) 分享給 2–5 位試用者，收集不同程度的難度回饋與問題重現步驟

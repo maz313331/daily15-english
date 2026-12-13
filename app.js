@@ -24,6 +24,15 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 const MEMBERS_KEY = "daily15-members";
 const ACTIVE_MEMBER_KEY = "daily15-current-member";
 const PLACEMENT_BANDS = ["A2", "B1", "B2", "C1"];
+const PLACEMENT_QUESTION_COUNT = 12;
+const PLACEMENT_BANK_SIZE = 40;
+const PLACEMENT_QUESTIONS_PER_BAND = 10;
+const PLACEMENT_QUESTION_TYPES = new Set([
+  "main_idea",
+  "detail",
+  "inference",
+  "vocabulary",
+]);
 const PERSONAL_LEVELS = ["A2", "A2+", "B1", "B1+", "B2", "C1"];
 
 function showToast(message) {
@@ -115,7 +124,7 @@ async function switchMember(memberId) {
   if (state.userLevel && !PERSONAL_LEVELS.includes(state.userLevel)) {
     state.userLevel = null;
   }
-  $("#levelBadge").textContent = state.userLevel ? `個人等級 ${state.userLevel}` : "尚未測驗";
+  $("#levelBadge").textContent = state.userLevel ? `閱讀估級 ${state.userLevel}` : "尚未估級";
   renderMemberControls();
   await loadLesson(state.userLevel ? tierForLevel(state.userLevel) : "basic");
   $("#profileDialog").close();
@@ -545,27 +554,45 @@ function speakText(text, sentence = null) {
 }
 
 function validatePlacementQuestions(questions) {
-  if (!Array.isArray(questions) || questions.length !== 24) {
-    throw new Error("程度測驗題庫必須正好包含 24 題。");
+  if (!Array.isArray(questions) || questions.length !== PLACEMENT_BANK_SIZE) {
+    throw new Error(`閱讀估級題庫必須正好包含 ${PLACEMENT_BANK_SIZE} 題。`);
   }
   for (const band of PLACEMENT_BANDS) {
     const bandQuestions = questions.filter((question) => question.level === band);
-    if (bandQuestions.length !== 6) {
-      throw new Error(`${band} 題庫必須包含 6 題。`);
+    if (bandQuestions.length !== PLACEMENT_QUESTIONS_PER_BAND) {
+      throw new Error(`${band} 題庫必須包含 ${PLACEMENT_QUESTIONS_PER_BAND} 題。`);
+    }
+    for (const type of PLACEMENT_QUESTION_TYPES) {
+      const count = bandQuestions.filter((question) => question.type === type).length;
+      if (count < 2) {
+        throw new Error(`${band} 題庫的 ${type} 題型至少需要 2 題。`);
+      }
     }
   }
+  const typeCounts = new Map(
+    [...PLACEMENT_QUESTION_TYPES].map((type) => [type, 0])
+  );
   for (const question of questions) {
     if (
       !question.id
+      || typeof question.passage !== "string"
+      || question.passage.trim().split(/\s+/).length < 15
       || !question.question
+      || !PLACEMENT_QUESTION_TYPES.has(question.type)
       || !Array.isArray(question.options)
       || question.options.length !== 4
+      || question.options.some((option) => typeof option !== "string" || !option.trim())
+      || new Set(question.options.map((option) => option.trim().toLowerCase())).size !== 4
       || !Number.isInteger(question.answer_index)
       || question.answer_index < 0
       || question.answer_index > 3
     ) {
       throw new Error(`程度測驗題目格式錯誤：${question.id || "未知題目"}`);
     }
+    typeCounts.set(question.type, typeCounts.get(question.type) + 1);
+  }
+  if ([...typeCounts.values()].some((count) => count < 8)) {
+    throw new Error("閱讀估級題庫每種閱讀能力題型至少需要 8 題。");
   }
 }
 
@@ -613,7 +640,7 @@ function choosePlacementQuestion() {
 
 function renderPlacementQuestion() {
   const question = choosePlacementQuestion();
-  if (!question || state.placement.responses.length >= 10) {
+  if (!question || state.placement.responses.length >= PLACEMENT_QUESTION_COUNT) {
     finishPlacementTest();
     return;
   }
@@ -621,17 +648,27 @@ function renderPlacementQuestion() {
   state.placement.currentQuestion = question;
   state.placement.asked.add(question.id);
   $("#placementProgress").textContent =
-    `第 ${state.placement.responses.length + 1} / 10 題 · 難度 ${question.level}`;
+    `第 ${state.placement.responses.length + 1} / ${PLACEMENT_QUESTION_COUNT} 題`;
+  $("#placementPassage").textContent = question.passage;
   $("#placementPrompt").textContent = question.question;
   $("#placementFeedback").textContent = "";
   const options = $("#placementOptions");
   options.replaceChildren();
-  question.options.forEach((text, index) => {
+  const shuffledOptions = question.options.map((text, originalIndex) => ({
+    text,
+    originalIndex,
+  }));
+  for (let index = shuffledOptions.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [shuffledOptions[index], shuffledOptions[swapIndex]] =
+      [shuffledOptions[swapIndex], shuffledOptions[index]];
+  }
+  shuffledOptions.forEach(({ text, originalIndex }) => {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "placement-option";
     button.textContent = text;
-    button.addEventListener("click", () => answerPlacementQuestion(index));
+    button.addEventListener("click", () => answerPlacementQuestion(originalIndex));
     options.append(button);
   });
 }
@@ -644,12 +681,10 @@ function answerPlacementQuestion(selectedIndex) {
     level: question.level,
     correct,
   });
-  $("#placementOptions").querySelectorAll("button").forEach((button, index) => {
+  $("#placementOptions").querySelectorAll("button").forEach((button) => {
     button.disabled = true;
-    if (index === question.answer_index) button.classList.add("correct");
-    if (index === selectedIndex && !correct) button.classList.add("incorrect");
   });
-  $("#placementFeedback").textContent = correct ? "答對了" : "再熟悉一下這個觀念";
+  $("#placementFeedback").textContent = "答案已記錄";
   state.placement.currentDifficulty = Math.max(
     0,
     Math.min(
@@ -657,10 +692,10 @@ function answerPlacementQuestion(selectedIndex) {
       state.placement.currentDifficulty + (correct ? 1 : -1)
     )
   );
-  state.placement.timeoutId = setTimeout(renderPlacementQuestion, 500);
+  state.placement.timeoutId = setTimeout(renderPlacementQuestion, 300);
 }
 
-function determinePersonalLevel(responses) {
+function determineReadingLevel(responses) {
   const estimatedAbility = responses.reduce((total, response) => {
     const difficulty = PLACEMENT_BANDS.indexOf(response.level);
     return total + difficulty + (response.correct ? 0.5 : -0.5);
@@ -676,7 +711,7 @@ function determinePersonalLevel(responses) {
 
 function finishPlacementTest() {
   const { responses } = state.placement;
-  const level = determinePersonalLevel(responses);
+  const level = determineReadingLevel(responses);
   const correctCount = responses.filter((response) => response.correct).length;
   const tier = tierForLevel(level);
   state.userLevel = level;
@@ -689,10 +724,10 @@ function finishPlacementTest() {
     showToast("測驗結果無法儲存於此瀏覽器");
   }
 
-  $("#levelBadge").textContent = `個人等級 ${level}`;
-  $("#placementResultLevel").textContent = `你的初始程度：${level}`;
+  $("#levelBadge").textContent = `閱讀估級 ${level}`;
+  $("#placementResultLevel").textContent = `你的初步閱讀估級：${level}`;
   $("#placementResultSummary").textContent =
-    `答對 ${correctCount} / 10 題。已為你選擇 ${tier} 教材；可隨時重新測驗。`;
+    `答對 ${correctCount} / ${PLACEMENT_QUESTION_COUNT} 題，已建議 ${tier} 閱讀教材。此結果只供閱讀分級參考，非正式 CEFR 檢定。`;
   $("#placementQuestionView").hidden = true;
   $("#placementResultView").hidden = false;
   loadLesson(tier).catch(handleLoadError);
@@ -704,7 +739,7 @@ async function initialize() {
     loadMemberProfiles();
     state.userLevel = localStorage.getItem(levelStorageKey());
     if (state.userLevel && PERSONAL_LEVELS.includes(state.userLevel)) {
-      $("#levelBadge").textContent = `個人等級 ${state.userLevel}`;
+      $("#levelBadge").textContent = `閱讀估級 ${state.userLevel}`;
     } else {
       state.userLevel = null;
     }
@@ -981,7 +1016,7 @@ async function importMemberBackup(file) {
     localStorage.setItem(levelStorageKey(), backup.settings.level);
     localStorage.setItem(levelUpdatedAtKey(), new Date(backup.settings.updatedAt).toISOString());
     state.userLevel = backup.settings.level;
-    $("#levelBadge").textContent = `個人等級 ${state.userLevel}`;
+    $("#levelBadge").textContent = `閱讀估級 ${state.userLevel}`;
     levelChanged = true;
   }
 

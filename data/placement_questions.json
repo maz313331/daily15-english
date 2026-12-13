@@ -2,183 +2,530 @@
   {
     "id": "a2-01",
     "level": "A2",
-    "question": "Mina ___ breakfast at seven every morning.",
-    "options": ["eat", "eats", "eating", "ate"],
-    "answer_index": 1
+    "type": "main_idea",
+    "passage": "Emma used to buy a sandwich near her office every day. Last month, she began bringing lunch from home. She says it saves money, and she enjoys choosing fresh vegetables herself.",
+    "question": "Why did Emma change her lunch routine?",
+    "options": [
+      "She wants to save money and choose her own food.",
+      "The office stopped selling sandwiches.",
+      "She does not like vegetables.",
+      "Her office moved to another town."
+    ],
+    "answer_index": 0
   },
   {
     "id": "a2-02",
     "level": "A2",
-    "question": "There ___ two books on the table.",
-    "options": ["is", "are", "was", "be"],
+    "type": "detail",
+    "passage": "On Saturdays, the town museum opens at 10 a.m. and closes at 4 p.m. Children under twelve enter free. The small café closes earlier, at 3 p.m., so visitors should eat before then.",
+    "question": "What time does the café close?",
+    "options": ["At 2 p.m.", "At 3 p.m.", "At 4 p.m.", "At 10 a.m."],
     "answer_index": 1
   },
   {
     "id": "a2-03",
     "level": "A2",
-    "question": "They went home ___ the meeting ended.",
-    "options": ["after", "during", "between", "until"],
+    "type": "inference",
+    "passage": "The sky was dark when Leo left the sports hall. He checked his phone and saw that the weather app expected rain in twenty minutes. He put up his jacket hood and walked toward the bus stop.",
+    "question": "Why did Leo put up his hood?",
+    "options": [
+      "He thought rain would start soon.",
+      "The sun was too bright.",
+      "He wanted to go swimming.",
+      "The bus driver asked him to."
+    ],
     "answer_index": 0
   },
   {
     "id": "a2-04",
     "level": "A2",
-    "question": "I have lived here ___ 2022.",
-    "options": ["for", "since", "at", "from"],
-    "answer_index": 1
+    "type": "vocabulary",
+    "passage": "The path to the lake is narrow. Two people cannot walk side by side, so they take turns and walk in a line.",
+    "question": "What does \"narrow\" mean here?",
+    "options": ["Not wide", "Very clean", "Far away", "Easy to find"],
+    "answer_index": 0
   },
   {
     "id": "a2-05",
     "level": "A2",
-    "question": "The blue bag is ___ than the black one.",
-    "options": ["light", "lighter", "lightest", "more light"],
-    "answer_index": 1
+    "type": "main_idea",
+    "passage": "Several families started a garden behind the community center. They grow tomatoes, beans, and flowers together. Each family can take some vegetables home, and children learn how plants grow.",
+    "question": "What is the main idea of the passage?",
+    "options": [
+      "Families are sharing a garden and learning together.",
+      "The community center is closing.",
+      "Children are buying vegetables at a market.",
+      "Flowers grow faster than tomatoes."
+    ],
+    "answer_index": 0
   },
   {
     "id": "a2-06",
     "level": "A2",
-    "question": "What does “borrow” mean?",
-    "options": [
-      "Give something away forever",
-      "Take something and return it later",
-      "Buy something at a lower price",
-      "Make something by hand"
-    ],
+    "type": "detail",
+    "passage": "Bus 18 leaves the station at 8:15 every weekday morning. It stops outside the hospital before going to the university. On Sundays, the first bus leaves one hour later.",
+    "question": "When does the weekday bus leave the station?",
+    "options": ["At 7:15", "At 8:15", "At 9:15", "At 10:15"],
     "answer_index": 1
+  },
+  {
+    "id": "a2-07",
+    "level": "A2",
+    "type": "inference",
+    "passage": "Nina's kitchen shelf was almost empty. She borrowed a cookbook from the library and wrote a shopping list after reading a recipe for vegetable soup.",
+    "question": "What will Nina probably do next?",
+    "options": [
+      "Buy ingredients and make the soup.",
+      "Return the cookbook without reading it.",
+      "Open a new library.",
+      "Throw away her shopping list."
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "a2-08",
+    "level": "A2",
+    "type": "vocabulary",
+    "passage": "The school asks students to return borrowed books by Friday. If a book is overdue, students cannot borrow another until they bring it back.",
+    "question": "What does \"overdue\" mean?",
+    "options": [
+      "Returned later than the expected time",
+      "New and not yet read",
+      "Missing from the library",
+      "Damaged by water"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "a2-09",
+    "level": "A2",
+    "type": "detail",
+    "passage": "The walking club will meet this Sunday at 9 a.m. Members should bring water and wear comfortable shoes. The group will start in front of the public library, not at the park.",
+    "question": "Where will the group meet?",
+    "options": [
+      "In front of the public library",
+      "Inside the sports hall",
+      "At the park entrance",
+      "Near the train station"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "a2-10",
+    "level": "A2",
+    "type": "main_idea",
+    "passage": "Mika practices the piano for fifteen minutes after dinner each day. At first, she could play only one short song. After a few months, she learned several songs and felt more confident.",
+    "question": "What helped Mika improve at the piano?",
+    "options": [
+      "Practicing regularly",
+      "Buying a larger dinner",
+      "Playing only once a month",
+      "Changing her school"
+    ],
+    "answer_index": 0
   },
   {
     "id": "b1-01",
     "level": "B1",
-    "question": "If it rains tomorrow, we ___ at home.",
-    "options": ["stayed", "would stay", "will stay", "have stayed"],
-    "answer_index": 2
+    "type": "main_idea",
+    "passage": "The city has opened a bicycle library near its central train station. Residents can borrow a bike for up to two weeks for a small fee. The program is designed for commuters who want to cycle to nearby offices instead of taking a crowded bus.",
+    "question": "What is the main purpose of the bicycle library?",
+    "options": [
+      "To give commuters another way to travel short distances",
+      "To teach people how to repair trains",
+      "To sell expensive bicycles to visitors",
+      "To replace every bus in the city"
+    ],
+    "answer_index": 0
   },
   {
     "id": "b1-02",
     "level": "B1",
-    "question": "He asked me where I ___ the keys.",
-    "options": ["put", "have put", "had put", "will put"],
-    "answer_index": 2
+    "type": "detail",
+    "passage": "A local museum will host a free talk about ocean animals on Thursday evening. The doors open at 6:30, and the talk starts at 7. People do not need to book a seat, but space is limited to the first eighty visitors.",
+    "question": "How many visitors can attend the talk?",
+    "options": ["Up to 60", "Up to 80", "Up to 100", "Up to 180"],
+    "answer_index": 1
   },
   {
     "id": "b1-03",
     "level": "B1",
-    "question": "“Although the train was late, we arrived on time.” What does “although” show?",
-    "options": ["A contrast", "A result", "A reason", "A choice"],
+    "type": "inference",
+    "passage": "At 5:45 each evening, a bakery places its unsold bread in a basket by the door. A sign asks customers to pay what they can. The owner says the bread is still fresh, and she would rather share it than throw it away.",
+    "question": "What can be inferred about the bakery owner?",
+    "options": [
+      "She wants to reduce food waste and help customers.",
+      "She plans to stop baking bread.",
+      "She believes all customers should work at the bakery.",
+      "She only sells bread in the morning."
+    ],
     "answer_index": 0
   },
   {
     "id": "b1-04",
     "level": "B1",
-    "question": "I wish I ___ more time to read.",
-    "options": ["have", "will have", "had", "am having"],
-    "answer_index": 2
+    "type": "vocabulary",
+    "passage": "The new bus service has been reliable so far. It has arrived within five minutes of its planned time on almost every weekday this month.",
+    "question": "What does \"reliable\" mean in this passage?",
+    "options": [
+      "It can be depended on.",
+      "It is very expensive.",
+      "It travels only at night.",
+      "It is difficult to use."
+    ],
+    "answer_index": 0
   },
   {
     "id": "b1-05",
     "level": "B1",
-    "question": "The company is considering ___ a smaller office.",
-    "options": ["move", "to move", "moving", "moved"],
-    "answer_index": 2
+    "type": "main_idea",
+    "passage": "A school cafeteria has added two vegetarian meals to its weekly menu. Students suggested the change through an online survey. The cafeteria manager will review the number of meals chosen before deciding whether to keep them next term.",
+    "question": "Why did the cafeteria add vegetarian meals?",
+    "options": [
+      "Students requested more choices.",
+      "The school stopped serving lunch.",
+      "The manager wanted to close the kitchen.",
+      "All students refused to eat meat."
+    ],
+    "answer_index": 0
   },
   {
     "id": "b1-06",
     "level": "B1",
-    "question": "By the time we arrived, the film ___.",
-    "options": ["starts", "has started", "had started", "will start"],
-    "answer_index": 2
+    "type": "detail",
+    "passage": "The community center offers free computer lessons on Tuesday and Thursday mornings. Each lesson lasts one hour. Visitors should bring a phone or laptop if they have one, but the center can lend a device.",
+    "question": "On which days are the computer lessons held?",
+    "options": [
+      "Monday and Wednesday",
+      "Tuesday and Thursday",
+      "Wednesday and Friday",
+      "Saturday and Sunday"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": "b1-07",
+    "level": "B1",
+    "type": "inference",
+    "passage": "Maya sent her project draft to a teammate a week before the deadline. She asked for comments and left two evenings free in her schedule to make changes.",
+    "question": "Why did Maya send the draft early?",
+    "options": [
+      "She wanted time to use her teammate's feedback.",
+      "She had already missed the deadline.",
+      "She did not want anyone to read the project.",
+      "She planned to cancel the project."
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "b1-08",
+    "level": "B1",
+    "type": "vocabulary",
+    "passage": "The outdoor concert was postponed because of heavy rain. The organizers moved it to the following Saturday and emailed all ticket holders.",
+    "question": "What does \"postponed\" mean?",
+    "options": [
+      "Moved to a later time",
+      "Made shorter",
+      "Cancelled forever",
+      "Started earlier"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "b1-09",
+    "level": "B1",
+    "type": "detail",
+    "passage": "Customers who bring a reusable cup to Green Street Café receive a ten percent discount on hot drinks. The offer does not apply to bottled juice or food. The café introduced the discount at the start of May.",
+    "question": "Which purchase receives the discount?",
+    "options": [
+      "A hot drink in a reusable cup",
+      "A bottle of juice",
+      "A sandwich without a drink",
+      "Any item bought in May"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "b1-10",
+    "level": "B1",
+    "type": "main_idea",
+    "passage": "The central library has started a book pickup service for people who cannot stay long. Readers reserve a book online and collect it from a desk near the entrance. The library hopes the service will make borrowing easier for busy families.",
+    "question": "What is the new library service meant to do?",
+    "options": [
+      "Make it quicker to collect reserved books",
+      "Stop people from borrowing books",
+      "Replace the library with an online shop",
+      "Offer free books to every family"
+    ],
+    "answer_index": 0
   },
   {
     "id": "b2-01",
     "level": "B2",
-    "question": "Had she known about the delay, she ___ an earlier train.",
-    "options": ["takes", "would have taken", "will take", "has taken"],
-    "answer_index": 1
+    "type": "main_idea",
+    "passage": "A design company tested a four-day workweek for three months. Employees worked the same total hours but held fewer meetings. The company reported that projects were completed on time, although managers said the trial was too short to show whether the change would work year-round.",
+    "question": "What is the passage mainly about?",
+    "options": [
+      "A limited trial produced promising results, but longer testing is needed.",
+      "The company permanently reduced everyone's weekly hours.",
+      "Managers concluded that meetings should never happen.",
+      "The trial proved that all firms should use a four-day week."
+    ],
+    "answer_index": 0
   },
   {
     "id": "b2-02",
     "level": "B2",
-    "question": "The report, ___ was released on Monday, contains new findings.",
-    "options": ["that", "what", "which", "who"],
-    "answer_index": 2
+    "type": "detail",
+    "passage": "In a survey of 120 employees, 78 said they experienced fewer interruptions at home, while 62 reported saving time on travel. The survey asked about one recent month and did not compare employees' performance ratings.",
+    "question": "How many employees said they saved travel time?",
+    "options": ["62", "78", "120", "140"],
+    "answer_index": 0
   },
   {
     "id": "b2-03",
     "level": "B2",
-    "question": "Her explanation was plausible, but the evidence was ___ to confirm it.",
-    "options": ["insufficient", "inevitable", "reluctant", "conventional"],
+    "type": "inference",
+    "passage": "A neighborhood planted hundreds of trees to reduce summer heat. Three years later, many young trees were still healthy, but several had died during dry months. The city is now choosing species that need less water and planning regular care.",
+    "question": "What does the city's new plan suggest?",
+    "options": [
+      "Planting trees works better when long-term maintenance is included.",
+      "The city has decided that trees cannot reduce heat.",
+      "All young trees should be removed immediately.",
+      "Dry weather has ended in the neighborhood."
+    ],
     "answer_index": 0
   },
   {
     "id": "b2-04",
     "level": "B2",
-    "question": "Not until the lights went out ___ the problem.",
-    "options": ["we noticed", "did we notice", "we had noticed", "noticed we"],
-    "answer_index": 1
+    "type": "vocabulary",
+    "passage": "The new flood barriers will not prevent every flood, but they should mitigate damage to homes near the river by slowing the water.",
+    "question": "What does \"mitigate\" mean?",
+    "options": [
+      "Make something less severe",
+      "Measure something precisely",
+      "Cause something to happen",
+      "Move something to another place"
+    ],
+    "answer_index": 0
   },
   {
     "id": "b2-05",
     "level": "B2",
-    "question": "The new rule may inadvertently create extra work. What does “inadvertently” mean?",
-    "options": ["Intentionally", "Without meaning to", "Only temporarily", "In a careful way"],
-    "answer_index": 1
+    "type": "main_idea",
+    "passage": "Instead of adding more bus routes, the city changed the timetable on its busiest lines. Buses now arrive more regularly during rush hour. Officials say the change improved reliability, but they will examine passenger numbers before deciding whether more vehicles are necessary.",
+    "question": "What is the main point of the passage?",
+    "options": [
+      "Changing schedules improved service, and future changes depend on passenger data.",
+      "The city has removed every bus route.",
+      "Officials have decided to buy more vehicles immediately.",
+      "Passengers no longer use buses during rush hour."
+    ],
+    "answer_index": 0
   },
   {
     "id": "b2-06",
     "level": "B2",
-    "question": "Despite ___ several warnings, the team continued with the plan.",
-    "options": ["receive", "received", "having received", "to receive"],
+    "type": "detail",
+    "passage": "Researchers placed air-quality sensors in six classrooms for twelve weeks. They recorded readings every ten minutes and compared rooms with open windows to rooms using mechanical ventilation. The study did not measure students' test scores.",
+    "question": "How long did the researchers collect readings?",
+    "options": ["Six weeks", "Ten weeks", "Twelve weeks", "Twenty weeks"],
     "answer_index": 2
+  },
+  {
+    "id": "b2-07",
+    "level": "B2",
+    "type": "inference",
+    "passage": "Volunteers counted birds in a park every weekend. Counts were lower after several rainy mornings, but the birds were seen again when the weather cleared. The project leader cautioned that the data covered only one season.",
+    "question": "What is the most reasonable conclusion?",
+    "options": [
+      "Weather may affect how many birds volunteers observe.",
+      "The bird population definitely disappeared.",
+      "Rain permanently drove all birds away.",
+      "The volunteers counted birds in every season."
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "b2-08",
+    "level": "B2",
+    "type": "vocabulary",
+    "passage": "The contract uses an ambiguous phrase about delivery dates. The buyer and seller interpret it differently, so both sides have asked a lawyer to clarify the wording.",
+    "question": "What does \"ambiguous\" mean?",
+    "options": [
+      "Open to more than one interpretation",
+      "Written in a very large font",
+      "Impossible to change",
+      "Clearly explained"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "b2-09",
+    "level": "B2",
+    "type": "detail",
+    "passage": "The library's quiet study room is open from 8 a.m. to 8 p.m. on weekdays. Visitors need a library card to enter, but they do not need to reserve a seat. The room is closed on public holidays.",
+    "question": "What does a visitor need to enter the study room?",
+    "options": [
+      "A library card",
+      "A paid reservation",
+      "A laptop from the library",
+      "A staff member's written letter"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "b2-10",
+    "level": "B2",
+    "type": "main_idea",
+    "passage": "A city museum has added audio guides and clearer signs in several languages. The changes followed visitor feedback that some exhibits were difficult to understand. The museum will compare visitor comments next year before expanding the program.",
+    "question": "Why did the museum add new guides and signs?",
+    "options": [
+      "Visitors said some exhibits were hard to understand.",
+      "The museum plans to remove its exhibits.",
+      "The museum is closing its information desk.",
+      "Visitors asked for longer opening hours."
+    ],
+    "answer_index": 0
   },
   {
     "id": "c1-01",
     "level": "C1",
-    "question": "Seldom ___ such a complex challenge.",
-    "options": ["we have faced", "have we faced", "we faced", "did faced we"],
-    "answer_index": 1
+    "type": "main_idea",
+    "passage": "Recommendation systems are often described as neutral mirrors of user preference. Yet the signals they prioritize—such as clicks, viewing time, or explicit ratings—shape what appears next. A feed may therefore become more varied only when designers deliberately value exposure beyond immediate engagement.",
+    "question": "What is the central argument?",
+    "options": [
+      "Recommendation systems influence content diversity through their design choices.",
+      "Users' preferences are impossible to measure.",
+      "Click data should never be collected.",
+      "All recommendation systems show identical content."
+    ],
+    "answer_index": 0
   },
   {
     "id": "c1-02",
     "level": "C1",
-    "question": "Her argument rests on the ___ that access alone guarantees success.",
-    "options": ["premise", "aftermath", "outcome", "threshold"],
+    "type": "detail",
+    "passage": "A research team followed 300 households for six months. Participants who received weekly energy reports reduced electricity use by an average of 4 percent compared with their own baseline. The study did not determine whether the reduction continued after the reports stopped.",
+    "question": "What did the study leave unanswered?",
+    "options": [
+      "Whether the reduction lasted after reports ended",
+      "How many households took part",
+      "How long the study lasted",
+      "Whether electricity use changed during the study"
+    ],
     "answer_index": 0
   },
   {
     "id": "c1-03",
     "level": "C1",
-    "question": "The findings are not so much disputed ___ interpreted differently.",
-    "options": ["than", "as", "but", "or"],
-    "answer_index": 1
+    "type": "inference",
+    "passage": "A pilot reading program raised attendance in one district, where local teachers had received extra planning time. The report recommends a larger trial but warns that the district's unusually strong library network may have contributed to the result.",
+    "question": "Why does the report recommend a larger trial?",
+    "options": [
+      "The pilot's success may depend on conditions not found elsewhere.",
+      "The pilot showed that reading programs never work.",
+      "Teachers refused to take part in the pilot.",
+      "The library network was not involved in the district."
+    ],
+    "answer_index": 0
   },
   {
     "id": "c1-04",
     "level": "C1",
-    "question": "___ the proposal to pass, additional funding would still be required.",
-    "options": ["Were", "Would", "Had", "Should have"],
+    "type": "vocabulary",
+    "passage": "The committee issued a provisional schedule while it waits for final budget figures. The dates may change once the funding decision is confirmed.",
+    "question": "What does \"provisional\" mean here?",
+    "options": [
+      "Temporary and subject to change",
+      "Final and impossible to revise",
+      "Secret and unavailable to staff",
+      "Unrelated to the budget"
+    ],
     "answer_index": 0
   },
   {
     "id": "c1-05",
     "level": "C1",
-    "question": "The spokesperson gave an equivocal response. What does “equivocal” mean?",
+    "type": "main_idea",
+    "passage": "A hybrid-work policy can widen access to jobs by reducing commuting demands, but it may also shift coordination costs onto teams. The policy's value therefore depends less on a universal office-versus-home rule than on whether managers make expectations, meeting practices, and support explicit.",
+    "question": "What does the author mainly suggest?",
     "options": [
-      "Clear and direct",
-      "Open to more than one interpretation",
-      "Strongly emotional",
-      "Based on recent evidence"
+      "Hybrid work requires deliberate team practices to deliver its benefits.",
+      "All employees should work from home permanently.",
+      "Commuting is the only factor in job access.",
+      "Managers should avoid setting expectations."
     ],
-    "answer_index": 1
+    "answer_index": 0
   },
   {
     "id": "c1-06",
     "level": "C1",
-    "question": "The project was postponed, ostensibly because of budget constraints. What does “ostensibly” suggest?",
+    "type": "detail",
+    "passage": "The transport study compared travel times on three routes during April with the same routes in February. Median journey time fell by six minutes, although the report notes that road repairs were completed on one route between the two measurement periods.",
+    "question": "What event may have affected one route's result?",
     "options": [
-      "Apparently or as stated",
-      "Without any possible reason",
-      "After careful measurement",
-      "Against everyone's advice"
+      "Road repairs were completed between measurements.",
+      "The route was removed in April.",
+      "The study measured only weekend travel.",
+      "The median journey became six minutes longer."
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "c1-07",
+    "level": "C1",
+    "type": "inference",
+    "passage": "The company bought carbon credits for emissions it could not yet eliminate. Its report presents the purchase as one part of a transition plan, while also setting targets to reduce fuel use directly. The credits' quality will be reviewed by an independent auditor.",
+    "question": "What can be inferred about the company's approach?",
+    "options": [
+      "It treats credits as a supplement to direct reductions, not a complete substitute.",
+      "It has stopped measuring its own fuel use.",
+      "It considers every carbon credit equally reliable.",
+      "It has already eliminated all emissions."
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "c1-08",
+    "level": "C1",
+    "type": "vocabulary",
+    "passage": "The agency said the project was delayed ostensibly because of a supplier problem. However, internal emails also mention unresolved disagreements about the design.",
+    "question": "What does \"ostensibly\" suggest?",
+    "options": [
+      "The stated reason may not be the whole explanation.",
+      "The project was definitely completed on time.",
+      "The supplier had no connection to the project.",
+      "The reason was confirmed by every employee."
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "c1-09",
+    "level": "C1",
+    "type": "main_idea",
+    "passage": "A public library tracked digital clicks to decide which online services to expand. The figures showed what people opened, not whether they learned from it or found it accessible. Librarians now plan to combine usage data with interviews and feedback from non-users.",
+    "question": "What is the passage mainly arguing?",
+    "options": [
+      "Usage figures need to be combined with other evidence to understand service quality.",
+      "Digital services should be removed from public libraries.",
+      "Interviews provide no useful information.",
+      "Non-users should not be included in service decisions."
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "c1-10",
+    "level": "C1",
+    "type": "detail",
+    "passage": "During a six-week museum trial, 64 percent of visitors who used the translated audio guide said it helped them follow the exhibition. The survey was offered in three languages and completed by 210 visitors, but guide users were more likely to respond than other visitors.",
+    "question": "What limitation does the passage identify?",
+    "options": [
+      "People who used the guide were more likely to answer the survey.",
+      "The trial lasted for an entire year.",
+      "The survey was available in only one language.",
+      "No visitors used the translated guide."
     ],
     "answer_index": 0
   }
