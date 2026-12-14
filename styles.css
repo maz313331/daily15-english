@@ -164,6 +164,23 @@ h2 { margin: 0 0 16px; }
   color: var(--teal-dark);
 }
 
+.article-word {
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  padding: 0 1px;
+  text-decoration: underline dotted var(--teal);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.article-word:hover, .article-word:focus-visible {
+  background: #dff3ee;
+  color: var(--teal-dark);
+}
+
 .glossary-list {
   display: flex;
   flex-wrap: wrap;
@@ -172,6 +189,45 @@ h2 { margin: 0 0 16px; }
   overflow: auto;
   margin-bottom: 12px;
 }
+
+.glossary-hint {
+  margin: -2px 0 10px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.speech-install-help {
+  margin: 0 0 12px;
+  color: var(--ink);
+  font-size: 0.9rem;
+}
+
+.speech-install-help summary {
+  color: var(--teal-dark);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.speech-install-steps {
+  display: grid;
+  gap: 8px;
+  padding: 8px 0 0;
+  line-height: 1.55;
+}
+
+.speech-install-steps h3 {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+}
+
+.speech-install-steps ol {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.speech-install-steps li + li { margin-top: 4px; }
+.speech-install-steps p { margin: 0; color: var(--muted); font-size: 0.85rem; }
 
 .glossary-word {
   border: 1px solid var(--line);
@@ -204,6 +260,7 @@ h2 { margin: 0 0 16px; }
 }
 
 .vocab-card strong { display: block; color: var(--teal-dark); font-size: 1.1rem; }
+.vocab-pronounce { margin: 6px 0; padding: 6px 9px; font-size: 0.8rem; }
 .vocab-card em { display: block; color: var(--muted); margin: 5px 0 8px; }
 .vocab-card small { line-height: 1.5; }
 .vocab-card p { margin: 0 0 10px; line-height: 1.5; }

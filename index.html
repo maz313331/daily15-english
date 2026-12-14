@@ -7,7 +7,7 @@
     <meta name="description" content="Daily15 English - 每天十五分鐘英文閱讀練習" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icons/daily15-192.png" />
-    <link rel="stylesheet" href="./styles.css?v=4" />
+    <link rel="stylesheet" href="./styles.css?v=7" />
     <title>Daily15 English</title>
   </head>
   <body>
@@ -66,6 +66,7 @@
               <label class="speed-control">
                 語速
                 <select id="speechRate" aria-label="朗讀語速">
+                  <option value="0.5">0.5x</option>
                   <option value="0.8">0.8x</option>
                   <option value="1" selected>1.0x</option>
                   <option value="1.2">1.2x</option>
@@ -80,6 +81,28 @@
 
           <aside class="card glossary-card">
             <p class="section-label">離線詞彙</p>
+            <p class="glossary-hint">點擊文章中有底線的詞彙查看解釋、音標與發音；發音需使用裝置提供的英文語音。</p>
+            <details class="speech-install-help">
+              <summary>Android／iPhone 語音安裝步驟</summary>
+              <div class="speech-install-steps">
+                <section>
+                  <h3>Android</h3>
+                  <ol>
+                    <li>開啟「設定」，搜尋「文字轉語音輸出」（Text-to-speech output）。</li>
+                    <li>選擇「Speech Services by Google」或 Google 文字轉語音引擎，點選旁邊的設定圖示。</li>
+                    <li>進入「安裝語音資料」，下載並選擇 English (United States)；不同品牌的選單名稱可能不同。</li>
+                  </ol>
+                </section>
+                <section>
+                  <h3>iPhone／iPad</h3>
+                  <ol>
+                    <li>開啟「設定」→「輔助使用」→「朗讀內容」（部分版本名稱可能不同）→「聲音」。</li>
+                    <li>選擇 English，再選擇想使用的英文語音並下載。</li>
+                  </ol>
+                </section>
+                <p>下載完成後重新開啟瀏覽器再試。語音清單與離線支援依裝置和系統版本而異。</p>
+              </div>
+            </details>
             <div id="glossaryList" class="glossary-list"></div>
             <div id="glossaryDetail" class="glossary-detail">點擊單字查看解釋</div>
           </aside>
@@ -174,6 +197,6 @@
         </div>
       </div>
     </dialog>
-    <script src="./app.js?v=8"></script>
+    <script src="./app.js?v=10"></script>
   </body>
 </html>
