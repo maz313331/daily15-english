@@ -64,6 +64,12 @@ def sample_draft() -> pipeline.LessonDraft:
 
 
 class GeminiGenerationTests(unittest.TestCase):
+    def test_configured_models_include_current_flash_fallback(self):
+        self.assertEqual(
+            pipeline.GEMINI_MODELS,
+            ("gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.8-flash"),
+        )
+
     def test_invalid_glossary_gets_one_correction_before_model_fallback(self):
         draft = sample_draft()
         invalid_data = json.loads(draft.model_dump_json())
@@ -107,6 +113,7 @@ class GeminiGenerationTests(unittest.TestCase):
                 generate_content=Mock(
                     side_effect=[
                         GeminiApiError(404, "HTTP 404 model unavailable"),
+                        GeminiApiError(404, "HTTP 404 model unavailable"),
                         SimpleNamespace(text=draft.model_dump_json()),
                     ]
                 )
@@ -123,7 +130,10 @@ class GeminiGenerationTests(unittest.TestCase):
             item.kwargs["model"]
             for item in client.models.generate_content.call_args_list
         ]
-        self.assertEqual(model_names, list(pipeline.GEMINI_MODELS))
+        self.assertEqual(
+            model_names,
+            list(pipeline.GEMINI_MODELS),
+        )
         self.assertEqual(result.title, draft.title)
 
     def test_exhausted_model_fallback_reports_models_and_status(self):
@@ -131,6 +141,7 @@ class GeminiGenerationTests(unittest.TestCase):
             models=SimpleNamespace(
                 generate_content=Mock(
                     side_effect=[
+                        GeminiApiError(404, "HTTP 404 model unavailable"),
                         GeminiApiError(404, "HTTP 404 model unavailable"),
                         GeminiApiError(404, "HTTP 404 model unavailable"),
                     ]

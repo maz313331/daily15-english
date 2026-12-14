@@ -34,7 +34,11 @@ TIER_CONFIG = {
     "intermediate": ("B1+-B2", "B1+-B2 vocabulary, varied sentence patterns, and clear transitions."),
     "advanced": ("B2+-C1", "B2+-C1 vocabulary, nuanced ideas, and sophisticated sentence patterns."),
 }
-GEMINI_MODELS = ("gemini-3.5-flash-lite", "gemini-3.6-flash")
+GEMINI_MODELS = (
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.8-flash",
+)
 FALLBACK_GEMINI_CODES = {"404"}
 
 
