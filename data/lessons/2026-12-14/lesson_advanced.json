@@ -1,0 +1,245 @@
+{
+  "lesson_id": "2026-12-14_advanced",
+  "date": "2026-12-14",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 179,
+  "source_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+  "category": "Technology",
+  "title": "Meta Resolves Major Outage Affecting Instagram, Facebook, and WhatsApp",
+  "audio_url": "./data/lessons/2026-12-14/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Meta has successfully resolved a widespread technical outage that disrupted core services including Instagram, Facebook, and WhatsApp during the early hours of Monday morning.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Platform monitoring services registered tens of thousands of grievances from users globally shortly after 05:00 GMT, with prominent disruptions concentrated in key markets such as the United States and India.",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "While a spokesperson for the technology conglomerate attributed the disruption to an unspecified technical malfunction and issued a formal apology, the corporation refrained from disclosing the root cause.",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "The cascading failures manifested distinctly across applications: Instagram failed to refresh content entirely, whereas WhatsApp users encountered persistent obstacles regarding message transmission.",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Furthermore, supplementary AI tools, including the Meta AI chatbot and the Muse agent, experienced intermittent connectivity issues.",
+      "start_ms": 28000,
+      "end_ms": 34630
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "This incident underscores the fragility inherent in our increasing reliance on a concentrated oligopoly of digital platforms.",
+      "start_ms": 34630,
+      "end_ms": 41260
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Commercial operations suffered significantly, with advertisers and small business owners reporting severe impediments to campaign management and customer acquisition, particularly in India, Meta's largest user base.",
+      "start_ms": 41260,
+      "end_ms": 48260
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "As digital ecosystems become inextricably linked with global commerce, such infrastructural vulnerabilities pose profound economic repercussions.",
+      "start_ms": 48260,
+      "end_ms": 54500
+    }
+  ],
+  "glossary": {
+    "outage": {
+      "word": "outage",
+      "pos": "noun",
+      "ipa": "/ˈaʊtɪdʒ/",
+      "meaning_zh": "停电，中断"
+    },
+    "conglomerate": {
+      "word": "conglomerate",
+      "pos": "noun",
+      "ipa": "/kənˈɡlɒmərət/",
+      "meaning_zh": "企业集团"
+    },
+    "malfunction": {
+      "word": "malfunction",
+      "pos": "noun",
+      "ipa": "/ˌmælˈfʌŋkʃn/",
+      "meaning_zh": "故障，机能失常"
+    },
+    "refrain": {
+      "word": "refrain",
+      "pos": "verb",
+      "ipa": "/rɪˈfreɪn/",
+      "meaning_zh": "克制，忍住"
+    },
+    "disclose": {
+      "word": "disclose",
+      "pos": "verb",
+      "ipa": "/dɪsˈkləʊz/",
+      "meaning_zh": "透露，公开"
+    },
+    "cascade": {
+      "word": "cascade",
+      "pos": "verb",
+      "ipa": "/kæˈskeɪd/",
+      "meaning_zh": "级联，连续发生"
+    },
+    "manifest": {
+      "word": "manifest",
+      "pos": "verb",
+      "ipa": "/ˈmænɪfest/",
+      "meaning_zh": "显示，表现"
+    },
+    "transmission": {
+      "word": "transmission",
+      "pos": "noun",
+      "ipa": "/trænzˈmɪʃn/",
+      "meaning_zh": "传输，发送"
+    },
+    "intermittent": {
+      "word": "intermittent",
+      "pos": "adjective",
+      "ipa": "/ˌɪntəˈmɪtənt/",
+      "meaning_zh": "间歇的，断断续续的"
+    },
+    "fragility": {
+      "word": "fragility",
+      "pos": "noun",
+      "ipa": "/frəˈdʒɪləti/",
+      "meaning_zh": "脆弱性"
+    },
+    "oligopoly": {
+      "word": "oligopoly",
+      "pos": "noun",
+      "ipa": "/ˌɒlɪˈɡɒpəli/",
+      "meaning_zh": "寡头垄断"
+    },
+    "impediment": {
+      "word": "impediment",
+      "pos": "noun",
+      "ipa": "/ɪmˈpedɪmənt/",
+      "meaning_zh": "阻碍，妨碍"
+    },
+    "acquisition": {
+      "word": "acquisition",
+      "pos": "noun",
+      "ipa": "/ˌækwɪˈzɪʃn/",
+      "meaning_zh": "获得，取得"
+    },
+    "inextricably": {
+      "word": "inextricably",
+      "pos": "adverb",
+      "ipa": "/ˌɪnɪkˈstrɪkəbli/",
+      "meaning_zh": "密不可分地"
+    },
+    "repercussion": {
+      "word": "repercussion",
+      "pos": "noun",
+      "ipa": "/ˌriːpəˈkʌʃn/",
+      "meaning_zh": "反响，影响"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "widespread",
+      "pos": "adjective",
+      "ipa": "/ˈwaɪdsprɛd/",
+      "meaning_zh": "分布广的，普遍的",
+      "example": "The storm caused widespread damage across the region."
+    },
+    {
+      "word": "disrupt",
+      "pos": "verb",
+      "ipa": "/dɪsˈrʌpt/",
+      "meaning_zh": "扰乱，中断",
+      "example": "A sudden power failure can disrupt industrial production."
+    },
+    {
+      "word": "attribute",
+      "pos": "verb",
+      "ipa": "/əˈtrɪbjuːt/",
+      "meaning_zh": "把...归因于",
+      "example": "She attributed her success to hard work and perseverance."
+    },
+    {
+      "word": "inherent",
+      "pos": "adjective",
+      "ipa": "/ɪnˈhɪərənt/",
+      "meaning_zh": "内在的，固有的",
+      "example": "Every financial investment carries inherent risks."
+    },
+    {
+      "word": "vulnerability",
+      "pos": "noun",
+      "ipa": "/ˌvʌlnərəˈbɪləti/",
+      "meaning_zh": "脆弱性，弱点",
+      "example": "Cybersecurity experts identified a major vulnerability in the software."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "While [clause], [main clause]",
+    "explanation_zh": "用于句首表示让步转折，增强学术或高级英语写作的复杂度和平衡感。",
+    "example": "While a spokesperson attributed the disruption to a technical issue, the corporation refrained from disclosing the root cause."
+  },
+  "quiz": [
+    {
+      "question": "Which of the following best describes Meta's response regarding the cause of the outage?",
+      "options": [
+        "They provided a comprehensive technical report immediately.",
+        "They blamed hackers for a cyberattack.",
+        "They issued an apology but refrained from disclosing the root cause.",
+        "They denied that any outage had taken place."
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "What broader concern does the text highlight regarding tech platform outages?",
+      "options": [
+        "Our increasing dependence on a very small pool of major platforms.",
+        "The permanent collapse of global internet infrastructure.",
+        "The complete abandonment of social media by businesses.",
+        "The inability of AI to manage basic text communications."
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "To what extent does modern society's heavy reliance on a few tech giants pose a security risk?",
+      "sample_answer": "Our heavy reliance on a few tech monopolies creates severe vulnerabilities, as a single technical glitch can paralyze global communication and commerce instantly.",
+      "checklist": [
+        "Discusses market concentration",
+        "Evaluates economic and social risks",
+        "Uses advanced vocabulary"
+      ]
+    },
+    {
+      "question": "How can businesses mitigate the impact of unexpected digital platform outages?",
+      "sample_answer": "Companies should diversify their communication channels and utilize multi-cloud strategies to ensure business continuity during platform failures.",
+      "checklist": [
+        "Proposes practical solutions",
+        "Considers business continuity",
+        "Maintains logical coherence"
+      ]
+    }
+  ]
+}

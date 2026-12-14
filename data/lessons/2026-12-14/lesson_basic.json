@@ -1,0 +1,250 @@
+{
+  "lesson_id": "2026-12-14_basic",
+  "date": "2026-12-14",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 137,
+  "source_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+  "category": "Technology",
+  "title": "Meta Fixes Major Outage for Instagram, Facebook and WhatsApp",
+  "audio_url": "./data/lessons/2026-12-14/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Meta has fixed a major technical problem that caused Instagram, Facebook and WhatsApp to stop working for millions of users.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "The outage happened early on Monday morning and lasted for several hours.",
+      "start_ms": 7000,
+      "end_ms": 11680
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Platform monitors received more than 30,000 reports from users around the world.",
+      "start_ms": 11680,
+      "end_ms": 15970
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "People in countries like the US and India could not use the apps.",
+      "start_ms": 15970,
+      "end_ms": 21040
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Some users could not load Instagram at all, while others had trouble sending messages on WhatsApp.",
+      "start_ms": 21040,
+      "end_ms": 27280
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "A spokesperson for Meta said the company solved the problem quickly and apologized to everyone for the inconvenience.",
+      "start_ms": 27280,
+      "end_ms": 34280
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "This problem also affected businesses that use Meta tools for advertising and customer chat.",
+      "start_ms": 34280,
+      "end_ms": 39740
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Many shop owners said their sales went down because they could not run online ads.",
+      "start_ms": 39740,
+      "end_ms": 45590
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Experts say this event shows how much our modern world depends on just a few big tech companies.",
+      "start_ms": 45590,
+      "end_ms": 52590
+    }
+  ],
+  "glossary": {
+    "outage": {
+      "word": "outage",
+      "pos": "noun",
+      "ipa": "/ˈaʊtɪdʒ/",
+      "meaning_zh": "停电，服务中断"
+    },
+    "platform": {
+      "word": "platform",
+      "pos": "noun",
+      "ipa": "/ˈplætfɔːm/",
+      "meaning_zh": "平台"
+    },
+    "resolve": {
+      "word": "resolve",
+      "pos": "verb",
+      "ipa": "/rɪˈzɒlv/",
+      "meaning_zh": "解决"
+    },
+    "issue": {
+      "word": "issue",
+      "pos": "noun",
+      "ipa": "/ˈɪʃuː/",
+      "meaning_zh": "问题，状况"
+    },
+    "spokesperson": {
+      "word": "spokesperson",
+      "pos": "noun",
+      "ipa": "/ˈspəʊkspɜːsn/",
+      "meaning_zh": "发言人"
+    },
+    "apologize": {
+      "word": "apologize",
+      "pos": "verb",
+      "ipa": "/əˈpɒlədʒaɪz/",
+      "meaning_zh": "道歉"
+    },
+    "inconvenience": {
+      "word": "inconvenience",
+      "pos": "noun",
+      "ipa": "/ˌɪnkənˈviːniəns/",
+      "meaning_zh": "不便"
+    },
+    "disrupt": {
+      "word": "disrupt",
+      "pos": "verb",
+      "ipa": "/dɪsˈrʌpt/",
+      "meaning_zh": "中断，扰乱"
+    },
+    "access": {
+      "word": "access",
+      "pos": "verb",
+      "ipa": "/ˈækses/",
+      "meaning_zh": "访问，进入"
+    },
+    "market": {
+      "word": "market",
+      "pos": "noun",
+      "ipa": "/ˈmɑːkɪt/",
+      "meaning_zh": "市场"
+    },
+    "advertiser": {
+      "word": "advertiser",
+      "pos": "noun",
+      "ipa": "/ˈædvətaɪzə(r)/",
+      "meaning_zh": "广告商"
+    },
+    "dependent": {
+      "word": "dependent",
+      "pos": "adjective",
+      "ipa": "/dɪˈpendənt/",
+      "meaning_zh": "依赖的"
+    },
+    "economic": {
+      "word": "economic",
+      "pos": "adjective",
+      "ipa": "/ˌiːkəˈnɒmɪk/",
+      "meaning_zh": "经济的"
+    },
+    "global": {
+      "word": "global",
+      "pos": "adjective",
+      "ipa": "/ˈɡləʊbl/",
+      "meaning_zh": "全球的"
+    },
+    "service": {
+      "word": "service",
+      "pos": "noun",
+      "ipa": "/ˈsɜːvɪs/",
+      "meaning_zh": "服务"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "outage",
+      "pos": "noun",
+      "ipa": "/ˈaʊtɪdʒ/",
+      "meaning_zh": "服务中断",
+      "example": "The internet outage lasted for two hours."
+    },
+    {
+      "word": "resolve",
+      "pos": "verb",
+      "ipa": "/rɪˈzɒlv/",
+      "meaning_zh": "解决",
+      "example": "The company was able to resolve the technical problem."
+    },
+    {
+      "word": "spokesperson",
+      "pos": "noun",
+      "ipa": "/ˈspəʊkspɜːsn/",
+      "meaning_zh": "发言人",
+      "example": "A spokesperson spoke to the news reporters."
+    },
+    {
+      "word": "disrupt",
+      "pos": "verb",
+      "ipa": "/dɪsˈrʌpt/",
+      "meaning_zh": "扰乱",
+      "example": "The bad weather can disrupt travel plans."
+    },
+    {
+      "word": "dependent",
+      "pos": "adjective",
+      "ipa": "/dɪˈpendənt/",
+      "meaning_zh": "依赖的",
+      "example": "Many small businesses are dependent on social media."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "how much + [noun] + depend on + [something]",
+    "explanation_zh": "用来表达某个事物在多大程度上依赖于另一个事物。",
+    "example": "This shows how much our lives depend on technology."
+  },
+  "quiz": [
+    {
+      "question": "Which apps were affected by the outage?",
+      "options": [
+        "Instagram, Facebook and WhatsApp",
+        "X and YouTube",
+        "Microsoft Outlook and Teams",
+        "Google and Gmail"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "What did the Meta spokesperson do?",
+      "options": [
+        "Blamed the users",
+        "Apologized and said they fixed it quickly",
+        "Deleted Facebook",
+        "Closed all accounts"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How do you feel when your favorite social media app stops working?",
+      "sample_answer": "When social media stops working, I feel surprised and slightly disconnected from my friends.",
+      "checklist": [
+        "Use simple sentences to describe feelings",
+        "Give a short reason"
+      ]
+    },
+    {
+      "question": "Why are modern businesses so dependent on online platforms?",
+      "sample_answer": "Businesses depend on online platforms because they need to talk to customers and sell products.",
+      "checklist": [
+        "Explain the business need",
+        "Mention communication"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,16 @@
 {
-  "latest_date": "2026-12-13",
+  "latest_date": "2026-12-14",
   "lessons": [
+    {
+      "date": "2026-12-14",
+      "title": "Meta Fixes Major Outage for Instagram, Facebook and WhatsApp",
+      "category": "Technology",
+      "tiers": {
+        "basic": "data/lessons/2026-12-14/lesson_basic.json",
+        "intermediate": "data/lessons/2026-12-14/lesson_intermediate.json",
+        "advanced": "data/lessons/2026-12-14/lesson_advanced.json"
+      }
+    },
     {
       "date": "2026-12-13",
       "title": "Download with care: fake mobile apps can cost you dear",

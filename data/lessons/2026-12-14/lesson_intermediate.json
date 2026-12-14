@@ -1,0 +1,252 @@
+{
+  "lesson_id": "2026-12-14_intermediate",
+  "date": "2026-12-14",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 157,
+  "source_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+  "category": "Technology",
+  "title": "Meta Resolves Major Outage Affecting Instagram, Facebook, and WhatsApp",
+  "audio_url": "./data/lessons/2026-12-14/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Meta has successfully resolved a widespread technological outage that knocked Instagram, Facebook, and WhatsApp offline in the early hours of Monday morning.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Platform monitor Downdetector received more than 30,000 reports of issues from users shortly after 05:00 GMT.",
+      "start_ms": 7000,
+      "end_ms": 12460
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Although outages were reported globally, countries like the United States and India experienced the highest volume of complaints.",
+      "start_ms": 12460,
+      "end_ms": 19460
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "A company spokesperson stated that the technical issues disrupted various services, forcing millions of people to seek alternative communication channels.",
+      "start_ms": 19460,
+      "end_ms": 26460
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "While Instagram stopped loading entirely for some, others faced frustrating delays when sending messages on WhatsApp.",
+      "start_ms": 26460,
+      "end_ms": 32700
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Furthermore, business tools and advertising platforms experienced severe disruptions, leaving many digital marketers unable to manage their campaigns.",
+      "start_ms": 32700,
+      "end_ms": 39700
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "This incident highlights society's growing dependence on a small number of dominant tech conglomerates.",
+      "start_ms": 39700,
+      "end_ms": 45160
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "As digital infrastructure becomes essential for global commerce, even a brief service failure can generate significant economic consequences.",
+      "start_ms": 45160,
+      "end_ms": 52160
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Meta has since apologized for the inconvenience, though the underlying cause of the technical failure remains undisclosed.",
+      "start_ms": 52160,
+      "end_ms": 58790
+    }
+  ],
+  "glossary": {
+    "outage": {
+      "word": "outage",
+      "pos": "noun",
+      "ipa": "/ˈaʊtɪdʒ/",
+      "meaning_zh": "停电，中断"
+    },
+    "resolve": {
+      "word": "resolve",
+      "pos": "verb",
+      "ipa": "/rɪˈzɒlv/",
+      "meaning_zh": "解决"
+    },
+    "widespread": {
+      "word": "widespread",
+      "pos": "adjective",
+      "ipa": "/ˈwaɪdspred/",
+      "meaning_zh": "分布广的，普遍的"
+    },
+    "disrupt": {
+      "word": "disrupt",
+      "pos": "verb",
+      "ipa": "/dɪsˈrʌpt/",
+      "meaning_zh": "扰乱，中断"
+    },
+    "inconvenience": {
+      "word": "inconvenience",
+      "pos": "noun",
+      "ipa": "/ˌɪnkənˈviːniəns/",
+      "meaning_zh": "不便"
+    },
+    "conglomerate": {
+      "word": "conglomerate",
+      "pos": "noun",
+      "ipa": "/kənˈɡlɒmərət/",
+      "meaning_zh": "企业集团"
+    },
+    "infrastructure": {
+      "word": "infrastructure",
+      "pos": "noun",
+      "ipa": "/ˈɪnfrəstrʌktʃə(r)/",
+      "meaning_zh": "基础设施"
+    },
+    "consequence": {
+      "word": "consequence",
+      "pos": "noun",
+      "ipa": "/ˈkɒnsɪkwəns/",
+      "meaning_zh": "后果"
+    },
+    "undisclosed": {
+      "word": "undisclosed",
+      "pos": "adjective",
+      "ipa": "/ˌʌndɪsˈkləʊzd/",
+      "meaning_zh": "未公开的"
+    },
+    "alternative": {
+      "word": "alternative",
+      "pos": "adjective",
+      "ipa": "/ɔːlˈtɜːnətɪv/",
+      "meaning_zh": "替代的"
+    },
+    "commerce": {
+      "word": "commerce",
+      "pos": "noun",
+      "ipa": "/ˈkɒmɜːs/",
+      "meaning_zh": "商业，贸易"
+    },
+    "frustrating": {
+      "word": "frustrating",
+      "pos": "adjective",
+      "ipa": "/frʌˈstreɪtɪŋ/",
+      "meaning_zh": "令人沮丧的"
+    },
+    "complaint": {
+      "word": "complaint",
+      "pos": "noun",
+      "ipa": "/kəmˈpleɪnt/",
+      "meaning_zh": "投诉，抱怨"
+    },
+    "channel": {
+      "word": "channel",
+      "pos": "noun",
+      "ipa": "/ˈtʃænl/",
+      "meaning_zh": "渠道"
+    },
+    "global": {
+      "word": "global",
+      "pos": "adjective",
+      "ipa": "/ˈɡləʊbl/",
+      "meaning_zh": "全球的"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "outage",
+      "pos": "noun",
+      "ipa": "/ˈaʊtɪdʒ/",
+      "meaning_zh": "停电，运行中断",
+      "example": "The power outage lasted for nearly three hours."
+    },
+    {
+      "word": "resolve",
+      "pos": "verb",
+      "ipa": "/rɪˈzɒlv/",
+      "meaning_zh": "解决，消除",
+      "example": "Tech support helped resolve the software issue quickly."
+    },
+    {
+      "word": "widespread",
+      "pos": "adjective",
+      "ipa": "/ˈwaɪdspred/",
+      "meaning_zh": "广泛的，普遍的",
+      "example": "There is widespread concern about data privacy."
+    },
+    {
+      "word": "disrupt",
+      "pos": "verb",
+      "ipa": "/dɪsˈrʌpt/",
+      "meaning_zh": "打乱，使中断",
+      "example": "Bad weather can disrupt travel plans."
+    },
+    {
+      "word": "infrastructure",
+      "pos": "noun",
+      "ipa": "/ˈɪnfrəstrʌktʃə(r)/",
+      "meaning_zh": "基础设施",
+      "example": "Upgrading digital infrastructure is essential for the economy."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "Although [clause], [clause]",
+    "explanation_zh": "用于表示让步关系，意为“尽管……，但是……”。在B1-B2级别的写作中，能让句子结构更丰富、更有逻辑性。",
+    "example": "Although outages were reported globally, countries like the United States experienced the highest volume of complaints."
+  },
+  "quiz": [
+    {
+      "question": "What platform monitor received more than 30,000 reports of issues?",
+      "options": [
+        "Downdetector",
+        "Metastatus",
+        "X",
+        "BBC"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Which of the following describes the impact on businesses mentioned in the text?",
+      "options": [
+        "Digital marketers could manage their campaigns without delay.",
+        "Sales increased significantly during the morning.",
+        "Advertising platforms and business tools experienced severe disruptions.",
+        "Companies permanently stopped using WhatsApp."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How would your daily routine be affected if WhatsApp and Instagram went down for a whole week?",
+      "sample_answer": "If WhatsApp and Instagram went down for a week, it would be difficult to communicate with my friends and family overseas. I would have to rely on traditional phone calls or emails instead.",
+      "checklist": [
+        "Use conditional sentences (e.g., If..., it would...)",
+        "Mention alternative communication methods",
+        "Discuss personal impact"
+      ]
+    },
+    {
+      "question": "Do you think society relies too much on a few tech companies for daily communication?",
+      "sample_answer": "Yes, I believe we rely too much on major tech giants. When a single company controls multiple popular platforms, a technical failure can disrupt global communication and business.",
+      "checklist": [
+        "State your opinion clearly",
+        "Provide reasons related to business or communication",
+        "Use vocabulary from the text (e.g., dependence, disrupt)"
+      ]
+    }
+  ]
+}
