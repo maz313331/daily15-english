@@ -1,0 +1,301 @@
+{
+  "lesson_id": "2026-12-16_basic",
+  "date": "2026-12-16",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 209,
+  "source_url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+  "category": "Technology",
+  "title": "UK's First Robotic Stone Carving Factory Aims to Revive Dwindling Craft",
+  "audio_url": "./data/lessons/2026-12-16/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Britain is opening its first robot-powered stone factory next year.",
+      "start_ms": 0,
+      "end_ms": 3900
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "The factory will carve decorative stone quickly and at a large scale.",
+      "start_ms": 3900,
+      "end_ms": 8580
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "The founder says the technology will help save a dying heritage craft by creating new jobs.",
+      "start_ms": 8580,
+      "end_ms": 14820
+    },
+    {
+      "id": 4,
+      "paragraph_index": 0,
+      "text": "It will also make the job easier for women, older workers, and people with disabilities.",
+      "start_ms": 14820,
+      "end_ms": 20670
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Gondor Industries is the startup behind this new project.",
+      "start_ms": 20670,
+      "end_ms": 24180
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "The founder, Arka Serezh, says that carved stone will become cheaper and faster to make.",
+      "start_ms": 24180,
+      "end_ms": 30030
+    },
+    {
+      "id": 7,
+      "paragraph_index": 1,
+      "text": "This means more buildings, schools, and cultural centers can use beautiful stone design again.",
+      "start_ms": 30030,
+      "end_ms": 35490
+    },
+    {
+      "id": 8,
+      "paragraph_index": 1,
+      "text": "Experts say that modern construction usually avoids decoration because it costs too much money.",
+      "start_ms": 35490,
+      "end_ms": 40950
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "The new robots use robotic arms to shape decorative stone overnight.",
+      "start_ms": 40950,
+      "end_ms": 45240
+    },
+    {
+      "id": 10,
+      "paragraph_index": 2,
+      "text": "They remove most of the unwanted stone, leaving only a few millimeters for humans to finish.",
+      "start_ms": 45240,
+      "end_ms": 51480
+    },
+    {
+      "id": 11,
+      "paragraph_index": 2,
+      "text": "Work that used to take fifteen hours can now be finished in just three hours.",
+      "start_ms": 51480,
+      "end_ms": 57330
+    },
+    {
+      "id": 12,
+      "paragraph_index": 2,
+      "text": "Human masons still do the careful hand-carving and artistic details.",
+      "start_ms": 57330,
+      "end_ms": 61230
+    },
+    {
+      "id": 13,
+      "paragraph_index": 3,
+      "text": "Stone industry groups have given the new technology a positive welcome.",
+      "start_ms": 61230,
+      "end_ms": 65520
+    },
+    {
+      "id": 14,
+      "paragraph_index": 3,
+      "text": "They believe it will take away the hard physical work and make workshops more productive.",
+      "start_ms": 65520,
+      "end_ms": 71370
+    },
+    {
+      "id": 15,
+      "paragraph_index": 3,
+      "text": "However, some traditional carvers feel worried about losing the early stages of shaping stone.",
+      "start_ms": 71370,
+      "end_ms": 76830
+    },
+    {
+      "id": 16,
+      "paragraph_index": 3,
+      "text": "They believe that making mistakes and solving challenges helps create true art.",
+      "start_ms": 76830,
+      "end_ms": 81510
+    }
+  ],
+  "glossary": {
+    "factory": {
+      "word": "factory",
+      "pos": "noun",
+      "ipa": "/ˈfæktəri/",
+      "meaning_zh": "工厂"
+    },
+    "robot": {
+      "word": "robot",
+      "pos": "noun",
+      "ipa": "/ˈroʊbɑːt/",
+      "meaning_zh": "机器人"
+    },
+    "carve": {
+      "word": "carve",
+      "pos": "verb",
+      "ipa": "/kɑːrv/",
+      "meaning_zh": "雕刻"
+    },
+    "heritage": {
+      "word": "heritage",
+      "pos": "noun",
+      "ipa": "/ˈherɪtɪdʒ/",
+      "meaning_zh": "遗产"
+    },
+    "startup": {
+      "word": "startup",
+      "pos": "noun",
+      "ipa": "/ˈstɑːrtʌp/",
+      "meaning_zh": "创业公司"
+    },
+    "investment": {
+      "word": "investment",
+      "pos": "noun",
+      "ipa": "/ɪnˈvestmənt/",
+      "meaning_zh": "投资"
+    },
+    "architecture": {
+      "word": "architecture",
+      "pos": "noun",
+      "ipa": "/ˈɑːrkɪtektʃər/",
+      "meaning_zh": "建筑学"
+    },
+    "column": {
+      "word": "column",
+      "pos": "noun",
+      "ipa": "/ˈkɑːləm/",
+      "meaning_zh": "圆柱"
+    },
+    "construction": {
+      "word": "construction",
+      "pos": "noun",
+      "ipa": "/kənˈstrʌkʃn/",
+      "meaning_zh": "建设"
+    },
+    "arm": {
+      "word": "arm",
+      "pos": "noun",
+      "ipa": "/ɑːrm/",
+      "meaning_zh": "手臂"
+    },
+    "block": {
+      "word": "block",
+      "pos": "noun",
+      "ipa": "/blɑːk/",
+      "meaning_zh": "块"
+    },
+    "millimetre": {
+      "word": "millimetre",
+      "pos": "noun",
+      "ipa": "/ˈmɪlimiːtər/",
+      "meaning_zh": "毫米"
+    },
+    "intricate": {
+      "word": "intricate",
+      "pos": "adjective",
+      "ipa": "/ˈɪntrɪkət/",
+      "meaning_zh": "错综复杂的"
+    },
+    "physical": {
+      "word": "physical",
+      "pos": "adjective",
+      "ipa": "/ˈfɪzɪkl/",
+      "meaning_zh": "身体的"
+    },
+    "sculptor": {
+      "word": "sculptor",
+      "pos": "noun",
+      "ipa": "/ˈskʌlptər/",
+      "meaning_zh": "雕塑家"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "revive",
+      "pos": "verb",
+      "ipa": "/rɪˈvaɪv/",
+      "meaning_zh": "复兴，使复活",
+      "example": "The city wants to revive its old traditions."
+    },
+    {
+      "word": "dwindling",
+      "pos": "adjective",
+      "ipa": "/ˈdwɪndlɪŋ/",
+      "meaning_zh": "减少的，衰退的",
+      "example": "The company is worried about its dwindling profits."
+    },
+    {
+      "word": "accessible",
+      "pos": "adjective",
+      "ipa": "/əkˈsesəbl/",
+      "meaning_zh": "易接近的，可使用的",
+      "example": "The new park is accessible to people in wheelchairs."
+    },
+    {
+      "word": "efficiency",
+      "pos": "noun",
+      "ipa": "/ɪˈfɪʃnsi/",
+      "meaning_zh": "效率",
+      "example": "New computers can improve office efficiency."
+    },
+    {
+      "word": "productive",
+      "pos": "adjective",
+      "ipa": "/prəˈdʌktɪv/",
+      "meaning_zh": "多产的，有成效的",
+      "example": "She had a very productive morning at work."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "A piece of work that previously took X hours can now be completed in Y.",
+    "explanation_zh": "用来描述某项工作或任务过去需要花费很多时间，现在由于技术或方法改变而大大缩短了时间。",
+    "example": "A task that previously took ten hours can now be completed in two."
+  },
+  "quiz": [
+    {
+      "question": "What is the main goal of the new robot-powered factory?",
+      "options": [
+        "To replace all human stonemasons completely",
+        "To revive a dwindling heritage craft and create new jobs",
+        "To make cheap plastic building materials",
+        "To stop people from building new houses"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How much of the unwanted stone do the robots remove overnight?",
+      "options": [
+        "About 50 percent",
+        "About 75 percent",
+        "About 95 percent",
+        "100 percent"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think robots are helpful or harmful for traditional arts and crafts?",
+      "sample_answer": "I think robots are helpful because they take away the hard physical labor and make production faster, allowing artists to focus on creative details.",
+      "checklist": [
+        "Express a clear opinion",
+        "Give reasons based on the text",
+        "Use target vocabulary like efficiency"
+      ]
+    },
+    {
+      "question": "Would you like to work in a job that uses advanced robots? Why or why not?",
+      "sample_answer": "Yes, I would like to work with advanced technology because it can make my job easier and more productive, but I would still want to learn human skills.",
+      "checklist": [
+        "State personal preference",
+        "Explain the benefits and risks",
+        "Keep sentences clear and simple"
+      ]
+    }
+  ]
+}

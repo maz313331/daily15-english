@@ -1,0 +1,266 @@
+{
+  "lesson_id": "2026-12-16_intermediate",
+  "date": "2026-12-16",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 213,
+  "source_url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+  "category": "Technology",
+  "title": "UK’s First Robotic Stone Carving Factory Aims to Revive Dwindling Craft",
+  "audio_url": "./data/lessons/2026-12-16/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Britain is entering an innovative phase in modern construction with the opening of its first robot-powered stone carving factory next year.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Founded by mechanical engineer Arka Serezh, the startup Gondor Industries aims to revive the dwindling craft of decorative stonemasonry.",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "By using advanced robotic arms to shape raw stone blocks, the company hopes to make ornate stonework affordable once again.",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 0,
+      "text": "Furthermore, this automation makes the physically demanding profession far more accessible to women, older workers, and individuals with disabilities.",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Traditionally, carving ornamental stone was a remarkably slow and backbreaking process.",
+      "start_ms": 28000,
+      "end_ms": 32290
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "The new robotic system takes care of approximately 95 percent of the rough cutting overnight with millimetre precision.",
+      "start_ms": 32290,
+      "end_ms": 38920
+    },
+    {
+      "id": 7,
+      "paragraph_index": 1,
+      "text": "This dramatic improvement reduces a task that previously required 15 hours down to just three hours.",
+      "start_ms": 38920,
+      "end_ms": 44770
+    },
+    {
+      "id": 8,
+      "paragraph_index": 1,
+      "text": "Consequently, human masons can spend less time on exhausting physical labor and focus instead on the intricate, artistic hand-finishing that machines cannot reproduce.",
+      "start_ms": 44770,
+      "end_ms": 51770
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Industry experts and trade associations have given the technology a warm yet thoughtful welcome.",
+      "start_ms": 51770,
+      "end_ms": 57230
+    },
+    {
+      "id": 10,
+      "paragraph_index": 2,
+      "text": "Supporters emphasize that lower production costs will allow architects to reintroduce elegant stone features on civic buildings, universities, and cultural institutions.",
+      "start_ms": 57230,
+      "end_ms": 64230
+    },
+    {
+      "id": 11,
+      "paragraph_index": 2,
+      "text": "Although some traditional carvers express slight concern about losing their direct connection with raw stone, many believe that automation will ultimately protect the craft, creating fresh opportunities for the next generation of stonemasons.",
+      "start_ms": 64230,
+      "end_ms": 71230
+    }
+  ],
+  "glossary": {
+    "innovative": {
+      "word": "innovative",
+      "pos": "adj.",
+      "ipa": "/ˈɪn.ə.və.tɪv/",
+      "meaning_zh": "創新的"
+    },
+    "revive": {
+      "word": "revive",
+      "pos": "v.",
+      "ipa": "/rɪˈvaɪv/",
+      "meaning_zh": "復興；使甦醒"
+    },
+    "dwindling": {
+      "word": "dwindling",
+      "pos": "adj.",
+      "ipa": "/ˈdwɪn.dəl.ɪŋ/",
+      "meaning_zh": "逐漸減少的；萎縮的"
+    },
+    "stonemasonry": {
+      "word": "stonemasonry",
+      "pos": "n.",
+      "ipa": "/ˈstəʊnˌmeɪ.sən.ri/",
+      "meaning_zh": "石工技藝；石雕業"
+    },
+    "ornate": {
+      "word": "ornate",
+      "pos": "adj.",
+      "ipa": "/ɔːˈneɪt/",
+      "meaning_zh": "華麗的；裝飾繁複的"
+    },
+    "automation": {
+      "word": "automation",
+      "pos": "n.",
+      "ipa": "/ˌɔː.təˈmeɪ.ʃən/",
+      "meaning_zh": "自動化"
+    },
+    "accessible": {
+      "word": "accessible",
+      "pos": "adj.",
+      "ipa": "/əkˈses.ə.bəl/",
+      "meaning_zh": "易於接近的；可參與的"
+    },
+    "ornamental": {
+      "word": "ornamental",
+      "pos": "adj.",
+      "ipa": "/ˌɔː.nəˈmen.təl/",
+      "meaning_zh": "裝飾性的"
+    },
+    "precision": {
+      "word": "precision",
+      "pos": "n.",
+      "ipa": "/prɪˈsɪʒ.ən/",
+      "meaning_zh": "精準度"
+    },
+    "intricate": {
+      "word": "intricate",
+      "pos": "adj.",
+      "ipa": "/ˈɪn.trɪ.kət/",
+      "meaning_zh": "複雜精細的"
+    },
+    "reproduce": {
+      "word": "reproduce",
+      "pos": "v.",
+      "ipa": "/ˌriː.prəˈdjuːs/",
+      "meaning_zh": "複製；重現"
+    },
+    "reintroduce": {
+      "word": "reintroduce",
+      "pos": "v.",
+      "ipa": "/ˌriː.ɪn.trəˈdjuːs/",
+      "meaning_zh": "重新引進"
+    },
+    "institution": {
+      "word": "institution",
+      "pos": "n.",
+      "ipa": "/ˌɪn.stɪˈtʃuː.ʃən/",
+      "meaning_zh": "機構"
+    },
+    "ultimately": {
+      "word": "ultimately",
+      "pos": "adv.",
+      "ipa": "/ˈʌl.tɪ.mət.li/",
+      "meaning_zh": "最終"
+    },
+    "generation": {
+      "word": "generation",
+      "pos": "n.",
+      "ipa": "/ˌdʒen.əˈreɪ.ʃən/",
+      "meaning_zh": "世代"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "revive",
+      "pos": "v.",
+      "ipa": "/rɪˈvaɪv/",
+      "meaning_zh": "復興；使甦醒",
+      "example": "The government hopes the new tourism project will revive the local economy."
+    },
+    {
+      "word": "ornate",
+      "pos": "adj.",
+      "ipa": "/ɔːˈneɪt/",
+      "meaning_zh": "華麗的；裝飾繁複的",
+      "example": "The ancient palace was decorated with ornate golden gates."
+    },
+    {
+      "word": "precision",
+      "pos": "n.",
+      "ipa": "/prɪˈsɪʒ.ən/",
+      "meaning_zh": "精準度",
+      "example": "The watchmaker assembled the clock parts with great precision."
+    },
+    {
+      "word": "intricate",
+      "pos": "adj.",
+      "ipa": "/ˈɪn.trɪ.kət/",
+      "meaning_zh": "複雜精細的",
+      "example": "The sculpture features intricate patterns carved into the wooden frame."
+    },
+    {
+      "word": "automation",
+      "pos": "n.",
+      "ipa": "/ˌɔː.təˈmeɪ.ʃən/",
+      "meaning_zh": "自動化",
+      "example": "Factory automation has significantly speeded up the manufacturing process."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "By + V-ing, [subject] + [verb]...",
+    "explanation_zh": "用於說明「透過做某事（手段/方式），主詞得以達到某種目的或結果」。",
+    "example": "By using robotic arms to shape raw stone blocks, the company hopes to make ornate stonework affordable once again."
+  },
+  "quiz": [
+    {
+      "question": "What is the primary role of the robotic arms in the new factory?",
+      "options": [
+        "To perform all delicate hand-finishing work.",
+        "To remove about 95% of the rough stone overnight.",
+        "To replace human stonemasons entirely.",
+        "To transport finished stones to construction sites."
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Why do supporters believe robotic technology will help revive decorative stonemasonry?",
+      "options": [
+        "It makes ornamental stonework cheaper and faster to produce.",
+        "It eliminates the need for human artistic input.",
+        "It replaces natural stone with synthetic plastic materials.",
+        "It forces architects to build smaller buildings."
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think automation helps preserve traditional crafts, or does it diminish their value? Why?",
+      "sample_answer": "I believe automation can actually help preserve traditional crafts when used correctly. By handling heavy and repetitive labor, machines reduce costs and physical strain. This allows human artisans to focus on artistic touches, making unique handcrafted items viable in the modern economy.",
+      "checklist": [
+        "State a clear opinion on automation versus craft preservation.",
+        "Provide at least one reason supporting your view.",
+        "Use relevant vocabulary such as 'artisan', 'craft', or 'efficiency'."
+      ]
+    },
+    {
+      "question": "In what ways can technology make physically demanding professions more inclusive?",
+      "sample_answer": "Technology can perform the most exhausting or dangerous tasks, such as lifting heavy loads or doing rough cutting. This reduces physical barriers, allowing older workers, women, and individuals with physical limitations to enter and stay in the workforce.",
+      "checklist": [
+        "Mention specific physical barriers reduced by technology.",
+        "Identify specific groups of people who benefit from inclusivity.",
+        "Express ideas using clear transitional words."
+      ]
+    }
+  ]
+}

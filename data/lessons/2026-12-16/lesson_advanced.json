@@ -1,0 +1,210 @@
+{
+  "lesson_id": "2026-12-16_advanced",
+  "date": "2026-12-16",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 248,
+  "source_url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+  "category": "Technology",
+  "title": "UK’s First Robotic Stone Factory Set to Revive Dwindling Heritage Craft",
+  "audio_url": "./data/lessons/2026-12-16/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Britain is set to herald a new era in architectural restoration with the launch of its first robot-powered stone carving factory next year. Founded by mechanical engineer Arka Serezh, startup Gondor Industries aims to revitalize a dwindling heritage craft by marrying industrial automation with traditional craftsmanship. By utilizing robotic arms to handle the arduous initial stages of stone shaping, the venture promises to make decorative stonework economically viable for modern construction while rendering the profession more accessible to a broader demographic.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 1,
+      "text": "The technology works by removing approximately 95 percent of excess stone overnight with millimetric precision, leaving human masons to execute intricate finishing touches by hand. This process dramatically reduces labor time, shrinking a task that once took 15 hours down to just three. Industry leaders have largely welcomed the innovation, noting that taking the backbreaking slog out of roughing out stone enables workshops to increase productivity without displacing skilled labor. Instead, the surplus work generated is expected to fund new full-time positions and apprenticeship programs.",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 2,
+      "text": "Nevertheless, the advent of automated stonemasonry has sparked nuanced debate within the artistic community. While proponents highlight how increased efficiency affords artisans financial stability to pursue creative projects, skeptics question whether relying on machines might sever the organic relationship between a carver and the raw material. Furthermore, experts caution that learning to finish machine-shaped blocks should not completely replace comprehensive training in traditional techniques. Ultimately, the integration of robotics may not threaten the craft, but rather usher in a new chapter of architectural generosity.",
+      "start_ms": 14000,
+      "end_ms": 21000
+    }
+  ],
+  "glossary": {
+    "dwindle": {
+      "word": "dwindle",
+      "pos": "verb",
+      "ipa": "/ˈdwɪn.dəl/",
+      "meaning_zh": "逐渐减少，衰落"
+    },
+    "heritage": {
+      "word": "heritage",
+      "pos": "noun",
+      "ipa": "/ˈher.ɪ.tɪdʒ/",
+      "meaning_zh": "遗产，传统"
+    },
+    "mason": {
+      "word": "mason",
+      "pos": "noun",
+      "ipa": "/ˈmeɪ.sən/",
+      "meaning_zh": "石匠"
+    },
+    "arduous": {
+      "word": "arduous",
+      "pos": "adjective",
+      "ipa": "/ˈɑːr.dʒu.əs/",
+      "meaning_zh": "艰苦的，费力的"
+    },
+    "viable": {
+      "word": "viable",
+      "pos": "adjective",
+      "ipa": "/ˈvaɪ.ə.bəl/",
+      "meaning_zh": "切实可行的"
+    },
+    "demographic": {
+      "word": "demographic",
+      "pos": "noun",
+      "ipa": "/ˌdem.əˈɡræf.ɪk/",
+      "meaning_zh": "特定人群，人口特征"
+    },
+    "precision": {
+      "word": "precision",
+      "pos": "noun",
+      "ipa": "/prəˈsɪʒ.ən/",
+      "meaning_zh": "精确，精密度"
+    },
+    "intricate": {
+      "word": "intricate",
+      "pos": "adjective",
+      "ipa": "/ˈɪn.trɪ.kət/",
+      "meaning_zh": "复杂精细的"
+    },
+    "slog": {
+      "word": "slog",
+      "pos": "noun",
+      "ipa": "/slɑːɡ/",
+      "meaning_zh": "艰苦繁重的劳动"
+    },
+    "displace": {
+      "word": "displace",
+      "pos": "verb",
+      "ipa": "/dɪsˈpleɪs/",
+      "meaning_zh": "取代，替代"
+    },
+    "apprenticeship": {
+      "word": "apprenticeship",
+      "pos": "noun",
+      "ipa": "/əˈpren.tɪs.ʃɪp/",
+      "meaning_zh": "学徒期，学徒身份"
+    },
+    "nuanced": {
+      "word": "nuanced",
+      "pos": "adjective",
+      "ipa": "/ˈnuː.ɑːnst/",
+      "meaning_zh": "细致入微的，有微妙差异的"
+    },
+    "artisan": {
+      "word": "artisan",
+      "pos": "noun",
+      "ipa": "/ˈɑːr.t̬ə.zən/",
+      "meaning_zh": "手艺人，工匠"
+    },
+    "skeptic": {
+      "word": "skeptic",
+      "pos": "noun",
+      "ipa": "/ˈskep.tɪk/",
+      "meaning_zh": "持怀疑态度者"
+    },
+    "comprehensive": {
+      "word": "comprehensive",
+      "pos": "adjective",
+      "ipa": "/ˌkɑːm.prəˈhen.sɪv/",
+      "meaning_zh": "全面的，详尽的"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "revitalize",
+      "pos": "verb",
+      "ipa": "/riːˈvaɪ.t̬əl.aɪz/",
+      "meaning_zh": "使恢复生机，使复苏",
+      "example": "The government hopes the new tourism campaign will revitalize the local economy."
+    },
+    {
+      "word": "backbreaking",
+      "pos": "adjective",
+      "ipa": "/ˈbækˌbreɪ.kɪŋ/",
+      "meaning_zh": "极其繁重的，累人的",
+      "example": "Carrying heavy stones up the hill was backbreaking labor for the workers."
+    },
+    {
+      "word": "proponent",
+      "pos": "noun",
+      "ipa": "/prəˈpoʊ.nənt/",
+      "meaning_zh": "支持者，提倡者",
+      "example": "She is a leading proponent of integrating renewable energy into urban planning."
+    },
+    {
+      "word": "accessible",
+      "pos": "adjective",
+      "ipa": "/əkˈses.ə.bəl/",
+      "meaning_zh": "易接近的，可进入的",
+      "example": "Modern tools have made digital art creation far more accessible to amateurs."
+    },
+    {
+      "word": "organic",
+      "pos": "adjective",
+      "ipa": "/ɔːrˈɡæn.ɪk/",
+      "meaning_zh": "自然发展的，紧密结合的",
+      "example": "The design of the building maintains an organic connection to the surrounding landscape."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "By + V-ing ..., S + V ...",
+    "explanation_zh": "表示“通过某种方式或途径，主语做出了某种动作或达到了某种结果”。常置于句首以强调具体手段。",
+    "example": "By utilizing robotic arms to handle the initial stages, the venture promises to make decorative stonework economically viable again."
+  },
+  "quiz": [
+    {
+      "question": "What is the primary objective of Gondor Industries' new robotic stone factory?",
+      "options": [
+        "To replace human stonemasons entirely with artificial intelligence",
+        "To reduce costs and production times so decorative stonework becomes viable again",
+        "To export synthetic construction materials across European markets",
+        "To automate the entire building assembly process without human supervision"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What concern have some critics raised regarding the introduction of carving robots?",
+      "options": [
+        "It might weaken the organic connection between a carver and the raw stone",
+        "It will double the total time needed to finish intricate hand carvings",
+        "It renders traditional stone buildings structurally unsafe",
+        "It forces workshops to decrease overall production volume"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How can robotic technology complement traditional crafts without diminishing human creativity?",
+      "sample_answer": "Robotic technology can handle repetitive and physically exhausting tasks such as roughing out raw materials. By delegating these labor-intensive stages to machines, artisans can save time and energy, allowing them to focus on high-level design, intricate finishing touches, and artistic decision-making.",
+      "checklist": [
+        "Mention of automation for physical/heavy tasks",
+        "Emphasis on human focus for detailed artistry",
+        "Discussion on productivity versus craftsmanship balance"
+      ]
+    },
+    {
+      "question": "Do you think machine-assisted carving changes the artistic value of handcrafted stonework? Why or why not?",
+      "sample_answer": "I believe the artistic value remains intact as long as human judgment drives the final creative choices. While machines precision-cut the bulk of the material, the subtle nuances, textures, and soul of the piece are still imparted by human hands during the finishing phase.",
+      "checklist": [
+        "Clear expression of personal opinion",
+        "Refusal or acceptance of machine input on value",
+        "Reasoning centered on the role of human finishing touches"
+      ]
+    }
+  ]
+}
