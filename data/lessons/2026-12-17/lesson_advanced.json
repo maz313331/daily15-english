@@ -1,0 +1,252 @@
+{
+  "lesson_id": "2026-12-17_advanced",
+  "date": "2026-12-17",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 270,
+  "source_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+  "category": "Technology",
+  "title": "US States File Landmark Lawsuit Against Major AI Developers Over 'Ultrahazardous' Risks",
+  "audio_url": "./data/lessons/2026-12-17/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Four US states have filed an unprecedented joint federal complaint seeking to halt prominent technology conglomerates from developing what they classify as 'ultrahazardous' artificial intelligence systems.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Attorneys general from Kentucky, New Hampshire, New Mexico, and Rhode Island are petitioning the judiciary to mandate stringent safety protocols, including independent external oversight and strict liability for any damages engendered by advanced models.",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "The defendants named in this sweeping litigation encompass prominent domestic entities such as Anthropic, Google parent Alphabet, Meta, OpenAI, and SpaceX, alongside international competitors including Alibaba, DeepSeek, Moonshot AI, and Z.ai.",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Articulating the urgency of the legal action, Rhode Island Attorney General Peter Neronha asserted that the relentless artificial intelligence race poses an immediate menace to societal stability.",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "The complaint underscores that developers themselves have repeatedly cautioned regarding the imminent hazard of autonomous technologies spiralling beyond human containment, yet have allegedly neglected to institute adequate safeguards.",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "By invoking the legal doctrine of ultrahazardous activity—defined as an undertaking that inherently entails a risk of grave harm—the prosecution seeks to compel companies to allocate at least ten percent of their computational resources exclusively toward safety research.",
+      "start_ms": 35000,
+      "end_ms": 42000
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Furthermore, the litigation targets widespread vulnerabilities encompassing public nuisance, negligence, and severe infractions against minors' digital privacy.",
+      "start_ms": 42000,
+      "end_ms": 48630
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "While responding to the allegations, Anthropic reiterated its commitment to safety through pre-release evaluations and independent audits, even as industry leaders openly admit a profound lack of comprehension regarding the internal mechanics of their own neural networks.",
+      "start_ms": 48630,
+      "end_ms": 55630
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "This judicial escalation unfolds against a volatile political backdrop, characterized by stark partisan divisions over regulatory oversight and mounting international anxieties concerning AI-enabled cyber threats targeting global financial infrastructure.",
+      "start_ms": 55630,
+      "end_ms": 62630
+    }
+  ],
+  "glossary": {
+    "congregates": {
+      "word": "congregates",
+      "pos": "verb",
+      "ipa": "/ˈkɒŋɡrɪɡeɪts/",
+      "meaning_zh": "聚集，集合"
+    },
+    "litigation": {
+      "word": "litigation",
+      "pos": "noun",
+      "ipa": "/ˌlɪtɪˈɡeɪʃən/",
+      "meaning_zh": "诉讼，起诉"
+    },
+    "encompass": {
+      "word": "encompass",
+      "pos": "verb",
+      "ipa": "/ɪnˈkʌmpəs/",
+      "meaning_zh": "包含，包围"
+    },
+    "menace": {
+      "word": "menace",
+      "pos": "noun",
+      "ipa": "/ˈmɛnɪs/",
+      "meaning_zh": "威脅，恐嚇"
+    },
+    "containment": {
+      "word": "containment",
+      "pos": "noun",
+      "ipa": "/kənˈteɪnmənt/",
+      "meaning_zh": "控制，阻止"
+    },
+    "doctrine": {
+      "word": "doctrine",
+      "pos": "noun",
+      "ipa": "/ˈdɒktrɪn/",
+      "meaning_zh": "教义，主义，学说"
+    },
+    "entails": {
+      "word": "entails",
+      "pos": "verb",
+      "ipa": "/ɪnˈteɪlz/",
+      "meaning_zh": "牵涉，必要"
+    },
+    "compel": {
+      "word": "compel",
+      "pos": "verb",
+      "ipa": "/kəmˈpɛl/",
+      "meaning_zh": "强迫，迫使"
+    },
+    "computational": {
+      "word": "computational",
+      "pos": "adjective",
+      "ipa": "/ˌkɒmpjuˈteɪʃənəl/",
+      "meaning_zh": "计算的"
+    },
+    "infractions": {
+      "word": "infractions",
+      "pos": "noun",
+      "ipa": "/ɪnˈfrækʃənz/",
+      "meaning_zh": "违背，违法"
+    },
+    "reiterated": {
+      "word": "reiterated",
+      "pos": "verb",
+      "ipa": "/riˈɪtəreɪtɪd/",
+      "meaning_zh": "重申，反复地说"
+    },
+    "audits": {
+      "word": "audits",
+      "pos": "noun",
+      "ipa": "/ˈɔːdɪts/",
+      "meaning_zh": "审计，查账"
+    },
+    "mechanics": {
+      "word": "mechanics",
+      "pos": "noun",
+      "ipa": "/mɪˈkænɪks/",
+      "meaning_zh": "机械学，原理，结构"
+    },
+    "escalation": {
+      "word": "escalation",
+      "pos": "noun",
+      "ipa": "/ˌɛskəˈleɪʃən/",
+      "meaning_zh": "升级，恶化"
+    },
+    "partisan": {
+      "word": "partisan",
+      "pos": "adjective",
+      "ipa": "/ˈpɑːtɪzən/",
+      "meaning_zh": "党派性强的，偏袒的"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "unprecedented",
+      "pos": "adjective",
+      "ipa": "/ʌnˈprɛsɪdɛntɪd/",
+      "meaning_zh": "史无前例的",
+      "example": "The company faced an unprecedented wave of criticism over its new policy."
+    },
+    {
+      "word": "mandate",
+      "pos": "verb",
+      "ipa": "/ˈmændeɪt/",
+      "meaning_zh": "强制执行，授权",
+      "example": "The government decided to mandate stricter emission tests for all vehicles."
+    },
+    {
+      "word": "engendered",
+      "pos": "verb",
+      "ipa": "/ɪnˈdʒɛndəd/",
+      "meaning_zh": "产生，引起",
+      "example": "New regulations engendered widespread debate among industry leaders."
+    },
+    {
+      "word": "spiralling",
+      "pos": "verb",
+      "ipa": "/ˈspaɪrəlɪŋ/",
+      "meaning_zh": "急剧上升或失控盘旋",
+      "example": "Economic instability risks spiralling out of control if left unaddressed."
+    },
+    {
+      "word": "infrastructure",
+      "pos": "noun",
+      "ipa": "/ˈɪnfrəˌstrʌktʃə/",
+      "meaning_zh": "基础设施",
+      "example": "Robust digital infrastructure is vital for modern economic growth."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "Seeking to [verb]...",
+    "explanation_zh": "用于表达主体积极采取行动、试图达成某个重大目标的句型，常用于新闻和法律文体中。",
+    "example": "Four US states have filed an unprecedented joint federal complaint seeking to halt prominent technology conglomerates."
+  },
+  "quiz": [
+    {
+      "question": "What is the primary objective of the joint federal complaint filed by the four US states?",
+      "options": [
+        "To bankrupt major AI companies through heavy fines",
+        "To block firms from developing ultrahazardous AI without adequate safety measures",
+        "To transfer all AI development rights to the Chinese government",
+        "To completely ban artificial intelligence research globally"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What specific resource allocation are the attorneys general demanding from AI firms?",
+      "options": [
+        "At least 50% of corporate revenue for public welfare",
+        "Free AI tools for every citizen in the United States",
+        "At least 10% of computing power to be used specifically for safety research",
+        "Full access to proprietary source code for all state politicians"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "To what extent should governments legally hold AI developers strictly liable for unintended harms caused by their models?",
+      "sample_answer": "Holding developers strictly liable encourages rigorous safety protocols, but overly punitive measures might stifle vital technological innovation.",
+      "checklist": [
+        "Evaluate the balance between safety and innovation",
+        "Discuss the legal concept of strict liability",
+        "Consider international competitiveness"
+      ]
+    },
+    {
+      "question": "How can the international community establish effective oversight when major tech companies admit they do not fully understand how their AI models function?",
+      "sample_answer": "Global cooperation is essential to enforce independent auditing frameworks and transparent testing standards before complex models are deployed publicly.",
+      "checklist": [
+        "Address the black-box nature of advanced neural networks",
+        "Propose collaborative cross-border regulatory bodies",
+        "Emphasize the importance of independent evaluations"
+      ]
+    }
+  ]
+}

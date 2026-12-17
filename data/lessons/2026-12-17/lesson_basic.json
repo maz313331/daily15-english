@@ -1,0 +1,231 @@
+{
+  "lesson_id": "2026-12-17_basic",
+  "date": "2026-12-17",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 256,
+  "source_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+  "category": "Technology",
+  "title": "US States Sue AI Companies Over Safety Risks",
+  "audio_url": "./data/lessons/2026-12-17/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Four US states have filed a legal complaint against major technology companies. They want to stop the development of what they call ultrahazardous artificial intelligence. The states involved are Kentucky, New Hampshire, New Mexico, and Rhode Island.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "The lawsuit names several big firms, including OpenAI, Google, Meta, Anthropic, and SpaceX. It also includes Chinese companies like Alibaba and DeepSeek. The attorneys general say these advanced AI models could cause serious harm to humans and society.",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "The officials are asking a court to make companies use strong safety measures. They want independent checks on new AI systems and strict liability if the models cause damage. They also want companies to use at least ten percent of their computing power for safety research.",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Rhode Island Attorney General Peter Neronha said the AI race poses an immediate danger. He noted that the defendants have warned about AI getting out of control, yet they have not done enough to stop it. New Mexico Attorney General Raul Torrez added that the future of humanity is at stake.",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 2,
+      "text": "The lawsuit also mentions issues with negligence and children's privacy. The states want to stop firms from training high-risk AI until experts prove it is safe. They also want to make sure AI models cannot escape their training environments.",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "In response, an outspoken spokesperson for Anthropic said safety is central to their work. They stated that the company tests its models for dangers before release and works with independent experts. Other technology leaders continue to debate the future rules and risks of artificial intelligence.",
+      "start_ms": 35000,
+      "end_ms": 42000
+    }
+  ],
+  "glossary": {
+    "complaint": {
+      "word": "complaint",
+      "pos": "noun",
+      "ipa": "/kəmˈpleɪnt/",
+      "meaning_zh": "控告，投诉"
+    },
+    "ultrahazardous": {
+      "word": "ultrahazardous",
+      "pos": "adjective",
+      "ipa": "/ˌʌltrəˈhæzərdəs/",
+      "meaning_zh": "极度危险的"
+    },
+    "attorney": {
+      "word": "attorney",
+      "pos": "noun",
+      "ipa": "/əˈtɜːrni/",
+      "meaning_zh": "律师，检察官"
+    },
+    "mandate": {
+      "word": "mandate",
+      "pos": "verb",
+      "ipa": "/ˈmændeɪt/",
+      "meaning_zh": "强制执行，授权"
+    },
+    "liability": {
+      "word": "liability",
+      "pos": "noun",
+      "ipa": "/ˌlaɪəˈbɪləti/",
+      "meaning_zh": "法律责任"
+    },
+    "imminent": {
+      "word": "imminent",
+      "pos": "adjective",
+      "ipa": "/ˈɪmɪnənt/",
+      "meaning_zh": "即将来临的，迫在眉睫的"
+    },
+    "infrastructure": {
+      "word": "infrastructure",
+      "pos": "noun",
+      "ipa": "/ˈɪnfrəstrʌktʃər/",
+      "meaning_zh": "基础设施"
+    },
+    "existence": {
+      "word": "existence",
+      "pos": "noun",
+      "ipa": "/ɪɡˈzɪstəns/",
+      "meaning_zh": "存在"
+    },
+    "negligence": {
+      "word": "negligence",
+      "pos": "noun",
+      "ipa": "/ˈneɡlɪdʒəns/",
+      "meaning_zh": "疏忽，过失"
+    },
+    "mitigate": {
+      "word": "mitigate",
+      "pos": "verb",
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "meaning_zh": "减轻，缓和"
+    },
+    "independent": {
+      "word": "independent",
+      "pos": "adjective",
+      "ipa": "/ˌɪndɪˈpendənt/",
+      "meaning_zh": "独立的"
+    },
+    "verify": {
+      "word": "verify",
+      "pos": "verb",
+      "ipa": "/ˈverɪfaɪ/",
+      "meaning_zh": "核实，证实"
+    },
+    "penalty": {
+      "word": "penalty",
+      "pos": "noun",
+      "ipa": "/ˈpenlti/",
+      "meaning_zh": "惩罚，罚款"
+    },
+    "evaluator": {
+      "word": "evaluator",
+      "pos": "noun",
+      "ipa": "/ɪˈvæljueɪtər/",
+      "meaning_zh": "评估员，鉴定人"
+    },
+    "existential": {
+      "word": "existential",
+      "pos": "adjective",
+      "ipa": "/ˌeɡzɪˈstenʃl/",
+      "meaning_zh": "有关存在的，生存的"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "complaint",
+      "pos": "noun",
+      "ipa": "/kəmˈpleɪnt/",
+      "meaning_zh": "控告，投诉",
+      "example": "Four US states filed a legal complaint against major AI companies."
+    },
+    {
+      "word": "mandate",
+      "pos": "verb",
+      "ipa": "/ˈmændeɪt/",
+      "meaning_zh": "强制要求",
+      "example": "The states are asking the court to mandate safety rules."
+    },
+    {
+      "word": "imminent",
+      "pos": "adjective",
+      "ipa": "/ˈɪmɪnənt/",
+      "meaning_zh": "迫在眉睫的",
+      "example": "Officials warned about the imminent threat of uncontrolled technology."
+    },
+    {
+      "word": "mitigate",
+      "pos": "verb",
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "meaning_zh": "减轻，减缓",
+      "example": "They want new rules to mitigate the risks of advanced systems."
+    },
+    {
+      "word": "verify",
+      "pos": "verb",
+      "ipa": "/ˈverɪfaɪ/",
+      "meaning_zh": "核实，查证",
+      "example": "Experts need to verify that the AI models are reasonably safe."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "want someone to do something",
+    "explanation_zh": "表示“想要某人做某事”，常用于表达愿望或要求。",
+    "example": "They want the court to mandate several safety measures."
+  },
+  "quiz": [
+    {
+      "question": "How many US states filed the complaint against AI companies?",
+      "options": [
+        "Two states",
+        "Four states",
+        "Ten states",
+        "Fifty states"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What do the attorneys general want companies to use for safety research?",
+      "options": [
+        "At least 10% of computing power",
+        "Half of their money",
+        "All of their human workers",
+        "Zero resources"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think governments should control how fast companies develop AI?",
+      "sample_answer": "Yes, I think governments should set rules because AI can be dangerous if it is not tested properly.",
+      "checklist": [
+        "Express an opinion clearly",
+        "Give a reason for the opinion",
+        "Use simple present tense correctly"
+      ]
+    },
+    {
+      "question": "What is the biggest benefit and biggest risk of artificial intelligence in your opinion?",
+      "sample_answer": "The biggest benefit is helping people work faster, but the biggest risk is that we might lose control of it.",
+      "checklist": [
+        "Identify at least one benefit",
+        "Identify at least one risk",
+        "Compare two ideas using conjunctions"
+      ]
+    }
+  ]
+}
