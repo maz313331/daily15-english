@@ -1,6 +1,16 @@
 {
-  "latest_date": "2026-12-17",
+  "latest_date": "2026-12-18",
   "lessons": [
+    {
+      "date": "2026-12-18",
+      "title": "Former Apple Workers Create Their Own Tech Repair Shop",
+      "category": "Technology",
+      "tiers": {
+        "basic": "data/lessons/2026-12-18/lesson_basic.json",
+        "intermediate": "data/lessons/2026-12-18/lesson_intermediate.json",
+        "advanced": "data/lessons/2026-12-18/lesson_advanced.json"
+      }
+    },
     {
       "date": "2026-12-17",
       "title": "US States Sue AI Companies Over Safety Risks",

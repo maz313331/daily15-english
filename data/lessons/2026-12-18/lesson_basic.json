@@ -1,0 +1,294 @@
+{
+  "lesson_id": "2026-12-18_basic",
+  "date": "2026-12-18",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 213,
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+  "category": "Technology",
+  "title": "Former Apple Workers Create Their Own Tech Repair Shop",
+  "audio_url": "./data/lessons/2026-12-18/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Former Apple workers in Maryland have decided to start their own repair shop.",
+      "start_ms": 0,
+      "end_ms": 5070
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "In 2022, their store in Towson became the first Apple store in the United States to form a union.",
+      "start_ms": 5070,
+      "end_ms": 12070
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "However, Apple decided to close the store in 2026.",
+      "start_ms": 12070,
+      "end_ms": 15190
+    },
+    {
+      "id": 4,
+      "paragraph_index": 0,
+      "text": "Workers were very upset and lost their jobs, but they chose to stay together instead of finding other companies.",
+      "start_ms": 15190,
+      "end_ms": 22190
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Now, these workers are launching a worker-owned cooperative named Acore.",
+      "start_ms": 22190,
+      "end_ms": 26090
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "The business is expected to open in Baltimore in early 2027.",
+      "start_ms": 26090,
+      "end_ms": 29990
+    },
+    {
+      "id": 7,
+      "paragraph_index": 1,
+      "text": "In this special type of business, the workers share ownership and make decisions democratically.",
+      "start_ms": 29990,
+      "end_ms": 35450
+    },
+    {
+      "id": 8,
+      "paragraph_index": 1,
+      "text": "They received help from local groups that support cooperative businesses and fair economic opportunities.",
+      "start_ms": 35450,
+      "end_ms": 40910
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "The new shop will fix Apple devices that are no longer covered by warranty.",
+      "start_ms": 40910,
+      "end_ms": 46370
+    },
+    {
+      "id": 10,
+      "paragraph_index": 2,
+      "text": "Workers also plan to sell accessories and hold workshops about digital safety and technology education.",
+      "start_ms": 46370,
+      "end_ms": 52220
+    },
+    {
+      "id": 11,
+      "paragraph_index": 2,
+      "text": "One former employee explained that they want to build an independent shop with their own values.",
+      "start_ms": 52220,
+      "end_ms": 58460
+    },
+    {
+      "id": 12,
+      "paragraph_index": 2,
+      "text": "They want to serve the local community that trusted their repair skills for many years.",
+      "start_ms": 58460,
+      "end_ms": 64310
+    },
+    {
+      "id": 13,
+      "paragraph_index": 3,
+      "text": "Apple claimed it closed the store because the shopping mall had fewer visitors, not because of the union.",
+      "start_ms": 64310,
+      "end_ms": 71310
+    },
+    {
+      "id": 14,
+      "paragraph_index": 3,
+      "text": "The union disagreed and complained to a federal labor board, saying Apple punished them.",
+      "start_ms": 71310,
+      "end_ms": 76770
+    },
+    {
+      "id": 15,
+      "paragraph_index": 3,
+      "text": "While waiting for legal answers, the workers are focusing on building their own future together.",
+      "start_ms": 76770,
+      "end_ms": 82620
+    }
+  ],
+  "glossary": {
+    "union": {
+      "word": "union",
+      "pos": "noun",
+      "ipa": "/ˈjuːnjən/",
+      "meaning_zh": "工會"
+    },
+    "repair": {
+      "word": "repair",
+      "pos": "verb",
+      "ipa": "/rɪˈpeər/",
+      "meaning_zh": "維修；修理"
+    },
+    "cooperative": {
+      "word": "cooperative",
+      "pos": "noun",
+      "ipa": "/koʊˈɑːpərətɪv/",
+      "meaning_zh": "合作社；合作組織"
+    },
+    "ownership": {
+      "word": "ownership",
+      "pos": "noun",
+      "ipa": "/ˈoʊnərʃɪp/",
+      "meaning_zh": "所有權"
+    },
+    "democratically": {
+      "word": "democratically",
+      "pos": "adverb",
+      "ipa": "/ˌdɛməˈkrætɪkli/",
+      "meaning_zh": "民主地"
+    },
+    "warranty": {
+      "word": "warranty",
+      "pos": "noun",
+      "ipa": "/ˈwɔːrənti/",
+      "meaning_zh": "保固；保證書"
+    },
+    "device": {
+      "word": "device",
+      "pos": "noun",
+      "ipa": "/dɪˈvaɪs/",
+      "meaning_zh": "裝置；設備"
+    },
+    "independent": {
+      "word": "independent",
+      "pos": "adjective",
+      "ipa": "/ˌɪndɪˈpɛndənt/",
+      "meaning_zh": "獨立的"
+    },
+    "accessory": {
+      "word": "accessory",
+      "pos": "noun",
+      "ipa": "/əkˈsɛsəri/",
+      "meaning_zh": "配件"
+    },
+    "workshop": {
+      "word": "workshop",
+      "pos": "noun",
+      "ipa": "/ˈwɜːrkʃɑːp/",
+      "meaning_zh": "工作坊；研習會"
+    },
+    "community": {
+      "word": "community",
+      "pos": "noun",
+      "ipa": "/kəˈmjuːnəti/",
+      "meaning_zh": "社區；社群"
+    },
+    "punish": {
+      "word": "punish",
+      "pos": "verb",
+      "ipa": "/ˈpʌnɪʃ/",
+      "meaning_zh": "懲罰；處罰"
+    },
+    "complaint": {
+      "word": "complaint",
+      "pos": "noun",
+      "ipa": "/kəmˈpleɪnt/",
+      "meaning_zh": "投訴；申訴"
+    },
+    "federal": {
+      "word": "federal",
+      "pos": "adjective",
+      "ipa": "/ˈfɛdərəl/",
+      "meaning_zh": "聯邦的"
+    },
+    "legal": {
+      "word": "legal",
+      "pos": "adjective",
+      "ipa": "/ˈliːɡəl/",
+      "meaning_zh": "法律的；合法的"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "cooperative",
+      "pos": "noun",
+      "ipa": "/koʊˈɑːpərətɪv/",
+      "meaning_zh": "合作社",
+      "example": "The farmers joined a cooperative to sell their milk together."
+    },
+    {
+      "word": "union",
+      "pos": "noun",
+      "ipa": "/ˈjuːnjən/",
+      "meaning_zh": "工會",
+      "example": "The factory workers formed a union to ask for better wages."
+    },
+    {
+      "word": "warranty",
+      "pos": "noun",
+      "ipa": "/ˈwɔːrənti/",
+      "meaning_zh": "保固",
+      "example": "My new computer is protected by a two-year warranty."
+    },
+    {
+      "word": "independent",
+      "pos": "adjective",
+      "ipa": "/ˌɪndɪˈpɛndənt/",
+      "meaning_zh": "獨立的",
+      "example": "She decided to open an independent bookstore in her town."
+    },
+    {
+      "word": "ownership",
+      "pos": "noun",
+      "ipa": "/ˈoʊnərʃɪp/",
+      "meaning_zh": "所有權",
+      "example": "Home ownership can provide long-term security for families."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "instead of + verb-ing",
+    "explanation_zh": "「instead of + 動名詞（V-ing）」表示「代替……」或「而不是去做某事」，用來指出某人選擇做某事而放棄另一件事。",
+    "example": "Instead of waiting for help, they fixed the problem themselves."
+  },
+  "quiz": [
+    {
+      "question": "Why did the workers decide to start their own business?",
+      "options": [
+        "They lost their jobs when Apple closed their store.",
+        "Apple asked them to build a new official store.",
+        "They wanted to move to a completely new state.",
+        "They did not like repairing electronic devices."
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "What is special about the new business, Acore?",
+      "options": [
+        "It only sells brand-new mobile phones.",
+        "It is completely owned and run by Apple executives.",
+        "The workers share ownership and make decisions together.",
+        "It offers repair services completely free of charge."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Would you like to work at a worker-owned business? Why or why not?",
+      "sample_answer": "Yes, I would like to work at a worker-owned business because everyone can share the profits and have a voice in important decisions. It creates a fairer work environment where employees feel valued.",
+      "checklist": [
+        "State your opinion clearly (yes or no)",
+        "Give at least one benefit or disadvantage",
+        "Explain how it affects the workers"
+      ]
+    },
+    {
+      "question": "Where do you usually go when your phone or laptop breaks, and why?",
+      "sample_answer": "When my laptop breaks, I usually take it to a small local repair shop. It is often cheaper and faster than sending it back to the big tech company, and I can talk directly to the technician.",
+      "checklist": [
+        "Name the place where you fix devices",
+        "Give reasons such as cost, speed, or trust",
+        "Use simple and clear vocabulary"
+      ]
+    }
+  ]
+}

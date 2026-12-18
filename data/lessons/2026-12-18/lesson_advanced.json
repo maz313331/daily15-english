@@ -1,0 +1,231 @@
+{
+  "lesson_id": "2026-12-18_advanced",
+  "date": "2026-12-18",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 172,
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+  "category": "Technology",
+  "title": "Fired Apple Employees Launch Worker-Owned Rival to Genius Bar",
+  "audio_url": "./data/lessons/2026-12-18/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Former Apple employees who lost their jobs following the closure of the tech giant's pioneering unionized store are establishing a cooperative alternative to the iconic Genius Bar.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Dubbed Acore—a nod to the Apple Coalition of Organized Retail Employees—the venture is slated to open in early 2027 within Baltimore's Hampden district, preceded by community-wide educational workshops.",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "Capitalizing on recent Maryland legislation facilitating limited worker cooperative associations, the initiative operates on democratic governance and shared ownership.",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Co-founder Tyra Reeder emphasized that the enterprise transcends mere corporate replication, aiming instead to cultivate an autonomous ecosystem dedicated to digital literacy, community empowerment, and comprehensive technical support.",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 2,
+      "text": "The Towson location made history in 2022 by becoming Apple's first US store to unionize, eventually securing a collective bargaining agreement before Apple abruptly shuttered the branch in April 2026, attributing the move to deteriorating retail conditions.",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "While Apple maintains the closure was entirely unrelated to union activities and disputed transfer rights, affected employees filed unfair labor practice charges, subsequently choosing collective self-reliance over corporate subjugation by building their own enterprise.",
+      "start_ms": 35000,
+      "end_ms": 42000
+    }
+  ],
+  "glossary": {
+    "pioneering": {
+      "word": "pioneering",
+      "pos": "adjective",
+      "ipa": "/ˌpaɪəˈnɪərɪŋ/",
+      "meaning_zh": "开创性的，先锋的"
+    },
+    "alternative": {
+      "word": "alternative",
+      "pos": "noun",
+      "ipa": "/ɔːlˈtɜːnətɪv/",
+      "meaning_zh": "替代方案，选择"
+    },
+    "slated": {
+      "word": "slated",
+      "pos": "adjective",
+      "ipa": "/sleɪtɪd/",
+      "meaning_zh": "预定，计划"
+    },
+    "preceded": {
+      "word": "preceded",
+      "pos": "verb",
+      "ipa": "/prɪˈsiːdɪd/",
+      "meaning_zh": "在...之前，先于"
+    },
+    "capitalizing": {
+      "word": "capitalizing",
+      "pos": "verb",
+      "ipa": "/ˈkæpɪtəlaɪzɪŋ/",
+      "meaning_zh": "利用，资本化"
+    },
+    "legislation": {
+      "word": "legislation",
+      "pos": "noun",
+      "ipa": "/ˌledʒɪˈsleɪʃn/",
+      "meaning_zh": "立法，法律"
+    },
+    "governance": {
+      "word": "governance",
+      "pos": "noun",
+      "ipa": "/ˈɡʌvənəns/",
+      "meaning_zh": "治理，管理方式"
+    },
+    "transcends": {
+      "word": "transcends",
+      "pos": "verb",
+      "ipa": "/trænˈsendz/",
+      "meaning_zh": "超越，胜过"
+    },
+    "autonomous": {
+      "word": "autonomous",
+      "pos": "adjective",
+      "ipa": "/ɔːˈtɒnəməs/",
+      "meaning_zh": "自治的，自主的"
+    },
+    "ecosystem": {
+      "word": "ecosystem",
+      "pos": "noun",
+      "ipa": "/ˈiːkəʊsɪstəm/",
+      "meaning_zh": "生态系统"
+    },
+    "shuttered": {
+      "word": "shuttered",
+      "pos": "adjective",
+      "ipa": "/ˈʃʌtəd/",
+      "meaning_zh": "关闭的"
+    },
+    "attributing": {
+      "word": "attributing",
+      "pos": "verb",
+      "ipa": "/əˈtrɪbjuːtɪŋ/",
+      "meaning_zh": "归因于，把...归咎于"
+    },
+    "deteriorating": {
+      "word": "deteriorating",
+      "pos": "adjective",
+      "ipa": "/dɪˈtɪəriəreɪtɪŋ/",
+      "meaning_zh": "恶化的"
+    },
+    "disputed": {
+      "word": "disputed",
+      "pos": "adjective",
+      "ipa": "/dɪˈspjuːtɪd/",
+      "meaning_zh": "有争议的"
+    },
+    "subjugation": {
+      "word": "subjugation",
+      "pos": "noun",
+      "ipa": "/ˌsʌbdʒʊˈɡeɪʃn/",
+      "meaning_zh": "征服，奴役，从属"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "cooperative",
+      "pos": "noun",
+      "ipa": "/kəʊˈɒpərətɪv/",
+      "meaning_zh": "合作社",
+      "example": "The workers formed a cooperative to run the bakery democratically."
+    },
+    {
+      "word": "cultivate",
+      "pos": "verb",
+      "ipa": "/ˈkʌltɪveɪt/",
+      "meaning_zh": "培养，耕耘",
+      "example": "They want to cultivate a supportive environment for local artists."
+    },
+    {
+      "word": "empowerment",
+      "pos": "noun",
+      "ipa": "/ɪmˈpaʊəmənt/",
+      "meaning_zh": "授权，自主权",
+      "example": "Community workshops focus on financial empowerment and digital skills."
+    },
+    {
+      "word": "abruptly",
+      "pos": "adverb",
+      "ipa": "/əˈbrʌptli/",
+      "meaning_zh": "突然地，唐突地",
+      "example": "The meeting ended abruptly when the fire alarm went off."
+    },
+    {
+      "word": "subjugation",
+      "pos": "noun",
+      "ipa": "/ˌsʌbdʒʊˈɡeɪʃn/",
+      "meaning_zh": "从属，统治",
+      "example": "They rejected corporate subjugation in favor of independent ownership."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "Dubbed [Name]—a nod to [Reference]—the venture is...",
+    "explanation_zh": "用分词结构插入补充说明，常用于新闻报道中介绍新项目的命名来源及背景。",
+    "example": "Dubbed Nexus—a nod to ancient mythology—the initiative is slated to launch next spring."
+  },
+  "quiz": [
+    {
+      "question": "What is the primary motivation behind the creation of Acore?",
+      "options": [
+        "To partner directly with Apple for official warranty repairs",
+        "To establish an independent, worker-owned cooperative after store closures",
+        "To protest low wages at other retail giants in Baltimore",
+        "To replicate the exact corporate environment of an Apple store"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Why did Apple claim the Towson store was closed?",
+      "options": [
+        "Declining mall conditions and retailer departures",
+        "Failure of employees to meet sales quotas",
+        "Voluntary resignation of the entire staff",
+        "Violation of local health and safety codes"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How can worker-owned cooperatives change the dynamic between employees and major tech corporations?",
+      "sample_answer": "Worker cooperatives shift the balance of power by giving employees complete autonomy and shared equity, allowing them to dictate their own labor conditions rather than relying solely on corporate management.",
+      "checklist": [
+        "Addresses power dynamics",
+        "Mentions employee autonomy",
+        "Considers economic impact"
+      ]
+    },
+    {
+      "question": "What are the potential challenges faced by a startup cooperative competing against an industry titan like Apple?",
+      "sample_answer": "Cooperatives often struggle with initial capital, lack of official brand recognition, and restricted access to proprietary parts or warranty authorizations controlled by major manufacturers.",
+      "checklist": [
+        "Identifies startup capital issues",
+        "Discusses brand competition",
+        "Highlights supply chain or official partnership hurdles"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "lesson_id": "2026-12-18_intermediate",
+  "date": "2026-12-18",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 125,
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+  "category": "Technology",
+  "title": "Fired Apple Employees Launch Worker-Owned Tech Service",
+  "audio_url": "./data/lessons/2026-12-18/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Former Apple employees who lost their jobs after unionizing the tech giant's first store are establishing a rival to the company's famous repair service.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "The new worker cooperative, named Acore, is scheduled to open in early 2027 in Baltimore, Maryland.",
+      "start_ms": 7000,
+      "end_ms": 12850
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "This initiative takes advantage of a recent state law that supports democratically controlled businesses with shared ownership.",
+      "start_ms": 12850,
+      "end_ms": 19480
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Unlike traditional corporate environments, the founders aim to create an independent space focused on community education, digital safety, and reliable repairs for various devices.",
+      "start_ms": 19480,
+      "end_ms": 26480
+    },
+    {
+      "id": 5,
+      "paragraph_index": 2,
+      "text": "The original store in Towson became the first to unionize in 2022, but Apple later announced its closure, citing declining mall conditions.",
+      "start_ms": 26480,
+      "end_ms": 33480
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "While Apple denied allegations of retaliation, the affected workers decided to stick together rather than finding separate jobs, ultimately building their own cooperative enterprise.",
+      "start_ms": 33480,
+      "end_ms": 40480
+    }
+  ],
+  "glossary": {
+    "unionize": {
+      "word": "unionize",
+      "pos": "verb",
+      "ipa": "/ˈjuːniənaɪz/",
+      "meaning_zh": "成立工会"
+    },
+    "cooperative": {
+      "word": "cooperative",
+      "pos": "noun",
+      "ipa": "/koʊˈɑːpərətɪv/",
+      "meaning_zh": "合作社"
+    },
+    "initiative": {
+      "word": "initiative",
+      "pos": "noun",
+      "ipa": "/ɪˈnɪʃətɪv/",
+      "meaning_zh": "倡议，新计划"
+    },
+    "rival": {
+      "word": "rival",
+      "pos": "noun",
+      "ipa": "/ˈraɪvl/",
+      "meaning_zh": "竞争对手"
+    },
+    "authorize": {
+      "word": "authorize",
+      "pos": "verb",
+      "ipa": "/ˈɔːθəraɪz/",
+      "meaning_zh": "授权，批准"
+    },
+    "democratic": {
+      "word": "democratic",
+      "pos": "adjective",
+      "ipa": "/ˌdeməˈkrætɪk/",
+      "meaning_zh": "民主的"
+    },
+    "liability": {
+      "word": "liability",
+      "pos": "noun",
+      "ipa": "/ˌlaɪəˈbɪləti/",
+      "meaning_zh": "责任，债务"
+    },
+    "replicate": {
+      "word": "replicate",
+      "pos": "verb",
+      "ipa": "/ˈreplɪkeɪt/",
+      "meaning_zh": "复制，模仿"
+    },
+    "independent": {
+      "word": "independent",
+      "pos": "adjective",
+      "ipa": "/ˌɪndɪˈpendənt/",
+      "meaning_zh": "独立的"
+    },
+    "warranty": {
+      "word": "warranty",
+      "pos": "noun",
+      "ipa": "/ˈwɔːrənti/",
+      "meaning_zh": "保修，保修单"
+    },
+    "retaliatory": {
+      "word": "retaliatory",
+      "pos": "adjective",
+      "ipa": "/rɪˈtæliətɔːri/",
+      "meaning_zh": "报复性的"
+    },
+    "allegation": {
+      "word": "allegation",
+      "pos": "noun",
+      "ipa": "/ˌæləˈɡeɪʃn/",
+      "meaning_zh": "指控，断言"
+    },
+    "layoff": {
+      "word": "layoff",
+      "pos": "noun",
+      "ipa": "/ˈleɪɔːf/",
+      "meaning_zh": "解雇，失业"
+    },
+    "enterprise": {
+      "word": "enterprise",
+      "pos": "noun",
+      "ipa": "/ˈentərpraɪz/",
+      "meaning_zh": "企业，事业"
+    },
+    "environment": {
+      "word": "environment",
+      "pos": "noun",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "meaning_zh": "环境"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "cooperative",
+      "pos": "noun",
+      "ipa": "/koʊˈɑːpərətɪv/",
+      "meaning_zh": "合作社",
+      "example": "The workers decided to form a cooperative after losing their jobs."
+    },
+    {
+      "word": "rival",
+      "pos": "noun",
+      "ipa": "/ˈraɪvl/",
+      "meaning_zh": "竞争对手",
+      "example": "Their new repair shop will be a direct rival to the corporate service."
+    },
+    {
+      "word": "replicate",
+      "pos": "verb",
+      "ipa": "/ˈreplɪkeɪt/",
+      "meaning_zh": "复制",
+      "example": "They did not want to replicate the stressful corporate environment."
+    },
+    {
+      "word": "allegation",
+      "pos": "noun",
+      "ipa": "/ˌæləˈɡeɪʃn/",
+      "meaning_zh": "指控",
+      "example": "The union made serious allegations regarding the store closure."
+    },
+    {
+      "word": "enterprise",
+      "pos": "noun",
+      "ipa": "/ˈentərpraɪz/",
+      "meaning_zh": "企业",
+      "example": "Starting a worker-owned enterprise requires dedication and planning."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "rather than + doing / noun",
+    "explanation_zh": "用于表达“而不是……”，常用于连接两个对比的动作或选择。",
+    "example": "Instead of finding separate jobs, they decided to build something on their own rather than working for another corporation."
+  },
+  "quiz": [
+    {
+      "question": "What is the name of the new worker co-op started by former Apple employees?",
+      "options": [
+        "Genius Bar",
+        "Acore",
+        "Towson Tech",
+        "Seed Commons"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Why did Apple claim the original store was closed?",
+      "options": [
+        "Because of employee unionization",
+        "Because of declining mall conditions",
+        "Because the workers wanted to quit",
+        "Because the building was too small"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "What are the potential benefits of working in a worker-owned cooperative compared to a traditional corporation?",
+      "sample_answer": "Worker-owned cooperatives offer employees democratic control, shared ownership, and a stronger voice in decision-making, which can lead to higher job satisfaction and a more supportive work culture.",
+      "checklist": [
+        "Mentions democratic control",
+        "Discusses shared ownership",
+        "Compares with traditional companies"
+      ]
+    },
+    {
+      "question": "Do you think employee unionization is effective in the modern tech industry? Why or why not?",
+      "sample_answer": "Yes, unionization helps protect workers' rights and ensures fair wages, but companies sometimes resist these changes, leading to conflicts and store closures.",
+      "checklist": [
+        "Expresses a clear opinion",
+        "Considers pros and cons",
+        "Provides logical reasoning"
+      ]
+    }
+  ]
+}
