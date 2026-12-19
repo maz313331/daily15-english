@@ -1,6 +1,16 @@
 {
-  "latest_date": "2026-12-18",
+  "latest_date": "2026-12-19",
   "lessons": [
+    {
+      "date": "2026-12-19",
+      "title": "Meta Loses Legal Challenge Against Ofcom Fines",
+      "category": "Technology",
+      "tiers": {
+        "basic": "data/lessons/2026-12-19/lesson_basic.json",
+        "intermediate": "data/lessons/2026-12-19/lesson_intermediate.json",
+        "advanced": "data/lessons/2026-12-19/lesson_advanced.json"
+      }
+    },
     {
       "date": "2026-12-18",
       "title": "Former Apple Workers Create Their Own Tech Repair Shop",

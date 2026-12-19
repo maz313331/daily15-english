@@ -1,0 +1,601 @@
+{
+  "lesson_id": "2026-12-19_advanced",
+  "date": "2026-12-19",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 59,
+  "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+  "category": "Technology",
+  "title": "Meta Faces Setback as High Court Dismisses Online Safety Act Legal Challenge",
+  "audio_url": "./data/lessons/2026-12-19/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "The",
+      "start_ms": 0,
+      "end_ms": 700
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "High",
+      "start_ms": 700,
+      "end_ms": 1400
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Court",
+      "start_ms": 1400,
+      "end_ms": 2100
+    },
+    {
+      "id": 4,
+      "paragraph_index": 0,
+      "text": "has",
+      "start_ms": 2100,
+      "end_ms": 2800
+    },
+    {
+      "id": 5,
+      "paragraph_index": 0,
+      "text": "dismissed",
+      "start_ms": 2800,
+      "end_ms": 3500
+    },
+    {
+      "id": 6,
+      "paragraph_index": 0,
+      "text": "a",
+      "start_ms": 3500,
+      "end_ms": 4200
+    },
+    {
+      "id": 7,
+      "paragraph_index": 0,
+      "text": "pivotal",
+      "start_ms": 4200,
+      "end_ms": 4900
+    },
+    {
+      "id": 8,
+      "paragraph_index": 0,
+      "text": "legal",
+      "start_ms": 4900,
+      "end_ms": 5600
+    },
+    {
+      "id": 9,
+      "paragraph_index": 0,
+      "text": "challenge",
+      "start_ms": 5600,
+      "end_ms": 6300
+    },
+    {
+      "id": 10,
+      "paragraph_index": 0,
+      "text": "brought",
+      "start_ms": 6300,
+      "end_ms": 7000
+    },
+    {
+      "id": 11,
+      "paragraph_index": 0,
+      "text": "by",
+      "start_ms": 7000,
+      "end_ms": 7700
+    },
+    {
+      "id": 12,
+      "paragraph_index": 0,
+      "text": "Meta",
+      "start_ms": 7700,
+      "end_ms": 8400
+    },
+    {
+      "id": 13,
+      "paragraph_index": 0,
+      "text": "regarding",
+      "start_ms": 8400,
+      "end_ms": 9100
+    },
+    {
+      "id": 14,
+      "paragraph_index": 0,
+      "text": "the",
+      "start_ms": 9100,
+      "end_ms": 9800
+    },
+    {
+      "id": 15,
+      "paragraph_index": 0,
+      "text": "enforcement",
+      "start_ms": 9800,
+      "end_ms": 10500
+    },
+    {
+      "id": 16,
+      "paragraph_index": 0,
+      "text": "mechanisms",
+      "start_ms": 10500,
+      "end_ms": 11200
+    },
+    {
+      "id": 17,
+      "paragraph_index": 0,
+      "text": "of",
+      "start_ms": 11200,
+      "end_ms": 11900
+    },
+    {
+      "id": 18,
+      "paragraph_index": 0,
+      "text": "the",
+      "start_ms": 11900,
+      "end_ms": 12600
+    },
+    {
+      "id": 19,
+      "paragraph_index": 0,
+      "text": "UK",
+      "start_ms": 12600,
+      "end_ms": 13300
+    },
+    {
+      "id": 20,
+      "paragraph_index": 0,
+      "text": "Online",
+      "start_ms": 13300,
+      "end_ms": 14000
+    },
+    {
+      "id": 21,
+      "paragraph_index": 0,
+      "text": "Safety",
+      "start_ms": 14000,
+      "end_ms": 14700
+    },
+    {
+      "id": 22,
+      "paragraph_index": 0,
+      "text": "Act.",
+      "start_ms": 14700,
+      "end_ms": 15400
+    },
+    {
+      "id": 23,
+      "paragraph_index": 1,
+      "text": "Under",
+      "start_ms": 15400,
+      "end_ms": 16100
+    },
+    {
+      "id": 24,
+      "paragraph_index": 1,
+      "text": "the",
+      "start_ms": 16100,
+      "end_ms": 16800
+    },
+    {
+      "id": 25,
+      "paragraph_index": 1,
+      "text": "legislation,",
+      "start_ms": 16800,
+      "end_ms": 17500
+    },
+    {
+      "id": 26,
+      "paragraph_index": 1,
+      "text": "regulatory",
+      "start_ms": 17500,
+      "end_ms": 18200
+    },
+    {
+      "id": 27,
+      "paragraph_index": 1,
+      "text": "penalties",
+      "start_ms": 18200,
+      "end_ms": 18900
+    },
+    {
+      "id": 28,
+      "paragraph_index": 1,
+      "text": "can",
+      "start_ms": 18900,
+      "end_ms": 19600
+    },
+    {
+      "id": 29,
+      "paragraph_index": 1,
+      "text": "reach",
+      "start_ms": 19600,
+      "end_ms": 20300
+    },
+    {
+      "id": 30,
+      "paragraph_index": 1,
+      "text": "ten",
+      "start_ms": 20300,
+      "end_ms": 21000
+    },
+    {
+      "id": 31,
+      "paragraph_index": 1,
+      "text": "percent",
+      "start_ms": 21000,
+      "end_ms": 21700
+    },
+    {
+      "id": 32,
+      "paragraph_index": 1,
+      "text": "of",
+      "start_ms": 21700,
+      "end_ms": 22400
+    },
+    {
+      "id": 33,
+      "paragraph_index": 1,
+      "text": "global",
+      "start_ms": 22400,
+      "end_ms": 23100
+    },
+    {
+      "id": 34,
+      "paragraph_index": 1,
+      "text": "turnover,",
+      "start_ms": 23100,
+      "end_ms": 23800
+    },
+    {
+      "id": 35,
+      "paragraph_index": 1,
+      "text": "a",
+      "start_ms": 23800,
+      "end_ms": 24500
+    },
+    {
+      "id": 36,
+      "paragraph_index": 1,
+      "text": "provision",
+      "start_ms": 24500,
+      "end_ms": 25200
+    },
+    {
+      "id": 37,
+      "paragraph_index": 1,
+      "text": "Meta",
+      "start_ms": 25200,
+      "end_ms": 25900
+    },
+    {
+      "id": 38,
+      "paragraph_index": 1,
+      "text": "contended",
+      "start_ms": 25900,
+      "end_ms": 26600
+    },
+    {
+      "id": 39,
+      "paragraph_index": 1,
+      "text": "was",
+      "start_ms": 26600,
+      "end_ms": 27300
+    },
+    {
+      "id": 40,
+      "paragraph_index": 1,
+      "text": "disproportionate.",
+      "start_ms": 27300,
+      "end_ms": 28000
+    },
+    {
+      "id": 41,
+      "paragraph_index": 2,
+      "text": "However,",
+      "start_ms": 28000,
+      "end_ms": 28700
+    },
+    {
+      "id": 42,
+      "paragraph_index": 2,
+      "text": "judges",
+      "start_ms": 28700,
+      "end_ms": 29400
+    },
+    {
+      "id": 43,
+      "paragraph_index": 2,
+      "text": "upheld",
+      "start_ms": 29400,
+      "end_ms": 30100
+    },
+    {
+      "id": 44,
+      "paragraph_index": 2,
+      "text": "Ofcom's",
+      "start_ms": 30100,
+      "end_ms": 30800
+    },
+    {
+      "id": 45,
+      "paragraph_index": 2,
+      "text": "authority",
+      "start_ms": 30800,
+      "end_ms": 31500
+    },
+    {
+      "id": 46,
+      "paragraph_index": 2,
+      "text": "to",
+      "start_ms": 31500,
+      "end_ms": 32200
+    },
+    {
+      "id": 47,
+      "paragraph_index": 2,
+      "text": "calculate",
+      "start_ms": 32200,
+      "end_ms": 32900
+    },
+    {
+      "id": 48,
+      "paragraph_index": 2,
+      "text": "both",
+      "start_ms": 32900,
+      "end_ms": 33600
+    },
+    {
+      "id": 49,
+      "paragraph_index": 2,
+      "text": "fees",
+      "start_ms": 33600,
+      "end_ms": 34300
+    },
+    {
+      "id": 50,
+      "paragraph_index": 2,
+      "text": "and",
+      "start_ms": 34300,
+      "end_ms": 35000
+    },
+    {
+      "id": 51,
+      "paragraph_index": 2,
+      "text": "maximum",
+      "start_ms": 35000,
+      "end_ms": 35700
+    },
+    {
+      "id": 52,
+      "paragraph_index": 2,
+      "text": "sanctions",
+      "start_ms": 35700,
+      "end_ms": 36400
+    },
+    {
+      "id": 53,
+      "paragraph_index": 2,
+      "text": "based",
+      "start_ms": 36400,
+      "end_ms": 37100
+    },
+    {
+      "id": 54,
+      "paragraph_index": 2,
+      "text": "upon",
+      "start_ms": 37100,
+      "end_ms": 37800
+    },
+    {
+      "id": 55,
+      "paragraph_index": 2,
+      "text": "worldwide",
+      "start_ms": 37800,
+      "end_ms": 38500
+    },
+    {
+      "id": 56,
+      "paragraph_index": 2,
+      "text": "revenue,",
+      "start_ms": 38500,
+      "end_ms": 39200
+    },
+    {
+      "id": 57,
+      "paragraph_index": 2,
+      "text": "bolstering",
+      "start_ms": 39200,
+      "end_ms": 39900
+    },
+    {
+      "id": 58,
+      "paragraph_index": 2,
+      "text": "regulatory",
+      "start_ms": 39900,
+      "end_ms": 40600
+    },
+    {
+      "id": 59,
+      "paragraph_index": 2,
+      "text": "powers.",
+      "start_ms": 40600,
+      "end_ms": 41300
+    }
+  ],
+  "glossary": {
+    "dismissed": {
+      "word": "dismissed",
+      "pos": "verb",
+      "ipa": "/dɪsˈmɪst/",
+      "meaning_zh": "驳回，解散"
+    },
+    "pivotal": {
+      "word": "pivotal",
+      "pos": "adjective",
+      "ipa": "/ˈpɪvətl/",
+      "meaning_zh": "关键的，核心的"
+    },
+    "enforcement": {
+      "word": "enforcement",
+      "pos": "noun",
+      "ipa": "/ɪnˈfɔːrsmənt/",
+      "meaning_zh": "强制执行，实施"
+    },
+    "legislation": {
+      "word": "legislation",
+      "pos": "noun",
+      "ipa": "/ˌledʒɪˈsleɪʃn/",
+      "meaning_zh": "法律，法规"
+    },
+    "penalties": {
+      "word": "penalties",
+      "pos": "noun",
+      "ipa": "/ˈpenəltiz/",
+      "meaning_zh": "罚款，惩罚"
+    },
+    "turnover": {
+      "word": "turnover",
+      "pos": "noun",
+      "ipa": "/ˈtɜːrnəʊvər/",
+      "meaning_zh": "营业额，成交量"
+    },
+    "contended": {
+      "word": "contended",
+      "pos": "verb",
+      "ipa": "/kənˈtended/",
+      "meaning_zh": "争辩，主张"
+    },
+    "disproportionate": {
+      "word": "disproportionate",
+      "pos": "adjective",
+      "ipa": "/ˌdɪsprəˈpɔːrʃənət/",
+      "meaning_zh": "不成比例的"
+    },
+    "sanctions": {
+      "word": "sanctions",
+      "pos": "noun",
+      "ipa": "/ˈsæŋkʃnz/",
+      "meaning_zh": "制裁，处罚"
+    },
+    "worldwide": {
+      "word": "worldwide",
+      "pos": "adjective",
+      "ipa": "/ˈwɜːrldwaɪd/",
+      "meaning_zh": "全世界的"
+    },
+    "bolstering": {
+      "word": "bolstering",
+      "pos": "verb",
+      "ipa": "/ˈboʊlstərɪŋ/",
+      "meaning_zh": "巩固，支持"
+    },
+    "regulatory": {
+      "word": "regulatory",
+      "pos": "adjective",
+      "ipa": "/ˈreɡjələtɔːri/",
+      "meaning_zh": "监管的"
+    },
+    "authority": {
+      "word": "authority",
+      "pos": "noun",
+      "ipa": "/əˈθɔːrəti/",
+      "meaning_zh": "权威，官方机构"
+    },
+    "calculate": {
+      "word": "calculate",
+      "pos": "verb",
+      "ipa": "/ˈkælkjuleɪt/",
+      "meaning_zh": "计算"
+    },
+    "provision": {
+      "word": "provision",
+      "pos": "noun",
+      "ipa": "/prəˈvɪʒn/",
+      "meaning_zh": "条款，规定"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "dismiss",
+      "pos": "verb",
+      "ipa": "/dɪsˈmɪs/",
+      "meaning_zh": "驳回，解散",
+      "example": "The judge chose to dismiss the lawsuit due to insufficient evidence."
+    },
+    {
+      "word": "contend",
+      "pos": "verb",
+      "ipa": "/kənˈtend/",
+      "meaning_zh": "争辩，声称",
+      "example": "The corporation continues to contend that the new regulations are unfair."
+    },
+    {
+      "word": "disproportionate",
+      "pos": "adjective",
+      "ipa": "/ˌdɪsprəˈpɔːrʃənət/",
+      "meaning_zh": "不成比例的",
+      "example": "Critics argue that the proposed fines are completely disproportionate to the offense."
+    },
+    {
+      "word": "uphold",
+      "pos": "verb",
+      "ipa": "/ʌpˈhəʊld/",
+      "meaning_zh": "维持，支持（判决等）",
+      "example": "The appellate court decided to uphold the original verdict."
+    },
+    {
+      "word": "bolster",
+      "pos": "verb",
+      "ipa": "/ˈboʊlstər/",
+      "meaning_zh": "加强，支持",
+      "example": "The latest economic data will bolster consumer confidence."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "A, brought by B, regarding C",
+    "explanation_zh": "用过去分词短语作后置定语，修饰前面的名词，使句子表达更加精炼紧凑。",
+    "example": "A legal challenge, brought by Meta regarding the fines, was dismissed."
+  },
+  "quiz": [
+    {
+      "question": "What was the main argument Meta made regarding Ofcom's fines?",
+      "options": [
+        "They were completely illegal under international law.",
+        "They were disproportionate because they were based on global turnover.",
+        "They should be paid in installments over ten years.",
+        "They applied only to messaging applications like WhatsApp."
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How did the High Court rule on Friday regarding Ofcom's approach?",
+      "options": [
+        "It ruled entirely in favor of Meta and Epic Games.",
+        "It dismissed Ofcom's authority to impose any financial penalties.",
+        "It ruled in favor of Ofcom, validating its fee and penalty calculation method.",
+        "It ordered Ofcom to reduce all maximum penalties by half."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "To what extent should multinational tech giants be penalized based on global revenue rather than local earnings?",
+      "sample_answer": "Regulating global tech companies requires strong deterrents, and global revenue provides a realistic scale of their economic influence, ensuring they cannot bypass local laws.",
+      "checklist": [
+        "Addresses the proportionality of global revenue fines",
+        "Considers the regulatory power needed for tech giants",
+        "Weighs local impact versus global corporate scale"
+      ]
+    },
+    {
+      "question": "How might this court ruling impact future digital regulation globally?",
+      "sample_answer": "This ruling sets a significant legal precedent, empowering regulatory bodies worldwide to enforce strict compliance without fearing prolonged corporate litigation.",
+      "checklist": [
+        "Discusses the precedent set for international regulators",
+        "Analyzes the reaction of tech corporations to legal enforcement"
+      ]
+    }
+  ]
+}

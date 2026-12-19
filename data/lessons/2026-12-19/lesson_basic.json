@@ -1,0 +1,250 @@
+{
+  "lesson_id": "2026-12-19_basic",
+  "date": "2026-12-19",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 124,
+  "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+  "category": "Technology",
+  "title": "Meta Loses Legal Challenge Against Ofcom Fines",
+  "audio_url": "./data/lessons/2026-12-19/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "The High Court in the UK has dismissed a legal challenge from Meta.",
+      "start_ms": 0,
+      "end_ms": 5070
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Meta was fighting against the rules for how much Ofcom, the UK regulator, can fine technology companies.",
+      "start_ms": 5070,
+      "end_ms": 11700
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Under the Online Safety Act, companies that break safety rules can face huge fines.",
+      "start_ms": 11700,
+      "end_ms": 17160
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Meta argued that fines and fees should be based only on the money made in the UK.",
+      "start_ms": 17160,
+      "end_ms": 23790
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "However, Ofcom wants to calculate fines using a company's global revenue.",
+      "start_ms": 23790,
+      "end_ms": 28080
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "The judges decided in favour of Ofcom, saying their rules are legal.",
+      "start_ms": 28080,
+      "end_ms": 32760
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Other tech companies, like Epic Games and X, also worry about these new rules.",
+      "start_ms": 32760,
+      "end_ms": 38220
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Despite this, Ofcom is happy with the court decision.",
+      "start_ms": 38220,
+      "end_ms": 41730
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "The regulator plans to keep working hard to make the internet safer for people in the UK.",
+      "start_ms": 41730,
+      "end_ms": 48360
+    }
+  ],
+  "glossary": {
+    "challenge": {
+      "word": "challenge",
+      "pos": "noun",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "meaning_zh": "挑战，质疑"
+    },
+    "dismiss": {
+      "word": "dismiss",
+      "pos": "verb",
+      "ipa": "/dɪsˈmɪs/",
+      "meaning_zh": "驳回，解散"
+    },
+    "fine": {
+      "word": "fine",
+      "pos": "noun",
+      "ipa": "/faɪn/",
+      "meaning_zh": "罚款"
+    },
+    "compliance": {
+      "word": "compliance",
+      "pos": "noun",
+      "ipa": "/kəmˈplaɪəns/",
+      "meaning_zh": "合规，遵守"
+    },
+    "breach": {
+      "word": "breach",
+      "pos": "verb",
+      "ipa": "/briːtʃ/",
+      "meaning_zh": "违反，破坏"
+    },
+    "disproportionate": {
+      "word": "disproportionate",
+      "pos": "adjective",
+      "ipa": "/ˌdɪsprəˈpɔːʃənət/",
+      "meaning_zh": "不成比例的"
+    },
+    "regulator": {
+      "word": "regulator",
+      "pos": "noun",
+      "ipa": "/ˈreɡjuleɪtər/",
+      "meaning_zh": "监管机构"
+    },
+    "revenue": {
+      "word": "revenue",
+      "pos": "noun",
+      "ipa": "/ˈrevənuː/",
+      "meaning_zh": "收入，收益"
+    },
+    "penalty": {
+      "word": "penalty",
+      "pos": "noun",
+      "ipa": "/ˈpenlti/",
+      "meaning_zh": "惩罚，罚金"
+    },
+    "contend": {
+      "word": "contend",
+      "pos": "verb",
+      "ipa": "/kənˈtend/",
+      "meaning_zh": "声称，主张"
+    },
+    "uphold": {
+      "word": "uphold",
+      "pos": "verb",
+      "ipa": "/ʌpˈhəʊld/",
+      "meaning_zh": "支持，维护"
+    },
+    "impose": {
+      "word": "impose",
+      "pos": "verb",
+      "ipa": "/ɪmˈpəʊz/",
+      "meaning_zh": "推行，征收"
+    },
+    "proactive": {
+      "word": "proactive",
+      "pos": "adjective",
+      "ipa": "/ˌprəʊˈæktɪv/",
+      "meaning_zh": "积极主动的"
+    },
+    "judgment": {
+      "word": "judgment",
+      "pos": "noun",
+      "ipa": "/ˈdʒʌdʒmənt/",
+      "meaning_zh": "判决，判断"
+    },
+    "implement": {
+      "word": "implement",
+      "pos": "verb",
+      "ipa": "/ˈɪmplɪment/",
+      "meaning_zh": "实施，执行"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "challenge",
+      "pos": "noun",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "meaning_zh": "挑战",
+      "example": "Meta lost its legal challenge in court."
+    },
+    {
+      "word": "fine",
+      "pos": "noun",
+      "ipa": "/faɪn/",
+      "meaning_zh": "罚款",
+      "example": "The company faces a very large fine."
+    },
+    {
+      "word": "breach",
+      "pos": "verb",
+      "ipa": "/briːtʃ/",
+      "meaning_zh": "违反",
+      "example": "Firms that breach safety rules are punished."
+    },
+    {
+      "word": "revenue",
+      "pos": "noun",
+      "ipa": "/ˈrevənuː/",
+      "meaning_zh": "收入",
+      "example": "The fees are based on global revenue."
+    },
+    {
+      "word": "uphold",
+      "pos": "verb",
+      "ipa": "/ʌpˈhəʊld/",
+      "meaning_zh": "维护",
+      "example": "The judge decided to uphold the decision."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "based on",
+    "explanation_zh": "表示“以……为基础”或“根据”，常用于说明计算方法或依据。",
+    "example": "The fees should be based on local revenue."
+  },
+  "quiz": [
+    {
+      "question": "What did the High Court decide about Meta's challenge?",
+      "options": [
+        "It was accepted.",
+        "It was dismissed.",
+        "It was delayed.",
+        "It was ignored."
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How does Ofcom want to calculate fines for tech companies?",
+      "options": [
+        "Using global revenue.",
+        "Using local user numbers.",
+        "Using employee count.",
+        "Using advertising clicks."
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think large tech companies should pay fines based on their global money?",
+      "sample_answer": "Yes, because big companies make a lot of money worldwide and global fines make them take safety seriously.",
+      "checklist": [
+        "Express an opinion clearly",
+        "Give a reason using vocabulary from the text"
+      ]
+    },
+    {
+      "question": "Why is online safety regulation important for users?",
+      "sample_answer": "Regulation is important because it protects children and stops illegal content online.",
+      "checklist": [
+        "Explain the importance of safety",
+        "Mention user protection"
+      ]
+    }
+  ]
+}

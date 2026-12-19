@@ -1,0 +1,252 @@
+{
+  "lesson_id": "2026-12-19_intermediate",
+  "date": "2026-12-19",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 199,
+  "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+  "category": "Technology",
+  "title": "Meta Loses Legal Challenge Against Ofcom Fines",
+  "audio_url": "./data/lessons/2026-12-19/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "The High Court has dismissed a legal challenge brought by Meta regarding the fines and fees imposed by Ofcom under the UK Online Safety Act.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Under the current regulations, technology companies that breach safety rules can face massive financial penalties of up to ten percent of their global annual turnover.",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Meta argued that calculating these penalties using worldwide revenue was disproportionate, suggesting instead that fees should only reflect local earnings.",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Despite support from other major industry players like Epic Games, High Court judges ruled entirely in favor of the regulator.",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "The court concluded that Ofcom was fully within its legal powers to issue such fines and recover regulatory costs based on worldwide revenue.",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "An Ofcom spokesperson welcomed the decision, emphasizing that the ruling gives authorities greater confidence to enforce safety laws against large corporations.",
+      "start_ms": 35000,
+      "end_ms": 42000
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "This case is just one of several legal battles between tech giants and the UK regulator.",
+      "start_ms": 42000,
+      "end_ms": 48240
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Meta, along with other platforms such as TikTok and X, has previously filed challenges concerning information requests and service categorizations.",
+      "start_ms": 48240,
+      "end_ms": 55240
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Although Meta stated that its lawsuits simply aim to clarify the implementation of the law rather than oppose the legislation itself, regulators remain determined to hold tech companies accountable.",
+      "start_ms": 55240,
+      "end_ms": 62240
+    }
+  ],
+  "glossary": {
+    "dismiss": {
+      "word": "dismiss",
+      "pos": "verb",
+      "ipa": "/dɪsˈmɪs/",
+      "meaning_zh": "驳回，解散"
+    },
+    "challenge": {
+      "word": "challenge",
+      "pos": "noun",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "meaning_zh": "挑战，异议"
+    },
+    "impose": {
+      "word": "impose",
+      "pos": "verb",
+      "ipa": "/ɪmˈpəʊz/",
+      "meaning_zh": "强制推行，征收"
+    },
+    "regulation": {
+      "word": "regulation",
+      "pos": "noun",
+      "ipa": "/ˌreɡjuˈleɪʃn/",
+      "meaning_zh": "规章，监管"
+    },
+    "breach": {
+      "word": "breach",
+      "pos": "verb",
+      "ipa": "/briːtʃ/",
+      "meaning_zh": "违反，破坏"
+    },
+    "penalty": {
+      "word": "penalty",
+      "pos": "noun",
+      "ipa": "/ˈpenəlti/",
+      "meaning_zh": "罚款，惩罚"
+    },
+    "turnover": {
+      "word": "turnover",
+      "pos": "noun",
+      "ipa": "/ˈtɜːnəʊvə(r)/",
+      "meaning_zh": "营业额，成交量"
+    },
+    "disproportionate": {
+      "word": "disproportionate",
+      "pos": "adjective",
+      "ipa": "/ˌdɪsprəˈpɔːʃənət/",
+      "meaning_zh": "不成比例的"
+    },
+    "revenue": {
+      "word": "revenue",
+      "pos": "noun",
+      "ipa": "/ˈrevənjuː/",
+      "meaning_zh": "收入，财政收入"
+    },
+    "regulator": {
+      "word": "regulator",
+      "pos": "noun",
+      "ipa": "/ˈreɡjuleɪtə(r)/",
+      "meaning_zh": "监管机构"
+    },
+    "uphold": {
+      "word": "uphold",
+      "pos": "verb",
+      "ipa": "/ʌpˈhəʊld/",
+      "meaning_zh": "维持，支持"
+    },
+    "unaccountable": {
+      "word": "unaccountable",
+      "pos": "adjective",
+      "ipa": "/ˌʌnəˈkaʊntəbl/",
+      "meaning_zh": "无须解释的，不受约束的"
+    },
+    "frustrate": {
+      "word": "frustrate",
+      "pos": "verb",
+      "ipa": "/frʌˈstreɪt/",
+      "meaning_zh": "阻挠，使受挫"
+    },
+    "legislation": {
+      "word": "legislation",
+      "pos": "noun",
+      "ipa": "/ˌledʒɪˈsleɪʃn/",
+      "meaning_zh": "法律，法规"
+    },
+    "implementation": {
+      "word": "implementation",
+      "pos": "noun",
+      "ipa": "/ˌimplɪmenˈteɪʃn/",
+      "meaning_zh": "实施，执行"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "dismiss",
+      "pos": "verb",
+      "ipa": "/dɪsˈmɪs/",
+      "meaning_zh": "驳回",
+      "example": "The judge decided to dismiss the lawsuit."
+    },
+    {
+      "word": "penalty",
+      "pos": "noun",
+      "ipa": "/ˈpenəlti/",
+      "meaning_zh": "罚款",
+      "example": "The company faced a heavy penalty for breaking the rules."
+    },
+    {
+      "word": "disproportionate",
+      "pos": "adjective",
+      "ipa": "/ˌdɪsprəˈpɔːʃənət/",
+      "meaning_zh": "不成比例的",
+      "example": "They argued that the fine was completely disproportionate."
+    },
+    {
+      "word": "revenue",
+      "pos": "noun",
+      "ipa": "/ˈrevənjuː/",
+      "meaning_zh": "收入",
+      "example": "Taxes are calculated based on annual revenue."
+    },
+    {
+      "word": "uphold",
+      "pos": "verb",
+      "ipa": "/ʌpˈhəʊld/",
+      "meaning_zh": "维持",
+      "example": "The higher court chose to uphold the original decision."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "face penalties of up to [amount] or [alternative], whichever is greater",
+    "explanation_zh": "用于表达最高可达某金额或替代标准中较高者的处罚机制，常用于法律和商业条款中。",
+    "example": "Firms can face fines of up to 10% of their global turnover or 18 million pounds, whichever is greater."
+  },
+  "quiz": [
+    {
+      "question": "What did the High Court decide regarding Meta's legal challenge?",
+      "options": [
+        "It dismissed Meta's challenge entirely.",
+        "It agreed that Ofcom's fines were disproportionate.",
+        "It suggested lowering the maximum fines.",
+        "It supported Meta's view on local revenue."
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "How did Meta believe Ofcom should calculate its penalties and fees?",
+      "options": [
+        "Based on global revenue",
+        "Based on the services regulated in specific countries",
+        "Based on user growth numbers",
+        "Based on advertising profits alone"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think global tech companies should pay fines based on their worldwide revenue rather than local earnings?",
+      "sample_answer": "I believe global revenue is a fair metric because large tech giants operate globally and often shift profits across borders. However, local revenue might reflect the actual market impact better.",
+      "checklist": [
+        "Stated a clear opinion",
+        "Provided reasons based on corporate operations",
+        "Used appropriate business vocabulary"
+      ]
+    },
+    {
+      "question": "How can governments effectively regulate powerful multinational technology platforms without slowing down innovation?",
+      "sample_answer": "Governments can set clear transparency standards and work collaboratively with tech companies, ensuring that safety rules are implemented consistently without unfairly targeting small startups.",
+      "checklist": [
+        "Suggested actionable regulatory methods",
+        "Balanced safety concerns with innovation",
+        "Used complex sentence structures"
+      ]
+    }
+  ]
+}
