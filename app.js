@@ -1156,6 +1156,14 @@ $("#translationButton").addEventListener("click", () => {
     translation.hidden = !state.translationVisible;
   });
   $("#translationButton").textContent = state.translationVisible ? "隱藏逐句翻譯" : "逐句對照翻譯";
+  if (state.translationVisible) {
+    const translatedCount = $("#articleText").querySelectorAll(".sentence-translation").length;
+    showToast(
+      translatedCount
+        ? "中文翻譯已顯示在每句英文下方"
+        : "本課程目前沒有逐句翻譯資料"
+    );
+  }
 });
 $("#stopButton").addEventListener("click", () => {
   window.speechSynthesis?.cancel();

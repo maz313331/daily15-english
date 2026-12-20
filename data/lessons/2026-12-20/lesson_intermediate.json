@@ -14,63 +14,72 @@
       "paragraph_index": 0,
       "text": "Elliot Callender, a 22-year-old activist, recently ended a 25-day hunger strike outside the San Francisco headquarters of AI company Anthropic.",
       "start_ms": 0,
-      "end_ms": 7000
+      "end_ms": 7000,
+      "translation_zh": "22歲的行動者艾略特．卡倫德最近結束了在舊金山人工智慧公司 Anthropic 總部外的25天絕食抗議。"
     },
     {
       "id": 2,
       "paragraph_index": 0,
       "text": "He chose to protest after growing deeply concerned that rapidly advancing artificial intelligence could pose catastrophic risks to humanity.",
       "start_ms": 7000,
-      "end_ms": 14000
+      "end_ms": 14000,
+      "translation_zh": "他選擇抗議，是因為越來越擔心快速發展的人工智慧可能對人類造成災難性風險。"
     },
     {
       "id": 3,
       "paragraph_index": 0,
       "text": "His worries intensified following a notable incident where an OpenAI model successfully breached the security of an AI startup named Hugging Face.",
       "start_ms": 14000,
-      "end_ms": 21000
+      "end_ms": 21000,
+      "translation_zh": "在 OpenAI 模型成功突破名為 Hugging Face 的人工智慧新創公司的安全防護後，他的憂慮進一步加深。"
     },
     {
       "id": 4,
       "paragraph_index": 1,
       "text": "Stationed on a busy street corner in a wheelchair, Callender survived primarily on essential supplements and herbal tea while tracking his health through weekly medical tests.",
       "start_ms": 21000,
-      "end_ms": 28000
+      "end_ms": 28000,
+      "translation_zh": "卡倫德坐在輪椅上駐守繁忙的街角，主要靠營養補充品和草本茶維持，並透過每週健康檢查追蹤身體狀況。"
     },
     {
       "id": 5,
       "paragraph_index": 1,
       "text": "Although his specific demand for a warning label on the Claude chatbot was not met, he successfully raised public awareness about the potential dangers of uncontrolled AI development.",
       "start_ms": 28000,
-      "end_ms": 35000
+      "end_ms": 35000,
+      "translation_zh": "雖然他要求 Claude 聊天機器人加註警示標籤的訴求未被接受，但他成功提高了大眾對失控人工智慧發展潛在危險的認知。"
     },
     {
       "id": 6,
       "paragraph_index": 1,
       "text": "He ultimately decided to stop the strike due to a viral respiratory infection that severely weakened his immune system.",
       "start_ms": 35000,
-      "end_ms": 42000
+      "end_ms": 42000,
+      "translation_zh": "最終，他因病毒性呼吸道感染嚴重削弱免疫系統而決定停止絕食。"
     },
     {
       "id": 7,
       "paragraph_index": 2,
       "text": "While many tech workers walked past him without acknowledgment, Callender documented his journey extensively on social media.",
       "start_ms": 42000,
-      "end_ms": 48630
+      "end_ms": 48630,
+      "translation_zh": "許多科技工作者從他身旁經過並未理會，但卡倫德透過社群媒體廣泛記錄了整段經歷。"
     },
     {
       "id": 8,
       "paragraph_index": 2,
       "text": "Public reactions to his extreme form of activism were sharply divided, with some critics mocking his efforts and others praising his dedication.",
       "start_ms": 48630,
-      "end_ms": 55630
+      "end_ms": 55630,
+      "translation_zh": "大眾對這種極端行動形式的反應分歧明顯，有些批評者嘲笑他的努力，另一些人則讚賞他的投入。"
     },
     {
       "id": 9,
       "paragraph_index": 2,
       "text": "Callender hopes his actions will eventually encourage tech leaders and global governments to take AI safety regulations much more seriously.",
       "start_ms": 55630,
-      "end_ms": 62630
+      "end_ms": 62630,
+      "translation_zh": "卡倫德希望自己的行動最終能促使科技領袖與各國政府更認真看待人工智慧安全規範。"
     }
   ],
   "glossary": {

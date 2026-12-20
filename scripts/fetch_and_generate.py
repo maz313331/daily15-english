@@ -93,6 +93,18 @@ class LessonDraft(BaseModel):
     quiz: list[QuizItem] = Field(min_length=2, max_length=2)
     discussion_prompts: list[DiscussionPrompt] = Field(min_length=2, max_length=2)
 
+    @field_validator("paragraph_translation_zh")
+    @classmethod
+    def validate_translation_shape(cls, value, info):
+        english_paragraphs = info.data.get("paragraph_index")
+        if english_paragraphs is not None and len(value) != len(english_paragraphs):
+            raise ValueError("paragraph_translation_zh must match paragraph_index")
+        if english_paragraphs is not None:
+            for english, translation in zip(english_paragraphs, value):
+                if len(english) != len(translation):
+                    raise ValueError("Each paragraph translation must match its English sentences")
+        return value
+
     @field_validator("glossary")
     @classmethod
     def normalize_glossary_keys(cls, value):
@@ -339,6 +351,21 @@ async def generate_audio(text: str, destination: Path) -> bool:
     return False
 
 
+def split_complete_sentences(items: list[str]) -> list[str]:
+    text = " ".join(item.strip() for item in items if item.strip())
+    sentences = [
+        sentence.strip()
+        for sentence in re.split(r"(?<=[.!?])\s+", text)
+        if sentence.strip()
+    ]
+    if len(sentences) <= 1:
+        words = text.split()
+        if len(words) >= 8:
+            sentence = " ".join(words)
+            sentences = [sentence]
+    return sentences
+
+
 def build_lesson(date: str, tier: str, candidate: dict, draft: LessonDraft) -> dict:
     sentences = []
     sentence_id = 1
@@ -349,13 +376,15 @@ def build_lesson(date: str, tier: str, candidate: dict, draft: LessonDraft) -> d
             if paragraph_index < len(draft.paragraph_translation_zh)
             else []
         )
-        for sentence_index, text in enumerate(paragraph):
+        english_sentences = split_complete_sentences(paragraph)
+        translated_sentences = split_complete_sentences(translated_paragraph)
+        for sentence_index, text in enumerate(english_sentences):
             duration_ms = max(700, min(7000, word_count(text) * 390))
             sentences.append({
                 "id": sentence_id,
                 "paragraph_index": paragraph_index,
                 "text": text,
-                "translation_zh": translated_paragraph[sentence_index] if sentence_index < len(translated_paragraph) else "",
+                "translation_zh": translated_sentences[sentence_index] if sentence_index < len(translated_sentences) else "",
                 "start_ms": cumulative_ms,
                 "end_ms": cumulative_ms + duration_ms,
             })
