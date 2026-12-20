@@ -12,6 +12,7 @@ const state = {
   currentSentence: null,
   currentSentenceButton: null,
   utteranceRate: 1,
+  translationVisible: false,
   placementQuestions: null,
   placement: null,
   userLevel: null,
@@ -151,6 +152,10 @@ async function loadLesson(tier = state.tier) {
   state.currentSentence = null;
   state.currentSentenceButton?.classList.remove("active");
   state.currentSentenceButton = null;
+  state.translationVisible = false;
+  $("#translationButton").classList.remove("active");
+  $("#translationButton").setAttribute("aria-pressed", "false");
+  $("#translationButton").textContent = "逐句對照翻譯";
   state.tier = tier;
   const tierPath = state.index.lessons[0].tiers[tier];
   state.lesson = await fetchJson(`./${tierPath}`);
@@ -240,7 +245,6 @@ async function renderVocabulary() {
     container.innerHTML = dueCards.map((card) => `
       <article class="vocab-card">
         <strong>${escapeHtml(card.word)}</strong>
-        <button class="vocab-pronounce secondary-button" type="button" data-pronounce-word="${escapeHtml(card.word)}">🔊 發音</button>
         <em>${escapeHtml(card.ipa)} · ${escapeHtml(card.pos)}</em>
         <p>${escapeHtml(card.meaning_zh)}<br>${escapeHtml(card.example || "")}</p>
         <div class="srs-actions">
@@ -259,9 +263,6 @@ async function renderVocabulary() {
       button.addEventListener("click", () =>
         gradeSrsCard(button.dataset.word, button.dataset.grade).catch(handleStorageError)
       );
-    });
-    container.querySelectorAll("[data-pronounce-word]").forEach((button) => {
-      button.addEventListener("click", () => speakWord(button.dataset.pronounceWord));
     });
   } catch (error) {
     container.replaceChildren();
@@ -389,51 +390,20 @@ function renderArticle() {
       paragraphs.get(sentence.paragraph_index).push({ sentence, index });
     });
 
-    const glossaryKeyByNormalized = new Map(
-      Object.keys(state.lesson.glossary).map((key) => [key.toLowerCase().replace(/\s+/g, " ").trim(), key])
-    );
-    for (const [normalized, key] of [...glossaryKeyByNormalized]) {
-      const words = normalized.split(" ");
-      const lastWord = words.pop();
-      const prefix = words.length ? `${words.join(" ")} ` : "";
-      const plural = /[^aeiou]y$/.test(lastWord)
-        ? `${lastWord.slice(0, -1)}ies`
-        : /(s|x|z|ch|sh)$/.test(lastWord)
-          ? `${lastWord}es`
-          : `${lastWord}s`;
-      glossaryKeyByNormalized.set(`${prefix}${plural}`, key);
-    }
-    const glossaryPattern = glossaryKeyByNormalized.size
-      ? new RegExp(
-        `\\b(${[...glossaryKeyByNormalized.keys()]
-          .sort((a, b) => b.length - a.length)
-          .map((key) => key.split(/\s+/).map(escapeRegExp).join("\\s+"))
-          .join("|")})\\b`,
-        "gi"
-      )
-      : null;
-    const renderSentenceText = (text) => {
-      if (!glossaryPattern) return escapeHtml(text);
-      return text.split(glossaryPattern).map((part) => {
-        const key = glossaryKeyByNormalized.get(part.toLowerCase().replace(/\s+/g, " ").trim());
-        return key
-          ? `<button class="article-word" type="button" data-word="${escapeHtml(key)}">${escapeHtml(part)}</button>`
-          : escapeHtml(part);
-      }).join("");
-    };
-
     $("#articleText").innerHTML = [...paragraphs.values()]
       .map((paragraph) => `<p>${paragraph.map(({ sentence, index }) => `
-        <span class="sentence-text">${renderSentenceText(sentence.text)}</span>
-        <button class="sentence-button" type="button" data-sentence-index="${index}" aria-label="朗讀第 ${index + 1} 句" title="朗讀句子">🔊</button>
+        <span class="sentence-row">
+          <span class="sentence-line">
+            <span class="sentence-text">${escapeHtml(sentence.text)}</span>
+            <button class="sentence-button" type="button" data-sentence-index="${index}" aria-label="朗讀第 ${index + 1} 句" title="朗讀句子">🔊</button>
+          </span>
+          ${sentence.translation_zh ? `<span class="sentence-translation"${state.translationVisible ? "" : " hidden"}>${escapeHtml(sentence.translation_zh)}</span>` : ""}
+        </span>
       `).join(" ")}</p>`)
       .join("");
     $("#articleText").querySelectorAll(".sentence-button").forEach((button) => {
       const index = Number(button.dataset.sentenceIndex);
       button.addEventListener("click", () => speakSentence(state.lesson.sentences[index].text, button));
-    });
-    $("#articleText").querySelectorAll(".article-word").forEach((button) => {
-      button.addEventListener("click", () => showGlossaryEntry(button.dataset.word));
     });
   }
 }
@@ -444,10 +414,8 @@ function showGlossaryEntry(key) {
     <strong>${escapeHtml(entry.word)}</strong>
     <span> · ${escapeHtml(entry.ipa)} · ${escapeHtml(entry.pos)}</span>
     <p>${escapeHtml(entry.meaning_zh)}</p>
-    <button id="pronounceGlossaryWord" class="secondary-button" type="button">🔊 播放發音</button>
     <button id="collectGlossaryWord" class="secondary-button" type="button">收藏單字</button>
   `;
-  $("#pronounceGlossaryWord").addEventListener("click", () => speakWord(entry.word));
   $("#collectGlossaryWord").addEventListener("click", () =>
     addToSrs(entry).catch(handleStorageError)
   );
@@ -526,10 +494,6 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
-function escapeRegExp(value) {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-}
-
 function setPhase(phase) {
   document.querySelectorAll(".phase").forEach((button) => {
     button.classList.toggle("active", button.dataset.phase === String(phase));
@@ -583,17 +547,6 @@ function speakSentence(text, button) {
   state.currentSentenceButton = button;
   button.classList.add("active");
   speakText(text, text);
-}
-
-function speakWord(word) {
-  if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
-    showToast("此瀏覽器不支援語音朗讀");
-    return;
-  }
-  state.currentSentence = null;
-  state.currentSentenceButton?.classList.remove("active");
-  state.currentSentenceButton = null;
-  speakText(word, null, 0.85);
 }
 
 function speakText(text, sentence = null, rate = state.utteranceRate) {
@@ -1195,6 +1148,15 @@ $("#backupDialog").addEventListener("close", () => {
 });
 
 $("#listenButton").addEventListener("click", speakArticle);
+$("#translationButton").addEventListener("click", () => {
+  state.translationVisible = !state.translationVisible;
+  $("#translationButton").classList.toggle("active", state.translationVisible);
+  $("#translationButton").setAttribute("aria-pressed", String(state.translationVisible));
+  $("#articleText").querySelectorAll(".sentence-translation").forEach((translation) => {
+    translation.hidden = !state.translationVisible;
+  });
+  $("#translationButton").textContent = state.translationVisible ? "隱藏逐句翻譯" : "逐句對照翻譯";
+});
 $("#stopButton").addEventListener("click", () => {
   window.speechSynthesis?.cancel();
   state.currentSentence = null;

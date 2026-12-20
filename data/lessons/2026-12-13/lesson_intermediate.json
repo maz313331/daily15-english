@@ -14,42 +14,48 @@
       "paragraph_index": 0,
       "text": "Imagine handing your smartphone to your child so they can download a popular game like Roblox, only to discover later that the app redirects them to an online gambling site. Cybersecurity experts at McAfee recently uncovered a massive fraudulent campaign where criminals released up to twenty-five fake mobile applications every single day.",
       "start_ms": 0,
-      "end_ms": 7000
+      "end_ms": 7000,
+      "translation_zh": "想像把智慧型手機交給孩子，讓他們下載《Roblox》這類熱門遊戲，結果卻發現應用程式會把他們導向線上賭博網站。McAfee 的網路安全專家最近揭露了一起大規模詐騙活動，犯罪者每天發布多達 25 個假行動應用程式。"
     },
     {
       "id": 2,
       "paragraph_index": 0,
       "text": "These malicious apps cleverly mimic well-known brands, including PayPal, Netflix, and various children's games, making them extremely difficult for ordinary users to distinguish from legitimate software. Despite being available through official channels like the Google Play Store, the primary goal of these deceptive programs is to trick users into handing over sensitive financial information or credit card details.",
       "start_ms": 7000,
-      "end_ms": 14000
+      "end_ms": 14000,
+      "translation_zh": "這些惡意應用程式巧妙模仿 PayPal、Netflix 和各種兒童遊戲等知名品牌，讓一般使用者極難辨認其與合法軟體的差別。儘管它們能透過 Google Play 商店等官方管道取得，這些欺騙性程式的主要目的仍是誘使使用者交出敏感的財務資料或信用卡資訊。"
     },
     {
       "id": 3,
       "paragraph_index": 1,
       "text": "During this extensive scam campaign, researchers found that nearly one in five fake applications specifically targeted younger audiences by copying popular games and entertainment platforms. Criminals intentionally exploit people's trust in established corporate logos rather than relying on complex computer viruses. Victims often assume that unexpected subscription pop-ups or advertisements are simply annoying prerequisites before they can access the content they actually wanted.",
       "start_ms": 14000,
-      "end_ms": 21000
+      "end_ms": 21000,
+      "translation_zh": "研究人員在這次大規模詐騙活動中發現，近五分之一的假應用程式藉由複製熱門遊戲和娛樂平台，特別鎖定年輕受眾。犯罪者刻意利用人們對知名企業標誌的信任，而不是依靠複雜的電腦病毒。受害者常以為突如其來的訂閱彈窗或廣告只是存取真正想看的內容前惱人的前置步驟。"
     },
     {
       "id": 4,
       "paragraph_index": 1,
       "text": "Once a user opens one of these rogue applications, they are typically bombarded with intrusive full-screen advertisements. Clicking on these advertisements directs victims toward external websites offering enticing free trials, which ultimately result in unwanted monthly subscription charges and severe financial losses.",
       "start_ms": 21000,
-      "end_ms": 28000
+      "end_ms": 28000,
+      "translation_zh": "使用者一旦開啟這些流氓應用程式，通常會被大量全螢幕廣告轟炸。點擊這些廣告會把受害者導向提供誘人免費試用的外部網站，而這些試用最終會產生不必要的每月訂閱費用與嚴重財務損失。"
     },
     {
       "id": 5,
       "paragraph_index": 2,
       "text": "Fortunately, technology giants and cybersecurity firms are fighting back against these digital threats. Google promptly suspended all the malicious applications identified by McAfee's research team as soon as they were reported.",
       "start_ms": 28000,
-      "end_ms": 35000
+      "end_ms": 35000,
+      "translation_zh": "所幸科技巨頭和網路安全公司正在對抗這些數位威脅。Google 在收到 McAfee 研究團隊的報告後，迅速暫停了所有已確認的惡意應用程式。"
     },
     {
       "id": 6,
       "paragraph_index": 2,
       "text": "To protect yourself and your family, experts recommend starting at official company websites when searching for sensitive financial tools, rather than browsing app stores blindly. Furthermore, users should remain highly suspicious of impossible offerings, such as Apple Pay apps on Android devices, and immediately report any accidental financial disclosures to their local authorities and banks.",
       "start_ms": 35000,
-      "end_ms": 42000
+      "end_ms": 42000,
+      "translation_zh": "為了保護自己和家人，專家建議在尋找敏感金融工具時，先從官方公司網站開始，而不是盲目瀏覽應用程式商店。此外，使用者應高度警惕西方不可能的優惠，例如在 Android 裝置上的 Apple Pay 應用程式，並立即向當地主管機關和銀行通報任何意外洩露的財務資訊。"
     }
   ],
   "glossary": {

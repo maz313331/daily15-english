@@ -128,6 +128,14 @@ def main() -> int:
                 f"{relpath} has an invalid word_count")
         require(isinstance(lesson.get("sentences"), list) and lesson["sentences"],
                 f"{relpath} has no sentences")
+        require(
+            all(
+                isinstance(sentence.get("translation_zh"), str)
+                and sentence["translation_zh"].strip()
+                for sentence in lesson["sentences"]
+            ),
+            f"{relpath} sentences must include Traditional Chinese translations",
+        )
         glossary = lesson.get("glossary")
         require(isinstance(glossary, dict) and 15 <= len(glossary) <= 25,
                 f"{relpath} glossary must contain 15-25 entries")

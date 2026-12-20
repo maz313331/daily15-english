@@ -147,6 +147,23 @@ h2 { margin: 0 0 16px; }
 }
 
 .article-text p { margin: 0 0 16px; }
+.sentence-row {
+  display: block;
+  margin-bottom: 8px;
+}
+.sentence-line {
+  display: block;
+}
+.sentence-translation {
+  display: block;
+  margin: 2px 0 5px;
+  color: var(--muted);
+  font-size: 0.92em;
+  line-height: 1.65;
+}
+.sentence-translation[hidden] {
+  display: none;
+}
 .sentence-button {
   display: inline;
   border: 0;
@@ -160,23 +177,6 @@ h2 { margin: 0 0 16px; }
 }
 
 .sentence-button:hover, .sentence-button.active {
-  background: #dff3ee;
-  color: var(--teal-dark);
-}
-
-.article-word {
-  border: 0;
-  border-radius: 4px;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  padding: 0 1px;
-  text-decoration: underline dotted var(--teal);
-  text-underline-offset: 3px;
-  cursor: pointer;
-}
-
-.article-word:hover, .article-word:focus-visible {
   background: #dff3ee;
   color: var(--teal-dark);
 }
@@ -260,7 +260,6 @@ h2 { margin: 0 0 16px; }
 }
 
 .vocab-card strong { display: block; color: var(--teal-dark); font-size: 1.1rem; }
-.vocab-pronounce { margin: 6px 0; padding: 6px 9px; font-size: 0.8rem; }
 .vocab-card em { display: block; color: var(--muted); margin: 5px 0 8px; }
 .vocab-card small { line-height: 1.5; }
 .vocab-card p { margin: 0 0 10px; line-height: 1.5; }
@@ -293,6 +292,12 @@ h2 { margin: 0 0 16px; }
 }
 
 .loop-control input { width: 18px; height: 18px; }
+
+.secondary-button.active {
+  background: #dff3ee;
+  color: var(--teal-dark);
+  border: 1px solid #a7ccc2;
+}
 
 .primary-button, .secondary-button, .start-button {
   border-radius: 10px;

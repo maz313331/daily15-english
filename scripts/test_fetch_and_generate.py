@@ -20,6 +20,11 @@ def sample_draft() -> pipeline.LessonDraft:
             ["Short lessons make new words easier to remember."],
             ["Regular review can support steady progress."],
         ],
+        paragraph_translation_zh=[
+            ["每日練習能幫助學習者建立信心。"],
+            ["短課能讓新單字更容易記住。"],
+            ["規律複習有助於穩定進步。"],
+        ],
         glossary={
             f"term{index}": {
                 "word": f"term{index}",

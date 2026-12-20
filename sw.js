@@ -1,9 +1,9 @@
-const CACHE_NAME = "daily15-v14";
+const CACHE_NAME = "daily15-v16";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css?v=7",
-  "./app.js?v=10",
+  "./app.js?v=12",
   "./manifest.webmanifest",
   "./icons/daily15-192.png",
   "./icons/daily15-512.png",

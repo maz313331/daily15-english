@@ -14,84 +14,96 @@
       "paragraph_index": 0,
       "text": "Imagine your child wants to play a popular game like Roblox on your phone.",
       "start_ms": 0,
-      "end_ms": 5460
+      "end_ms": 5460,
+      "translation_zh": "想像你的孩子想在你的手機上玩《Roblox》這類熱門遊戲。"
     },
     {
       "id": 2,
       "paragraph_index": 0,
       "text": "You let them download it.",
       "start_ms": 5460,
-      "end_ms": 7410
+      "end_ms": 7410,
+      "translation_zh": "你允許他們下載。"
     },
     {
       "id": 3,
       "paragraph_index": 0,
       "text": "The icon looks real, but it is actually a trick.",
       "start_ms": 7410,
-      "end_ms": 11310
+      "end_ms": 11310,
+      "translation_zh": "圖示看起來是真的，但實際上是陷阱。"
     },
     {
       "id": 4,
       "paragraph_index": 0,
       "text": "Cybersecurity experts at McAfee found that criminals made thousands of fake apps in a large-scale scam.",
       "start_ms": 11310,
-      "end_ms": 17550
+      "end_ms": 17550,
+      "translation_zh": "McAfee 的網路安全專家發現，犯罪者製造了數千個假應用程式，形成大規模詐騙。"
     },
     {
       "id": 5,
       "paragraph_index": 1,
       "text": "These malicious apps look very similar to famous brands such as Netflix, PayPal, and Roblox.",
       "start_ms": 17550,
-      "end_ms": 23400
+      "end_ms": 23400,
+      "translation_zh": "這些惡意應用程式與 Netflix、PayPal 和 Roblox 等知名品牌非常相似。"
     },
     {
       "id": 6,
       "paragraph_index": 1,
       "text": "Fraudsters released up to 25 fake apps every day.",
       "start_ms": 23400,
-      "end_ms": 26520
+      "end_ms": 26520,
+      "translation_zh": "詐騙者每天發布多達 25 個假應用程式。"
     },
     {
       "id": 7,
       "paragraph_index": 1,
       "text": "Many of these fake apps targeted children because kids easily trust familiar pictures and logos.",
       "start_ms": 26520,
-      "end_ms": 32370
+      "end_ms": 32370,
+      "translation_zh": "許多假應用程式以兒童為目標，因為孩子很容易相信熟悉的圖片和標誌。"
     },
     {
       "id": 8,
       "paragraph_index": 1,
       "text": "In total, people downloaded them on 500,000 devices around the world.",
       "start_ms": 32370,
-      "end_ms": 36270
+      "end_ms": 36270,
+      "translation_zh": "全球共有約 50 萬台裝置下載了這些應用程式。"
     },
     {
       "id": 9,
       "paragraph_index": 2,
       "text": "Once opened, the fake apps often show many ads or take users to gambling sites.",
       "start_ms": 36270,
-      "end_ms": 42120
+      "end_ms": 42120,
+      "translation_zh": "假應用程式開啟後通常會顯示大量廣告，或把使用者導向賭博網站。"
     },
     {
       "id": 10,
       "paragraph_index": 2,
       "text": "Some apps ask for credit card details for a fake free trial.",
       "start_ms": 42120,
-      "end_ms": 46800
+      "end_ms": 46800,
+      "translation_zh": "有些應用程式會以假免費試用為由索取信用卡資料。"
     },
     {
       "id": 11,
       "paragraph_index": 2,
       "text": "Google has removed these dangerous apps from the Play Store.",
       "start_ms": 46800,
-      "end_ms": 50700
+      "end_ms": 50700,
+      "translation_zh": "Google 已將這些危險應用程式從 Play 商店移除。"
     },
     {
       "id": 12,
       "paragraph_index": 2,
       "text": "Experts advise users to check official websites before downloading financial or gaming apps to stay safe.",
       "start_ms": 50700,
-      "end_ms": 56940
+      "end_ms": 56940,
+      "translation_zh": "專家建議使用者下載金融或遊戲應用程式前先查看官方網站，以確保安全。"
     }
   ],
   "glossary": {

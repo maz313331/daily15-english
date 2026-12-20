@@ -86,6 +86,7 @@ class DiscussionPrompt(BaseModel):
 class LessonDraft(BaseModel):
     title: str
     paragraph_index: list[list[str]] = Field(min_length=3)
+    paragraph_translation_zh: list[list[str]] = Field(min_length=3)
     glossary: dict[str, GlossaryEntry] = Field(min_length=15, max_length=25)
     vocabulary: list[VocabularyEntry] = Field(min_length=5, max_length=5)
     key_pattern: KeyPattern
@@ -223,6 +224,8 @@ def gemini_generate(api_key: str, candidate: dict, tier: str) -> LessonDraft:
 Rewrite this technology news article for English learners at {target}.
 {level_instruction}
 Produce approximately 220-280 words in 3-6 paragraphs. Preserve factual accuracy.
+For each English sentence in paragraph_index, provide a Traditional Chinese translation in
+paragraph_translation_zh at the same paragraph and sentence position.
 Return the structured result only.
 The glossary must contain exactly 15 distinct entries (the valid range is 15-25).
 
@@ -341,12 +344,18 @@ def build_lesson(date: str, tier: str, candidate: dict, draft: LessonDraft) -> d
     sentence_id = 1
     cumulative_ms = 0
     for paragraph_index, paragraph in enumerate(draft.paragraph_index):
-        for text in paragraph:
+        translated_paragraph = (
+            draft.paragraph_translation_zh[paragraph_index]
+            if paragraph_index < len(draft.paragraph_translation_zh)
+            else []
+        )
+        for sentence_index, text in enumerate(paragraph):
             duration_ms = max(700, min(7000, word_count(text) * 390))
             sentences.append({
                 "id": sentence_id,
                 "paragraph_index": paragraph_index,
                 "text": text,
+                "translation_zh": translated_paragraph[sentence_index] if sentence_index < len(translated_paragraph) else "",
                 "start_ms": cumulative_ms,
                 "end_ms": cumulative_ms + duration_ms,
             })
@@ -383,6 +392,13 @@ def validate_lesson(lesson: dict) -> None:
     missing = required - lesson.keys()
     if missing:
         raise ValueError(f"Missing lesson fields: {sorted(missing)}")
+    require_sentence_translations = lesson["sentences"]
+    if not all(
+        isinstance(sentence.get("translation_zh"), str)
+        and sentence["translation_zh"].strip()
+        for sentence in require_sentence_translations
+    ):
+        raise ValueError("Every sentence must include a Traditional Chinese translation")
     if lesson["word_count"] <= 0:
         raise ValueError("word_count must be positive")
     if len(lesson["glossary"]) < 15 or len(lesson["glossary"]) > 25:

@@ -63,6 +63,7 @@
             <div class="audio-controls">
               <button id="listenButton" type="button" class="primary-button">朗讀文章</button>
               <button id="stopButton" type="button" class="secondary-button">停止朗讀</button>
+              <button id="translationButton" type="button" class="secondary-button" aria-pressed="false">逐句對照翻譯</button>
               <label class="speed-control">
                 語速
                 <select id="speechRate" aria-label="朗讀語速">
@@ -81,7 +82,7 @@
 
           <aside class="card glossary-card">
             <p class="section-label">離線詞彙</p>
-            <p class="glossary-hint">點擊文章中有底線的詞彙查看解釋、音標與發音；發音需使用裝置提供的英文語音。</p>
+            <p class="glossary-hint">使用右側詞彙表查看解釋與音標；跟讀練習以文章或單句朗讀為主。</p>
             <details class="speech-install-help">
               <summary>Android／iPhone 語音安裝步驟</summary>
               <div class="speech-install-steps">
@@ -197,6 +198,6 @@
         </div>
       </div>
     </dialog>
-    <script src="./app.js?v=10"></script>
+    <script src="./app.js?v=12"></script>
   </body>
 </html>
