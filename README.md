@@ -61,6 +61,7 @@ node --check sw.js
 
 1. 在 Android Chrome 或 iPhone Safari 開啟網站，加入主畫面並試用三種難度、測驗及音檔。
 2. 做離線測試前，先在線上開啟各級教材並播放音檔，讓 Service Worker 快取資產；再切換飛航模式重開網站及課程。
-3. 若需要每日 Telegram 通知，再設定 Telegram Secrets；跨裝置同步則留待確認服務商、費用與隱私需求後另行規劃。
+3. 下一階段評估個人 Gemini API Key：增加安全設定頁、單字語境解析與階段 3 作文批改，預估約 3–5 天；個人 Key 不會進入 GitHub、備份或雲端資料。
+4. 若需要每日 Telegram 通知，再設定 Telegram Secrets；跨裝置同步則留待確認服務商、費用與隱私需求後另行規劃。
 
 本機伺服器仍可不設定任何 API Key 使用。GitHub Actions 的教材生成 Secret 與前端個人 AI 教練使用的 Key 是不同用途；目前 AI 批改尚未完成。
