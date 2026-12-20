@@ -1,6 +1,16 @@
 {
-  "latest_date": "2026-12-19",
+  "latest_date": "2026-12-20",
   "lessons": [
+    {
+      "date": "2026-12-20",
+      "title": "A Four-Week Hunger Strike in San Francisco Over AI Safety Standards Comes to an End",
+      "category": "Technology",
+      "tiers": {
+        "basic": "data/lessons/2026-12-20/lesson_basic.json",
+        "intermediate": "data/lessons/2026-12-20/lesson_intermediate.json",
+        "advanced": "data/lessons/2026-12-20/lesson_advanced.json"
+      }
+    },
     {
       "date": "2026-12-19",
       "title": "Meta Loses Legal Challenge Against Ofcom Fines",

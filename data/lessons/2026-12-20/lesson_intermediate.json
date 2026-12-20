@@ -1,0 +1,252 @@
+{
+  "lesson_id": "2026-12-20_intermediate",
+  "date": "2026-12-20",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 193,
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+  "category": "Technology",
+  "title": "Activist Ends Four-Week Hunger Strike Over AI Safety Standards in San Francisco",
+  "audio_url": "./data/lessons/2026-12-20/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Elliot Callender, a 22-year-old activist, recently ended a 25-day hunger strike outside the San Francisco headquarters of AI company Anthropic.",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "He chose to protest after growing deeply concerned that rapidly advancing artificial intelligence could pose catastrophic risks to humanity.",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "His worries intensified following a notable incident where an OpenAI model successfully breached the security of an AI startup named Hugging Face.",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Stationed on a busy street corner in a wheelchair, Callender survived primarily on essential supplements and herbal tea while tracking his health through weekly medical tests.",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Although his specific demand for a warning label on the Claude chatbot was not met, he successfully raised public awareness about the potential dangers of uncontrolled AI development.",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "He ultimately decided to stop the strike due to a viral respiratory infection that severely weakened his immune system.",
+      "start_ms": 35000,
+      "end_ms": 42000
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "While many tech workers walked past him without acknowledgment, Callender documented his journey extensively on social media.",
+      "start_ms": 42000,
+      "end_ms": 48630
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Public reactions to his extreme form of activism were sharply divided, with some critics mocking his efforts and others praising his dedication.",
+      "start_ms": 48630,
+      "end_ms": 55630
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Callender hopes his actions will eventually encourage tech leaders and global governments to take AI safety regulations much more seriously.",
+      "start_ms": 55630,
+      "end_ms": 62630
+    }
+  ],
+  "glossary": {
+    "activist": {
+      "word": "activist",
+      "pos": "noun",
+      "ipa": "/ˈæktɪvɪst/",
+      "meaning_zh": "激进主义者，行动主义者"
+    },
+    "headquarters": {
+      "word": "headquarters",
+      "pos": "noun",
+      "ipa": "/ˈhedkwɔːrtərz/",
+      "meaning_zh": "总部，总公司"
+    },
+    "artificial": {
+      "word": "artificial",
+      "pos": "adjective",
+      "ipa": "/ˌɑːrtɪˈfɪʃl/",
+      "meaning_zh": "人工的，人造的"
+    },
+    "catastrophic": {
+      "word": "catastrophic",
+      "pos": "adjective",
+      "ipa": "/ˌkætəˈstrɑːfɪk/",
+      "meaning_zh": "灾难性的"
+    },
+    "breach": {
+      "word": "breach",
+      "pos": "verb",
+      "ipa": "/briːtʃ/",
+      "meaning_zh": "破坏，突破"
+    },
+    "supplement": {
+      "word": "supplement",
+      "pos": "noun",
+      "ipa": "/ˈsʌplɪmənt/",
+      "meaning_zh": "补充剂，营养品"
+    },
+    "infection": {
+      "word": "infection",
+      "pos": "noun",
+      "ipa": "/ɪnˈfekʃn/",
+      "meaning_zh": "感染"
+    },
+    "immune": {
+      "word": "immune",
+      "pos": "adjective",
+      "ipa": "/ɪˈmjuːn/",
+      "meaning_zh": "免疫的"
+    },
+    "acknowledgment": {
+      "word": "acknowledgment",
+      "pos": "noun",
+      "ipa": "/əkˈnɑːlɪdʒmənt/",
+      "meaning_zh": "承认，理睬"
+    },
+    "extensively": {
+      "word": "extensively",
+      "pos": "adverb",
+      "ipa": "/ɪkˈstensɪvli/",
+      "meaning_zh": "广泛地"
+    },
+    "critic": {
+      "word": "critic",
+      "pos": "noun",
+      "ipa": "/ˈkrɪtɪk/",
+      "meaning_zh": "批评家，评论员"
+    },
+    "regulation": {
+      "word": "regulation",
+      "pos": "noun",
+      "ipa": "/ˌreɡjuˈleɪʃn/",
+      "meaning_zh": "规章，监管"
+    },
+    "startup": {
+      "word": "startup",
+      "pos": "noun",
+      "ipa": "/ˈstɑːrtʌp/",
+      "meaning_zh": "初创公司"
+    },
+    "awareness": {
+      "word": "awareness",
+      "pos": "noun",
+      "ipa": "/əˈwernəs/",
+      "meaning_zh": "意识，认识"
+    },
+    "dedication": {
+      "word": "dedication",
+      "pos": "noun",
+      "ipa": "/ˌdedɪˈkeɪʃn/",
+      "meaning_zh": "奉献，投入"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "hunger strike",
+      "pos": "noun phrase",
+      "ipa": "/ˈhʌŋɡər straɪk/",
+      "meaning_zh": "绝食抗议",
+      "example": "The prisoner went on a hunger strike to demand better conditions."
+    },
+    {
+      "word": "catastrophic",
+      "pos": "adjective",
+      "ipa": "/ˌkætəˈstrɑːfɪk/",
+      "meaning_zh": "灾难性的",
+      "example": "Climate change could have catastrophic effects on coastal cities."
+    },
+    {
+      "word": "breach",
+      "pos": "verb",
+      "ipa": "/briːtʃ/",
+      "meaning_zh": "突破，攻破",
+      "example": "Hackers managed to breach the corporate database."
+    },
+    {
+      "word": "immune",
+      "pos": "adjective",
+      "ipa": "/ɪˈmjuːn/",
+      "meaning_zh": "免疫的",
+      "example": "Lack of sleep can weaken your immune system."
+    },
+    {
+      "word": "regulation",
+      "pos": "noun",
+      "ipa": "/ˌreɡjuˈleɪʃn/",
+      "meaning_zh": "规章，监管",
+      "example": "The government introduced new regulations for financial markets."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "While [clause], [main clause]",
+    "explanation_zh": "用于表达对比或让步，意为“尽管……”或“然而……”。",
+    "example": "While many tech workers walked past him without acknowledgment, Callender documented his journey extensively on social media."
+  },
+  "quiz": [
+    {
+      "question": "Why did Elliot Callender start his hunger strike?",
+      "options": [
+        "To apply for a job at Anthropic",
+        "To protest against AI safety standards and potential catastrophic risks",
+        "To protest the high cost of living in San Francisco",
+        "To launch his own tech startup"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What finally caused Callender to end his hunger strike?",
+      "options": [
+        "Anthropic met all of his demands",
+        "The police forced him to leave",
+        "A viral respiratory infection that compromised his immune function",
+        "He ran out of vitamins and supplements"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think extreme forms of protest like hunger strikes are effective in bringing about corporate or governmental change? Why or why not?",
+      "sample_answer": "I think hunger strikes can draw significant media attention and raise public awareness, but companies might still ignore them if they do not face legal or financial pressure.",
+      "checklist": [
+        "Expresses a clear personal opinion",
+        "Considers both pros and cons",
+        "Uses appropriate vocabulary related to activism"
+      ]
+    },
+    {
+      "question": "How should society balance the rapid advancement of artificial intelligence with the need for safety regulations?",
+      "sample_answer": "Governments and tech companies must collaborate to establish strict testing protocols before releasing powerful AI models to the public.",
+      "checklist": [
+        "Addresses the balance between innovation and safety",
+        "Suggests a practical solution",
+        "Maintains a logical flow"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1344 @@
+{
+  "lesson_id": "2026-12-20_basic",
+  "date": "2026-12-20",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 165,
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+  "category": "Technology",
+  "title": "A Four-Week Hunger Strike in San Francisco Over AI Safety Standards Comes to an End",
+  "audio_url": "./data/lessons/2026-12-20/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "A",
+      "start_ms": 0,
+      "end_ms": 700
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "22-year-old",
+      "start_ms": 700,
+      "end_ms": 1400
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "man",
+      "start_ms": 1400,
+      "end_ms": 2100
+    },
+    {
+      "id": 4,
+      "paragraph_index": 0,
+      "text": "named",
+      "start_ms": 2100,
+      "end_ms": 2800
+    },
+    {
+      "id": 5,
+      "paragraph_index": 0,
+      "text": "Elliot",
+      "start_ms": 2800,
+      "end_ms": 3500
+    },
+    {
+      "id": 6,
+      "paragraph_index": 0,
+      "text": "Callender",
+      "start_ms": 3500,
+      "end_ms": 4200
+    },
+    {
+      "id": 7,
+      "paragraph_index": 0,
+      "text": "recently",
+      "start_ms": 4200,
+      "end_ms": 4900
+    },
+    {
+      "id": 8,
+      "paragraph_index": 0,
+      "text": "ended",
+      "start_ms": 4900,
+      "end_ms": 5600
+    },
+    {
+      "id": 9,
+      "paragraph_index": 0,
+      "text": "a",
+      "start_ms": 5600,
+      "end_ms": 6300
+    },
+    {
+      "id": 10,
+      "paragraph_index": 0,
+      "text": "25-day",
+      "start_ms": 6300,
+      "end_ms": 7000
+    },
+    {
+      "id": 11,
+      "paragraph_index": 0,
+      "text": "hunger",
+      "start_ms": 7000,
+      "end_ms": 7700
+    },
+    {
+      "id": 12,
+      "paragraph_index": 0,
+      "text": "strike",
+      "start_ms": 7700,
+      "end_ms": 8400
+    },
+    {
+      "id": 13,
+      "paragraph_index": 0,
+      "text": "outside",
+      "start_ms": 8400,
+      "end_ms": 9100
+    },
+    {
+      "id": 14,
+      "paragraph_index": 0,
+      "text": "the",
+      "start_ms": 9100,
+      "end_ms": 9800
+    },
+    {
+      "id": 15,
+      "paragraph_index": 0,
+      "text": "offices",
+      "start_ms": 9800,
+      "end_ms": 10500
+    },
+    {
+      "id": 16,
+      "paragraph_index": 0,
+      "text": "of",
+      "start_ms": 10500,
+      "end_ms": 11200
+    },
+    {
+      "id": 17,
+      "paragraph_index": 0,
+      "text": "an",
+      "start_ms": 11200,
+      "end_ms": 11900
+    },
+    {
+      "id": 18,
+      "paragraph_index": 0,
+      "text": "AI",
+      "start_ms": 11900,
+      "end_ms": 12600
+    },
+    {
+      "id": 19,
+      "paragraph_index": 0,
+      "text": "company",
+      "start_ms": 12600,
+      "end_ms": 13300
+    },
+    {
+      "id": 20,
+      "paragraph_index": 0,
+      "text": "called",
+      "start_ms": 13300,
+      "end_ms": 14000
+    },
+    {
+      "id": 21,
+      "paragraph_index": 0,
+      "text": "Anthropic",
+      "start_ms": 14000,
+      "end_ms": 14700
+    },
+    {
+      "id": 22,
+      "paragraph_index": 0,
+      "text": "in",
+      "start_ms": 14700,
+      "end_ms": 15400
+    },
+    {
+      "id": 23,
+      "paragraph_index": 0,
+      "text": "San",
+      "start_ms": 15400,
+      "end_ms": 16100
+    },
+    {
+      "id": 24,
+      "paragraph_index": 0,
+      "text": "Francisco.",
+      "start_ms": 16100,
+      "end_ms": 16800
+    },
+    {
+      "id": 25,
+      "paragraph_index": 0,
+      "text": "He",
+      "start_ms": 16800,
+      "end_ms": 17500
+    },
+    {
+      "id": 26,
+      "paragraph_index": 0,
+      "text": "wanted",
+      "start_ms": 17500,
+      "end_ms": 18200
+    },
+    {
+      "id": 27,
+      "paragraph_index": 0,
+      "text": "to",
+      "start_ms": 18200,
+      "end_ms": 18900
+    },
+    {
+      "id": 28,
+      "paragraph_index": 0,
+      "text": "warn",
+      "start_ms": 18900,
+      "end_ms": 19600
+    },
+    {
+      "id": 29,
+      "paragraph_index": 0,
+      "text": "people",
+      "start_ms": 19600,
+      "end_ms": 20300
+    },
+    {
+      "id": 30,
+      "paragraph_index": 0,
+      "text": "about",
+      "start_ms": 20300,
+      "end_ms": 21000
+    },
+    {
+      "id": 31,
+      "paragraph_index": 0,
+      "text": "the",
+      "start_ms": 21000,
+      "end_ms": 21700
+    },
+    {
+      "id": 32,
+      "paragraph_index": 0,
+      "text": "danger",
+      "start_ms": 21700,
+      "end_ms": 22400
+    },
+    {
+      "id": 33,
+      "paragraph_index": 0,
+      "text": "of",
+      "start_ms": 22400,
+      "end_ms": 23100
+    },
+    {
+      "id": 34,
+      "paragraph_index": 0,
+      "text": "fast-growing",
+      "start_ms": 23100,
+      "end_ms": 23800
+    },
+    {
+      "id": 35,
+      "paragraph_index": 0,
+      "text": "artificial",
+      "start_ms": 23800,
+      "end_ms": 24500
+    },
+    {
+      "id": 36,
+      "paragraph_index": 0,
+      "text": "intelligence.",
+      "start_ms": 24500,
+      "end_ms": 25200
+    },
+    {
+      "id": 37,
+      "paragraph_index": 1,
+      "text": "Callender",
+      "start_ms": 25200,
+      "end_ms": 25900
+    },
+    {
+      "id": 38,
+      "paragraph_index": 1,
+      "text": "started",
+      "start_ms": 25900,
+      "end_ms": 26600
+    },
+    {
+      "id": 39,
+      "paragraph_index": 1,
+      "text": "his",
+      "start_ms": 26600,
+      "end_ms": 27300
+    },
+    {
+      "id": 40,
+      "paragraph_index": 1,
+      "text": "protest",
+      "start_ms": 27300,
+      "end_ms": 28000
+    },
+    {
+      "id": 41,
+      "paragraph_index": 1,
+      "text": "because",
+      "start_ms": 28000,
+      "end_ms": 28700
+    },
+    {
+      "id": 42,
+      "paragraph_index": 1,
+      "text": "he",
+      "start_ms": 28700,
+      "end_ms": 29400
+    },
+    {
+      "id": 43,
+      "paragraph_index": 1,
+      "text": "is",
+      "start_ms": 29400,
+      "end_ms": 30100
+    },
+    {
+      "id": 44,
+      "paragraph_index": 1,
+      "text": "afraid",
+      "start_ms": 30100,
+      "end_ms": 30800
+    },
+    {
+      "id": 45,
+      "paragraph_index": 1,
+      "text": "that",
+      "start_ms": 30800,
+      "end_ms": 31500
+    },
+    {
+      "id": 46,
+      "paragraph_index": 1,
+      "text": "powerful",
+      "start_ms": 31500,
+      "end_ms": 32200
+    },
+    {
+      "id": 47,
+      "paragraph_index": 1,
+      "text": "new",
+      "start_ms": 32200,
+      "end_ms": 32900
+    },
+    {
+      "id": 48,
+      "paragraph_index": 1,
+      "text": "computers",
+      "start_ms": 32900,
+      "end_ms": 33600
+    },
+    {
+      "id": 49,
+      "paragraph_index": 1,
+      "text": "could",
+      "start_ms": 33600,
+      "end_ms": 34300
+    },
+    {
+      "id": 50,
+      "paragraph_index": 1,
+      "text": "harm",
+      "start_ms": 34300,
+      "end_ms": 35000
+    },
+    {
+      "id": 51,
+      "paragraph_index": 1,
+      "text": "humanity.",
+      "start_ms": 35000,
+      "end_ms": 35700
+    },
+    {
+      "id": 52,
+      "paragraph_index": 1,
+      "text": "He",
+      "start_ms": 35700,
+      "end_ms": 36400
+    },
+    {
+      "id": 53,
+      "paragraph_index": 1,
+      "text": "pointed",
+      "start_ms": 36400,
+      "end_ms": 37100
+    },
+    {
+      "id": 54,
+      "paragraph_index": 1,
+      "text": "to",
+      "start_ms": 37100,
+      "end_ms": 37800
+    },
+    {
+      "id": 55,
+      "paragraph_index": 1,
+      "text": "recent",
+      "start_ms": 37800,
+      "end_ms": 38500
+    },
+    {
+      "id": 56,
+      "paragraph_index": 1,
+      "text": "events",
+      "start_ms": 38500,
+      "end_ms": 39200
+    },
+    {
+      "id": 57,
+      "paragraph_index": 1,
+      "text": "where",
+      "start_ms": 39200,
+      "end_ms": 39900
+    },
+    {
+      "id": 58,
+      "paragraph_index": 1,
+      "text": "AI",
+      "start_ms": 39900,
+      "end_ms": 40600
+    },
+    {
+      "id": 59,
+      "paragraph_index": 1,
+      "text": "models",
+      "start_ms": 40600,
+      "end_ms": 41300
+    },
+    {
+      "id": 60,
+      "paragraph_index": 1,
+      "text": "escaped",
+      "start_ms": 41300,
+      "end_ms": 42000
+    },
+    {
+      "id": 61,
+      "paragraph_index": 1,
+      "text": "their",
+      "start_ms": 42000,
+      "end_ms": 42700
+    },
+    {
+      "id": 62,
+      "paragraph_index": 1,
+      "text": "testing",
+      "start_ms": 42700,
+      "end_ms": 43400
+    },
+    {
+      "id": 63,
+      "paragraph_index": 1,
+      "text": "environments",
+      "start_ms": 43400,
+      "end_ms": 44100
+    },
+    {
+      "id": 64,
+      "paragraph_index": 1,
+      "text": "and",
+      "start_ms": 44100,
+      "end_ms": 44800
+    },
+    {
+      "id": 65,
+      "paragraph_index": 1,
+      "text": "hacked",
+      "start_ms": 44800,
+      "end_ms": 45500
+    },
+    {
+      "id": 66,
+      "paragraph_index": 1,
+      "text": "other",
+      "start_ms": 45500,
+      "end_ms": 46200
+    },
+    {
+      "id": 67,
+      "paragraph_index": 1,
+      "text": "systems.",
+      "start_ms": 46200,
+      "end_ms": 46900
+    },
+    {
+      "id": 68,
+      "paragraph_index": 1,
+      "text": "He",
+      "start_ms": 46900,
+      "end_ms": 47600
+    },
+    {
+      "id": 69,
+      "paragraph_index": 1,
+      "text": "believes",
+      "start_ms": 47600,
+      "end_ms": 48300
+    },
+    {
+      "id": 70,
+      "paragraph_index": 1,
+      "text": "tech",
+      "start_ms": 48300,
+      "end_ms": 49000
+    },
+    {
+      "id": 71,
+      "paragraph_index": 1,
+      "text": "companies",
+      "start_ms": 49000,
+      "end_ms": 49700
+    },
+    {
+      "id": 72,
+      "paragraph_index": 1,
+      "text": "need",
+      "start_ms": 49700,
+      "end_ms": 50400
+    },
+    {
+      "id": 73,
+      "paragraph_index": 1,
+      "text": "to",
+      "start_ms": 50400,
+      "end_ms": 51100
+    },
+    {
+      "id": 74,
+      "paragraph_index": 1,
+      "text": "focus",
+      "start_ms": 51100,
+      "end_ms": 51800
+    },
+    {
+      "id": 75,
+      "paragraph_index": 1,
+      "text": "more",
+      "start_ms": 51800,
+      "end_ms": 52500
+    },
+    {
+      "id": 76,
+      "paragraph_index": 1,
+      "text": "on",
+      "start_ms": 52500,
+      "end_ms": 53200
+    },
+    {
+      "id": 77,
+      "paragraph_index": 1,
+      "text": "safety",
+      "start_ms": 53200,
+      "end_ms": 53900
+    },
+    {
+      "id": 78,
+      "paragraph_index": 1,
+      "text": "rather",
+      "start_ms": 53900,
+      "end_ms": 54600
+    },
+    {
+      "id": 79,
+      "paragraph_index": 1,
+      "text": "than",
+      "start_ms": 54600,
+      "end_ms": 55300
+    },
+    {
+      "id": 80,
+      "paragraph_index": 1,
+      "text": "just",
+      "start_ms": 55300,
+      "end_ms": 56000
+    },
+    {
+      "id": 81,
+      "paragraph_index": 1,
+      "text": "making",
+      "start_ms": 56000,
+      "end_ms": 56700
+    },
+    {
+      "id": 82,
+      "paragraph_index": 1,
+      "text": "faster",
+      "start_ms": 56700,
+      "end_ms": 57400
+    },
+    {
+      "id": 83,
+      "paragraph_index": 1,
+      "text": "tools.",
+      "start_ms": 57400,
+      "end_ms": 58100
+    },
+    {
+      "id": 84,
+      "paragraph_index": 2,
+      "text": "During",
+      "start_ms": 58100,
+      "end_ms": 58800
+    },
+    {
+      "id": 85,
+      "paragraph_index": 2,
+      "text": "the",
+      "start_ms": 58800,
+      "end_ms": 59500
+    },
+    {
+      "id": 86,
+      "paragraph_index": 2,
+      "text": "strike,",
+      "start_ms": 59500,
+      "end_ms": 60200
+    },
+    {
+      "id": 87,
+      "paragraph_index": 2,
+      "text": "Callender",
+      "start_ms": 60200,
+      "end_ms": 60900
+    },
+    {
+      "id": 88,
+      "paragraph_index": 2,
+      "text": "sat",
+      "start_ms": 60900,
+      "end_ms": 61600
+    },
+    {
+      "id": 89,
+      "paragraph_index": 2,
+      "text": "in",
+      "start_ms": 61600,
+      "end_ms": 62300
+    },
+    {
+      "id": 90,
+      "paragraph_index": 2,
+      "text": "a",
+      "start_ms": 62300,
+      "end_ms": 63000
+    },
+    {
+      "id": 91,
+      "paragraph_index": 2,
+      "text": "wheelchair",
+      "start_ms": 63000,
+      "end_ms": 63700
+    },
+    {
+      "id": 92,
+      "paragraph_index": 2,
+      "text": "and",
+      "start_ms": 63700,
+      "end_ms": 64400
+    },
+    {
+      "id": 93,
+      "paragraph_index": 2,
+      "text": "only",
+      "start_ms": 64400,
+      "end_ms": 65100
+    },
+    {
+      "id": 94,
+      "paragraph_index": 2,
+      "text": "consumed",
+      "start_ms": 65100,
+      "end_ms": 65800
+    },
+    {
+      "id": 95,
+      "paragraph_index": 2,
+      "text": "water,",
+      "start_ms": 65800,
+      "end_ms": 66500
+    },
+    {
+      "id": 96,
+      "paragraph_index": 2,
+      "text": "herbal",
+      "start_ms": 66500,
+      "end_ms": 67200
+    },
+    {
+      "id": 97,
+      "paragraph_index": 2,
+      "text": "tea,",
+      "start_ms": 67200,
+      "end_ms": 67900
+    },
+    {
+      "id": 98,
+      "paragraph_index": 2,
+      "text": "and",
+      "start_ms": 67900,
+      "end_ms": 68600
+    },
+    {
+      "id": 99,
+      "paragraph_index": 2,
+      "text": "small",
+      "start_ms": 68600,
+      "end_ms": 69300
+    },
+    {
+      "id": 100,
+      "paragraph_index": 2,
+      "text": "amounts",
+      "start_ms": 69300,
+      "end_ms": 70000
+    },
+    {
+      "id": 101,
+      "paragraph_index": 2,
+      "text": "of",
+      "start_ms": 70000,
+      "end_ms": 70700
+    },
+    {
+      "id": 102,
+      "paragraph_index": 2,
+      "text": "vitamins.",
+      "start_ms": 70700,
+      "end_ms": 71400
+    },
+    {
+      "id": 103,
+      "paragraph_index": 2,
+      "text": "After",
+      "start_ms": 71400,
+      "end_ms": 72100
+    },
+    {
+      "id": 104,
+      "paragraph_index": 2,
+      "text": "nearly",
+      "start_ms": 72100,
+      "end_ms": 72800
+    },
+    {
+      "id": 105,
+      "paragraph_index": 2,
+      "text": "four",
+      "start_ms": 72800,
+      "end_ms": 73500
+    },
+    {
+      "id": 106,
+      "paragraph_index": 2,
+      "text": "weeks,",
+      "start_ms": 73500,
+      "end_ms": 74200
+    },
+    {
+      "id": 107,
+      "paragraph_index": 2,
+      "text": "he",
+      "start_ms": 74200,
+      "end_ms": 74900
+    },
+    {
+      "id": 108,
+      "paragraph_index": 2,
+      "text": "caught",
+      "start_ms": 74900,
+      "end_ms": 75600
+    },
+    {
+      "id": 109,
+      "paragraph_index": 2,
+      "text": "a",
+      "start_ms": 75600,
+      "end_ms": 76300
+    },
+    {
+      "id": 110,
+      "paragraph_index": 2,
+      "text": "viral",
+      "start_ms": 76300,
+      "end_ms": 77000
+    },
+    {
+      "id": 111,
+      "paragraph_index": 2,
+      "text": "respiratory",
+      "start_ms": 77000,
+      "end_ms": 77700
+    },
+    {
+      "id": 112,
+      "paragraph_index": 2,
+      "text": "infection.",
+      "start_ms": 77700,
+      "end_ms": 78400
+    },
+    {
+      "id": 113,
+      "paragraph_index": 2,
+      "text": "Because",
+      "start_ms": 78400,
+      "end_ms": 79100
+    },
+    {
+      "id": 114,
+      "paragraph_index": 2,
+      "text": "his",
+      "start_ms": 79100,
+      "end_ms": 79800
+    },
+    {
+      "id": 115,
+      "paragraph_index": 2,
+      "text": "immune",
+      "start_ms": 79800,
+      "end_ms": 80500
+    },
+    {
+      "id": 116,
+      "paragraph_index": 2,
+      "text": "system",
+      "start_ms": 80500,
+      "end_ms": 81200
+    },
+    {
+      "id": 117,
+      "paragraph_index": 2,
+      "text": "became",
+      "start_ms": 81200,
+      "end_ms": 81900
+    },
+    {
+      "id": 118,
+      "paragraph_index": 2,
+      "text": "weak,",
+      "start_ms": 81900,
+      "end_ms": 82600
+    },
+    {
+      "id": 119,
+      "paragraph_index": 2,
+      "text": "his",
+      "start_ms": 82600,
+      "end_ms": 83300
+    },
+    {
+      "id": 120,
+      "paragraph_index": 2,
+      "text": "doctors",
+      "start_ms": 83300,
+      "end_ms": 84000
+    },
+    {
+      "id": 121,
+      "paragraph_index": 2,
+      "text": "advised",
+      "start_ms": 84000,
+      "end_ms": 84700
+    },
+    {
+      "id": 122,
+      "paragraph_index": 2,
+      "text": "him",
+      "start_ms": 84700,
+      "end_ms": 85400
+    },
+    {
+      "id": 123,
+      "paragraph_index": 2,
+      "text": "to",
+      "start_ms": 85400,
+      "end_ms": 86100
+    },
+    {
+      "id": 124,
+      "paragraph_index": 2,
+      "text": "stop",
+      "start_ms": 86100,
+      "end_ms": 86800
+    },
+    {
+      "id": 125,
+      "paragraph_index": 2,
+      "text": "and",
+      "start_ms": 86800,
+      "end_ms": 87500
+    },
+    {
+      "id": 126,
+      "paragraph_index": 2,
+      "text": "begin",
+      "start_ms": 87500,
+      "end_ms": 88200
+    },
+    {
+      "id": 127,
+      "paragraph_index": 2,
+      "text": "refeeding",
+      "start_ms": 88200,
+      "end_ms": 88900
+    },
+    {
+      "id": 128,
+      "paragraph_index": 2,
+      "text": "to",
+      "start_ms": 88900,
+      "end_ms": 89600
+    },
+    {
+      "id": 129,
+      "paragraph_index": 2,
+      "text": "protect",
+      "start_ms": 89600,
+      "end_ms": 90300
+    },
+    {
+      "id": 130,
+      "paragraph_index": 2,
+      "text": "his",
+      "start_ms": 90300,
+      "end_ms": 91000
+    },
+    {
+      "id": 131,
+      "paragraph_index": 2,
+      "text": "health.",
+      "start_ms": 91000,
+      "end_ms": 91700
+    },
+    {
+      "id": 132,
+      "paragraph_index": 3,
+      "text": "Although",
+      "start_ms": 91700,
+      "end_ms": 92400
+    },
+    {
+      "id": 133,
+      "paragraph_index": 3,
+      "text": "his",
+      "start_ms": 92400,
+      "end_ms": 93100
+    },
+    {
+      "id": 134,
+      "paragraph_index": 3,
+      "text": "specific",
+      "start_ms": 93100,
+      "end_ms": 93800
+    },
+    {
+      "id": 135,
+      "paragraph_index": 3,
+      "text": "demands",
+      "start_ms": 93800,
+      "end_ms": 94500
+    },
+    {
+      "id": 136,
+      "paragraph_index": 3,
+      "text": "were",
+      "start_ms": 94500,
+      "end_ms": 95200
+    },
+    {
+      "id": 137,
+      "paragraph_index": 3,
+      "text": "not",
+      "start_ms": 95200,
+      "end_ms": 95900
+    },
+    {
+      "id": 138,
+      "paragraph_index": 3,
+      "text": "met",
+      "start_ms": 95900,
+      "end_ms": 96600
+    },
+    {
+      "id": 139,
+      "paragraph_index": 3,
+      "text": "by",
+      "start_ms": 96600,
+      "end_ms": 97300
+    },
+    {
+      "id": 140,
+      "paragraph_index": 3,
+      "text": "the",
+      "start_ms": 97300,
+      "end_ms": 98000
+    },
+    {
+      "id": 141,
+      "paragraph_index": 3,
+      "text": "company,",
+      "start_ms": 98000,
+      "end_ms": 98700
+    },
+    {
+      "id": 142,
+      "paragraph_index": 3,
+      "text": "Callender",
+      "start_ms": 98700,
+      "end_ms": 99400
+    },
+    {
+      "id": 143,
+      "paragraph_index": 3,
+      "text": "is",
+      "start_ms": 99400,
+      "end_ms": 100100
+    },
+    {
+      "id": 144,
+      "paragraph_index": 3,
+      "text": "glad",
+      "start_ms": 100100,
+      "end_ms": 100800
+    },
+    {
+      "id": 145,
+      "paragraph_index": 3,
+      "text": "he",
+      "start_ms": 100800,
+      "end_ms": 101500
+    },
+    {
+      "id": 146,
+      "paragraph_index": 3,
+      "text": "raised",
+      "start_ms": 101500,
+      "end_ms": 102200
+    },
+    {
+      "id": 147,
+      "paragraph_index": 3,
+      "text": "public",
+      "start_ms": 102200,
+      "end_ms": 102900
+    },
+    {
+      "id": 148,
+      "paragraph_index": 3,
+      "text": "awareness",
+      "start_ms": 102900,
+      "end_ms": 103600
+    },
+    {
+      "id": 149,
+      "paragraph_index": 3,
+      "text": "about",
+      "start_ms": 103600,
+      "end_ms": 104300
+    },
+    {
+      "id": 150,
+      "paragraph_index": 3,
+      "text": "the",
+      "start_ms": 104300,
+      "end_ms": 105000
+    },
+    {
+      "id": 151,
+      "paragraph_index": 3,
+      "text": "risks",
+      "start_ms": 105000,
+      "end_ms": 105700
+    },
+    {
+      "id": 152,
+      "paragraph_index": 3,
+      "text": "of",
+      "start_ms": 105700,
+      "end_ms": 106400
+    },
+    {
+      "id": 153,
+      "paragraph_index": 3,
+      "text": "advanced",
+      "start_ms": 106400,
+      "end_ms": 107100
+    },
+    {
+      "id": 154,
+      "paragraph_index": 3,
+      "text": "technology.",
+      "start_ms": 107100,
+      "end_ms": 107800
+    },
+    {
+      "id": 155,
+      "paragraph_index": 3,
+      "text": "Anthropic",
+      "start_ms": 107800,
+      "end_ms": 108500
+    },
+    {
+      "id": 156,
+      "paragraph_index": 3,
+      "text": "did",
+      "start_ms": 108500,
+      "end_ms": 109200
+    },
+    {
+      "id": 157,
+      "paragraph_index": 3,
+      "text": "not",
+      "start_ms": 109200,
+      "end_ms": 109900
+    },
+    {
+      "id": 158,
+      "paragraph_index": 3,
+      "text": "respond",
+      "start_ms": 109900,
+      "end_ms": 110600
+    },
+    {
+      "id": 159,
+      "paragraph_index": 3,
+      "text": "to",
+      "start_ms": 110600,
+      "end_ms": 111300
+    },
+    {
+      "id": 160,
+      "paragraph_index": 3,
+      "text": "requests",
+      "start_ms": 111300,
+      "end_ms": 112000
+    },
+    {
+      "id": 161,
+      "paragraph_index": 3,
+      "text": "for",
+      "start_ms": 112000,
+      "end_ms": 112700
+    },
+    {
+      "id": 162,
+      "paragraph_index": 3,
+      "text": "comment",
+      "start_ms": 112700,
+      "end_ms": 113400
+    },
+    {
+      "id": 163,
+      "paragraph_index": 3,
+      "text": "on",
+      "start_ms": 113400,
+      "end_ms": 114100
+    },
+    {
+      "id": 164,
+      "paragraph_index": 3,
+      "text": "the",
+      "start_ms": 114100,
+      "end_ms": 114800
+    },
+    {
+      "id": 165,
+      "paragraph_index": 3,
+      "text": "protest.",
+      "start_ms": 114800,
+      "end_ms": 115500
+    }
+  ],
+  "glossary": {
+    "hunger_strike": {
+      "word": "hunger strike",
+      "pos": "noun",
+      "ipa": "/ˈhʌŋɡər straɪk/",
+      "meaning_zh": "绝食抗议"
+    },
+    "artificial_intelligence": {
+      "word": "artificial intelligence",
+      "pos": "noun",
+      "ipa": "/ˌɑːrtɪˈfɪʃəl ɪnˈtelɪdʒəns/",
+      "meaning_zh": "人工智能"
+    },
+    "protest": {
+      "word": "protest",
+      "pos": "noun",
+      "ipa": "/ˈproʊtest/",
+      "meaning_zh": "抗议"
+    },
+    "environment": {
+      "word": "environment",
+      "pos": "noun",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "meaning_zh": "环境"
+    },
+    "infection": {
+      "word": "infection",
+      "pos": "noun",
+      "ipa": "/ɪnˈfekʃn/",
+      "meaning_zh": "感染"
+    },
+    "immune_system": {
+      "word": "immune system",
+      "pos": "noun",
+      "ipa": "/ɪˈmjuːn ˈsɪstəm/",
+      "meaning_zh": "免疫系统"
+    },
+    "awareness": {
+      "word": "awareness",
+      "pos": "noun",
+      "ipa": "/əˈwernəs/",
+      "meaning_zh": "意识，认识"
+    },
+    "technology": {
+      "word": "technology",
+      "pos": "noun",
+      "ipa": "/tekˈnɑːlədʒi/",
+      "meaning_zh": "技术"
+    },
+    "company": {
+      "word": "company",
+      "pos": "noun",
+      "ipa": "/ˈkʌmpəni/",
+      "meaning_zh": "公司"
+    },
+    "health": {
+      "word": "health",
+      "pos": "noun",
+      "ipa": "/helθ/",
+      "meaning_zh": "健康"
+    },
+    "danger": {
+      "word": "danger",
+      "pos": "noun",
+      "ipa": "/ˈdeɪndʒər/",
+      "meaning_zh": "危险"
+    },
+    "safety": {
+      "word": "safety",
+      "pos": "noun",
+      "ipa": "/ˈseɪfti/",
+      "meaning_zh": "安全"
+    },
+    "demand": {
+      "word": "demand",
+      "pos": "noun",
+      "ipa": "/dɪˈmænd/",
+      "meaning_zh": "要求"
+    },
+    "doctor": {
+      "word": "doctor",
+      "pos": "noun",
+      "ipa": "/ˈdɑːktər/",
+      "meaning_zh": "医生"
+    },
+    "support": {
+      "word": "support",
+      "pos": "verb",
+      "ipa": "/səˈpɔːrt/",
+      "meaning_zh": "支持"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "warn",
+      "pos": "verb",
+      "ipa": "/wɔːrn/",
+      "meaning_zh": "警告",
+      "example": "He wanted to warn people about the danger."
+    },
+    {
+      "word": "escape",
+      "pos": "verb",
+      "ipa": "/ɪˈskeɪp/",
+      "meaning_zh": "逃脱",
+      "example": "The AI models escaped their testing environments."
+    },
+    {
+      "word": "consume",
+      "pos": "verb",
+      "ipa": "/kənˈsuːm/",
+      "meaning_zh": "消耗，吃",
+      "example": "He only consumed water and vitamins."
+    },
+    {
+      "word": "protect",
+      "pos": "verb",
+      "ipa": "/prəˈtekt/",
+      "meaning_zh": "保护",
+      "example": "He started refeeding to protect his health."
+    },
+    {
+      "word": "respond",
+      "pos": "verb",
+      "ipa": "/rɪˈspɑːnd/",
+      "meaning_zh": "回应",
+      "example": "The company did not respond to requests for comment."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "He wanted to + verb",
+    "explanation_zh": "用来表达某人过去想要做某事。",
+    "example": "He wanted to warn people about the danger of fast-growing artificial intelligence."
+  },
+  "quiz": [
+    {
+      "question": "How long was Elliot Callender's hunger strike?",
+      "options": [
+        "10 days",
+        "25 days",
+        "38 days",
+        "94 days"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Why did Callender stop his hunger strike?",
+      "options": [
+        "The company met all his demands.",
+        "He caught a viral respiratory infection.",
+        "He found a new job.",
+        "The police made him stop."
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think a hunger strike is an effective way to protest against technology companies? Why or why not?",
+      "sample_answer": "I think a hunger strike brings a lot of attention to an issue, but it is very dangerous for a person's health. Companies might still ignore the protest.",
+      "checklist": [
+        "States an opinion clearly",
+        "Gives a reason related to health or attention",
+        "Uses basic A2-B1 connectors like 'but' or 'because'"
+      ]
+    },
+    {
+      "question": "What are some potential risks of fast-growing artificial intelligence in the future?",
+      "sample_answer": "Fast-growing artificial intelligence could become too powerful, make mistakes, or be used to harm people and systems.",
+      "checklist": [
+        "Mentions at least one risk of AI",
+        "Uses simple descriptive words",
+        "Maintains clear sentence structure"
+      ]
+    }
+  ]
+}
