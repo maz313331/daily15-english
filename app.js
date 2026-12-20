@@ -18,6 +18,8 @@ const state = {
   userLevel: null,
   memberId: "default",
   members: ["default"],
+  recallRevealed: new Set(),
+  interests: [],
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -35,6 +37,13 @@ const PLACEMENT_QUESTION_TYPES = new Set([
   "vocabulary",
 ]);
 const PERSONAL_LEVELS = ["A2", "A2+", "B1", "B1+", "B2", "C1"];
+const INTEREST_OPTIONS = [
+  { id: "technology", label: "科技與 AI" },
+  { id: "work", label: "工作與職場" },
+  { id: "social", label: "社會與時事" },
+  { id: "health", label: "健康與生活" },
+  { id: "environment", label: "環境與永續" },
+];
 
 function showToast(message) {
   const toast = $("#statusToast");
@@ -56,6 +65,33 @@ function tierForLevel(level) {
   return "advanced";
 }
 
+const INTEREST_KEYWORDS = {
+  technology: ["ai", "technology", "app", "apps", "software", "robot", "digital", "meta", "anthropic", "instagram", "whatsapp"],
+  work: ["worker", "workers", "company", "repair", "job", "workplace", "business", "craft"],
+  social: ["protest", "strike", "state", "states", "challenge", "lawsuit", "safety", "risk", "san francisco", "ofcom"],
+  health: ["health", "hunger", "infection", "medical", "immune", "outage"],
+  environment: ["environment", "climate", "energy", "solar", "craft", "sustainable"],
+};
+
+function lessonInterestScore(lesson) {
+  const text = `${lesson.category || ""} ${lesson.title || ""}`.toLowerCase();
+  return state.interests.reduce((score, interest) => {
+    const keywords = INTEREST_KEYWORDS[interest] || [];
+    return score + keywords.filter((keyword) => text.includes(keyword)).length;
+  }, 0);
+}
+
+function getPreferredLessonEntry() {
+  if (!state.index?.lessons?.length) throw new Error("找不到可用教材。");
+  if (!state.interests.length) return state.index.lessons[0];
+  return [...state.index.lessons]
+    .sort((left, right) => {
+      const scoreDiff = lessonInterestScore(right) - lessonInterestScore(left);
+      if (scoreDiff !== 0) return scoreDiff;
+      return String(right.date).localeCompare(String(left.date));
+    })[0];
+}
+
 function levelStorageKey(memberId = state.memberId) {
   return `daily15-level-${memberId}`;
 }
@@ -74,6 +110,199 @@ function draftUpdatedAtKey(lessonId, memberId = state.memberId) {
 
 function completionStorageKey(lessonId, memberId = state.memberId) {
   return `daily15-completed-${memberId}-${lessonId}`;
+}
+
+function interestStorageKey(memberId = state.memberId) {
+  return `daily15-interests-${memberId}`;
+}
+
+function getInterests() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(interestStorageKey()) || "[]");
+    return Array.isArray(stored)
+      ? stored.filter((interest) =>
+        INTEREST_OPTIONS.some((option) => option.id === interest)
+      )
+      : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveInterests(interests) {
+  const valid = interests.filter((interest) =>
+    INTEREST_OPTIONS.some((option) => option.id === interest)
+  );
+  state.interests = valid;
+  localStorage.setItem(interestStorageKey(), JSON.stringify(valid));
+}
+
+function productionStorageKey(lessonId, memberId = state.memberId) {
+  return `daily15-production-${memberId}-${lessonId}`;
+}
+
+function getProductionProgress() {
+  if (!state.lesson) return {};
+  try {
+    const stored = JSON.parse(localStorage.getItem(productionStorageKey(state.lesson.lesson_id)) || "{}");
+    return stored && typeof stored === "object" ? stored : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveProductionProgress(progress) {
+  if (!state.lesson) return;
+  localStorage.setItem(productionStorageKey(state.lesson.lesson_id), JSON.stringify(progress));
+}
+
+function shadowingStorageKey(lessonId, memberId = state.memberId) {
+  return `daily15-shadowing-${memberId}-${lessonId}`;
+}
+
+function getShadowingProgress() {
+  if (!state.lesson) return {};
+  try {
+    const stored = JSON.parse(localStorage.getItem(shadowingStorageKey(state.lesson.lesson_id)) || "{}");
+    return stored && typeof stored === "object" ? stored : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveShadowingProgress(progress) {
+  if (!state.lesson) return;
+  localStorage.setItem(shadowingStorageKey(state.lesson.lesson_id), JSON.stringify(progress));
+}
+
+function localDateKey(date = new Date()) {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
+function srsReviewStorageKey(memberId = state.memberId, dateKey = localDateKey()) {
+  return `daily15-srs-review-${memberId}-${dateKey}`;
+}
+
+function getReviewedTodayWords() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(srsReviewStorageKey()) || "[]");
+    return new Set(Array.isArray(stored) ? stored : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function recordSrsReview(word) {
+  const reviewed = getReviewedTodayWords();
+  reviewed.add(word.trim().toLowerCase());
+  localStorage.setItem(srsReviewStorageKey(), JSON.stringify([...reviewed]));
+}
+
+function weeklyReviewStorageKey(memberId = state.memberId) {
+  return `daily15-weekly-review-${memberId}`;
+}
+
+function wrongQuizStorageKey(memberId = state.memberId) {
+  return `daily15-wrong-quiz-${memberId}`;
+}
+
+function quizHistoryStorageKey(memberId = state.memberId) {
+  return `daily15-quiz-history-${memberId}`;
+}
+
+function recordQuizAnswer(questionKey, correct) {
+  try {
+    const stored = JSON.parse(localStorage.getItem(quizHistoryStorageKey()) || "{}");
+    const entry = stored[questionKey] || { correct: 0, wrong: 0 };
+    entry.correct = (entry.correct || 0) + (correct ? 1 : 0);
+    entry.wrong = (entry.wrong || 0) + (correct ? 0 : 1);
+    entry.updatedAt = new Date().toISOString();
+    stored[questionKey] = entry;
+    localStorage.setItem(quizHistoryStorageKey(), JSON.stringify(stored));
+  } catch {
+    // Ignore malformed local quiz history.
+  }
+}
+
+function recordWrongQuiz(questionKey, question, answerIndex) {
+  try {
+    const stored = JSON.parse(localStorage.getItem(wrongQuizStorageKey()) || "{}");
+    stored[questionKey] = {
+      question: question.question,
+      options: question.options,
+      answerIndex,
+      lessonId: state.lesson.lesson_id,
+      wrongCount: (stored[questionKey]?.wrongCount || 0) + 1,
+      updatedAt: new Date().toISOString(),
+    };
+    localStorage.setItem(wrongQuizStorageKey(), JSON.stringify(stored));
+  } catch {
+    // Ignore malformed local wrong-answer history.
+  }
+}
+
+function clearWrongQuiz(questionKey) {
+  try {
+    const stored = JSON.parse(localStorage.getItem(wrongQuizStorageKey()) || "{}");
+    delete stored[questionKey];
+    localStorage.setItem(wrongQuizStorageKey(), JSON.stringify(stored));
+  } catch {
+    // Ignore malformed local wrong-answer history.
+  }
+}
+
+function recordWeakReview(word, grade) {
+  try {
+    const stored = JSON.parse(localStorage.getItem(weeklyReviewStorageKey()) || "{}");
+    const weakWords = stored.weakWords && typeof stored.weakWords === "object"
+      ? stored.weakWords
+      : {};
+    const key = word.trim().toLowerCase();
+    const entry = weakWords[key] || { count: 0, again: 0, hard: 0 };
+    entry.count = (entry.count || 0) + 1;
+    if (grade === "again") entry.again = (entry.again || 0) + 1;
+    if (grade === "hard") entry.hard = (entry.hard || 0) + 1;
+    entry.updatedAt = new Date().toISOString();
+    weakWords[key] = entry;
+    localStorage.setItem(weeklyReviewStorageKey(), JSON.stringify({
+      weakWords,
+      updatedAt: new Date().toISOString(),
+    }));
+  } catch {
+    // Ignore malformed local weak-word history.
+  }
+}
+
+function getSrsStreak() {
+  const completedDates = new Set();
+  const prefix = `daily15-srs-review-${state.memberId}-`;
+  for (let index = 0; index < localStorage.length; index += 1) {
+    const key = localStorage.key(index);
+    if (key?.startsWith(prefix)) {
+      try {
+        const words = JSON.parse(localStorage.getItem(key) || "[]");
+        if (Array.isArray(words) && words.length) {
+          completedDates.add(key.slice(prefix.length));
+        }
+      } catch {
+        // Ignore malformed local review history.
+      }
+    }
+  }
+
+  let streak = 0;
+  const cursor = new Date();
+  if (!completedDates.has(localDateKey(cursor))) {
+    cursor.setDate(cursor.getDate() - 1);
+  }
+  while (completedDates.has(localDateKey(cursor))) {
+    streak += 1;
+    cursor.setDate(cursor.getDate() - 1);
+  }
+  return streak;
 }
 
 function normalizeMemberSlug(value) {
@@ -101,6 +330,7 @@ function loadMemberProfiles() {
   const storedActive = localStorage.getItem(ACTIVE_MEMBER_KEY) || "default";
   const active = normalizeMemberSlug(storedActive);
   state.memberId = state.members.includes(active) ? active : "default";
+  state.interests = getInterests();
   localStorage.setItem(MEMBERS_KEY, JSON.stringify(state.members));
   localStorage.setItem(ACTIVE_MEMBER_KEY, state.memberId);
   renderMemberControls();
@@ -121,6 +351,7 @@ async function switchMember(memberId) {
   }
   localStorage.setItem(ACTIVE_MEMBER_KEY, normalized);
   state.memberId = normalized;
+  state.interests = getInterests();
   state.userLevel = localStorage.getItem(levelStorageKey()) || null;
   if (state.userLevel && !PERSONAL_LEVELS.includes(state.userLevel)) {
     state.userLevel = null;
@@ -153,11 +384,13 @@ async function loadLesson(tier = state.tier) {
   state.currentSentenceButton?.classList.remove("active");
   state.currentSentenceButton = null;
   state.translationVisible = false;
+  state.recallRevealed.clear();
   $("#translationButton").classList.remove("active");
   $("#translationButton").setAttribute("aria-pressed", "false");
   $("#translationButton").textContent = "逐句對照翻譯";
   state.tier = tier;
-  const tierPath = state.index.lessons[0].tiers[tier];
+  const lessonEntry = getPreferredLessonEntry();
+  const tierPath = lessonEntry.tiers[tier];
   state.lesson = await fetchJson(`./${tierPath}`);
   state.phase2StartedAt = null;
   state.quizAnswered.clear();
@@ -174,6 +407,7 @@ async function loadLesson(tier = state.tier) {
   renderArticle();
   renderGlossary();
   renderQuiz();
+  renderProductionPractice();
   renderDiscussion();
   showToast(`${state.lesson.target_cefr} 教材已載入`);
 }
@@ -237,32 +471,76 @@ async function renderVocabulary() {
   const status = $("#srsStatus");
   try {
     const now = Date.now();
-    const dueCards = (await getSrsCards())
-      .filter((card) => card.memberId === state.memberId && !card.mastered && card.dueAt <= now)
-      .sort((a, b) => a.dueAt - b.dueAt)
-      .slice(0, 8);
+    const memberCards = (await getSrsCards())
+      .filter((card) => card.memberId === state.memberId);
+    const allDueCards = memberCards
+      .filter((card) => !card.mastered && card.dueAt <= now)
+      .sort((a, b) => a.dueAt - b.dueAt);
+    const dueCards = allDueCards.slice(0, 8);
+    const reviewedToday = getReviewedTodayWords();
+    const masteredCount = memberCards.filter((card) => card.mastered).length;
+    const remainingToday = Math.max(
+      allDueCards.length - reviewedToday.size,
+      0
+    );
 
     container.innerHTML = dueCards.map((card) => `
       <article class="vocab-card">
         <strong>${escapeHtml(card.word)}</strong>
-        <em>${escapeHtml(card.ipa)} · ${escapeHtml(card.pos)}</em>
-        <p>${escapeHtml(card.meaning_zh)}<br>${escapeHtml(card.example || "")}</p>
+        <p class="recall-prompt">先回想中文意思，再查看答案。</p>
+        <div class="vocab-pronounce-actions">
+          <button class="vocab-pronounce secondary-button" type="button" data-pronounce-word="${escapeHtml(card.word)}">🔊 唸單字</button>
+          ${card.example ? `<button class="vocab-pronounce secondary-button" type="button" data-pronounce-example="${escapeHtml(card.example)}">🔊 唸例句</button>` : ""}
+        </div>
+        <button class="secondary-button recall-reveal" type="button" data-reveal-word="${escapeHtml(card.word)}">看答案</button>
+        <div class="recall-answer" data-answer-word="${escapeHtml(card.word)}" hidden>
+          <em>${escapeHtml(card.ipa)} · ${escapeHtml(card.pos)}</em>
+          <p><strong>${escapeHtml(card.meaning_zh)}</strong><br>${escapeHtml(card.example || "")}</p>
+        </div>
         <div class="srs-actions">
-          <button class="secondary-button" type="button" data-grade="again" data-word="${escapeHtml(card.word)}">不認識</button>
-          <button class="secondary-button" type="button" data-grade="hard" data-word="${escapeHtml(card.word)}">模糊</button>
-          <button class="primary-button" type="button" data-grade="easy" data-word="${escapeHtml(card.word)}">熟練</button>
+          <button class="secondary-button" type="button" data-grade="again" data-word="${escapeHtml(card.word)}" disabled>不認識</button>
+          <button class="secondary-button" type="button" data-grade="hard" data-word="${escapeHtml(card.word)}" disabled>模糊</button>
+          <button class="primary-button" type="button" data-grade="easy" data-word="${escapeHtml(card.word)}" disabled>熟練</button>
         </div>
       </article>
     `).join("");
 
+    $("#srsProgress").innerHTML = `
+      <div><strong>${reviewedToday.size}</strong><span>今日已複習</span></div>
+      <div><strong>${remainingToday}</strong><span>今日待複習</span></div>
+      <div><strong>${masteredCount}</strong><span>已掌握</span></div>
+      <div><strong>${getSrsStreak()}</strong><span>連續天數</span></div>
+    `;
+
     status.textContent = dueCards.length
-      ? `今日顯示 ${dueCards.length} 張到期卡片（最多 8 張），依逾期時間排序。`
+      ? `今日顯示 ${dueCards.length} 張到期卡片（最多 8 張）；今日剩餘 ${remainingToday} 張待複習，依逾期時間排序。`
       : "目前沒有到期單字；完成精讀後，今日重點單字會加入複習字庫。";
+
+    container.querySelectorAll("[data-reveal-word]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const word = button.dataset.revealWord;
+        const card = button.closest(".vocab-card");
+        card.querySelector(".recall-answer").hidden = false;
+        card.querySelectorAll("[data-grade]").forEach((gradeButton) => {
+          gradeButton.disabled = false;
+        });
+        button.hidden = true;
+        state.recallRevealed.add(word.toLowerCase());
+      });
+    });
 
     container.querySelectorAll("[data-grade]").forEach((button) => {
       button.addEventListener("click", () =>
         gradeSrsCard(button.dataset.word, button.dataset.grade).catch(handleStorageError)
       );
+    });
+    container.querySelectorAll("[data-pronounce-word]").forEach((button) => {
+      button.addEventListener("click", () => speakWord(button.dataset.pronounceWord));
+    });
+    container.querySelectorAll("[data-pronounce-example]").forEach((button) => {
+      button.addEventListener("click", () => {
+        speakText(button.dataset.pronounceExample, null, state.utteranceRate);
+      });
     });
   } catch (error) {
     container.replaceChildren();
@@ -275,6 +553,10 @@ async function gradeSrsCard(word, grade) {
   const id = srsCardId(word);
   const card = (await getSrsCards()).find((item) => item.id === id);
   if (!card) throw new Error(`找不到複習單字：${word}`);
+
+  if (grade === "again" || grade === "hard") {
+    recordWeakReview(word, grade);
+  }
 
   if (grade === "again") {
     card.intervalDays = 1;
@@ -297,6 +579,7 @@ async function gradeSrsCard(word, grade) {
 
   card.dueAt = Date.now() + card.intervalDays * DAY_MS;
   card.updatedAt = Date.now();
+  recordSrsReview(card.word);
   await saveSrsCard(card);
   await renderVocabulary();
   showToast(card.mastered ? `${card.word} 已標記為掌握` : `${card.word} 已排入 ${card.intervalDays} 天後複習`);
@@ -389,6 +672,10 @@ function renderArticle() {
       if (!paragraphs.has(sentence.paragraph_index)) paragraphs.set(sentence.paragraph_index, []);
       paragraphs.get(sentence.paragraph_index).push({ sentence, index });
     });
+    const shadowing = getShadowingProgress();
+    const completedCount = state.lesson.sentences.filter((sentence) =>
+      shadowing[String(sentence.id)]?.completed
+    ).length;
 
     $("#articleText").innerHTML = [...paragraphs.values()]
       .map((paragraph) => `<p>${paragraph.map(({ sentence, index }) => `
@@ -398,24 +685,88 @@ function renderArticle() {
             <button class="sentence-button" type="button" data-sentence-index="${index}" aria-label="朗讀第 ${index + 1} 句" title="朗讀句子">🔊</button>
           </span>
           ${sentence.translation_zh ? `<span class="sentence-translation"${state.translationVisible ? "" : " hidden"}>${escapeHtml(sentence.translation_zh)}</span>` : ""}
+          <span class="sentence-shadowing">
+            <button class="sentence-complete secondary-button" type="button" data-shadowing-index="${index}" ${shadowing[String(sentence.id)]?.completed ? "disabled" : ""}>
+              ${shadowing[String(sentence.id)]?.completed ? "✓ 已完成跟讀" : "完成跟讀"}
+            </button>
+            <span class="sentence-practice-count">練習 ${shadowing[String(sentence.id)]?.practices || 0} 次</span>
+          </span>
         </span>
       `).join(" ")}</p>`)
       .join("");
+    $("#shadowingProgress").innerHTML = `
+      <strong>${completedCount} / ${state.lesson.sentences.length}</strong>
+      <span>句已完成跟讀</span>
+    `;
+    $("#shadowingProgress").classList.toggle("complete", completedCount === state.lesson.sentences.length);
     $("#articleText").querySelectorAll(".sentence-button").forEach((button) => {
       const index = Number(button.dataset.sentenceIndex);
       button.addEventListener("click", () => speakSentence(state.lesson.sentences[index].text, button));
     });
+    $("#articleText").querySelectorAll("[data-shadowing-index]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const index = Number(button.dataset.shadowingIndex);
+        const sentence = state.lesson.sentences[index];
+        completeShadowingSentence(sentence.id);
+      });
+    });
   }
+}
+
+function recordSentencePractice(sentenceId) {
+  const progress = getShadowingProgress();
+  const key = String(sentenceId);
+  const entry = progress[key] || { practices: 0, completed: false };
+  entry.practices = (entry.practices || 0) + 1;
+  progress[key] = entry;
+  saveShadowingProgress(progress);
+  const row = document.querySelector(`[data-sentence-index="${state.lesson.sentences.findIndex((sentence) => sentence.id === sentenceId)}"]`)?.closest(".sentence-row");
+  if (row) {
+    row.querySelector(".sentence-practice-count").textContent = `練習 ${entry.practices} 次`;
+  }
+}
+
+function completeShadowingSentence(sentenceId) {
+  const progress = getShadowingProgress();
+  const key = String(sentenceId);
+  const entry = progress[key] || { practices: 0, completed: false };
+  if (!entry.practices) {
+    showToast("請先朗讀或跟讀這一句，再標記完成");
+    return;
+  }
+  entry.completed = true;
+  entry.completedAt = new Date().toISOString();
+  progress[key] = entry;
+  saveShadowingProgress(progress);
+  renderArticle();
+  const completedCount = state.lesson.sentences.filter((sentence) =>
+    progress[String(sentence.id)]?.completed
+  ).length;
+  showToast(completedCount === state.lesson.sentences.length
+    ? "整篇逐句跟讀已完成！"
+    : `已完成跟讀：${completedCount}/${state.lesson.sentences.length} 句`);
 }
 
 function showGlossaryEntry(key) {
   const entry = state.lesson.glossary[key];
+  const vocabularyEntry = state.lesson.vocabulary?.find(
+    (item) => item.word.toLowerCase() === entry.word.toLowerCase()
+  );
+  const example = vocabularyEntry?.example || "";
   $("#glossaryDetail").innerHTML = `
     <strong>${escapeHtml(entry.word)}</strong>
     <span> · ${escapeHtml(entry.ipa)} · ${escapeHtml(entry.pos)}</span>
     <p>${escapeHtml(entry.meaning_zh)}</p>
+    <button id="pronounceGlossaryWord" class="secondary-button" type="button">🔊 唸單字</button>
+    ${example ? `<button id="pronounceGlossaryExample" class="secondary-button" type="button">🔊 唸例句</button>` : ""}
     <button id="collectGlossaryWord" class="secondary-button" type="button">收藏單字</button>
   `;
+  $("#pronounceGlossaryWord").addEventListener("click", () => speakWord(entry.word));
+  if (example) {
+    $("#pronounceGlossaryExample").addEventListener("click", () => {
+      speakText(example, null, state.utteranceRate);
+    });
+  }
   $("#collectGlossaryWord").addEventListener("click", () =>
     addToSrs(entry).catch(handleStorageError)
   );
@@ -437,7 +788,7 @@ function renderGlossary() {
 
 function renderQuiz() {
   $("#quiz").innerHTML = state.lesson.quiz.map((item, index) => `
-    <div class="quiz-item" data-answer="${item.answer_index}">
+    <div class="quiz-item" data-answer="${item.answer_index}" data-quiz-index="${index}">
       <p>${index + 1}. ${escapeHtml(item.question)}</p>
       ${item.options.map((option, optionIndex) => `
         <button class="quiz-option" type="button" data-option="${optionIndex}">
@@ -455,14 +806,148 @@ function renderQuiz() {
         item.dataset.answered = "true";
         const selected = Number(button.dataset.option);
         const answer = Number(item.dataset.answer);
+        const quizKey = `${state.lesson.lesson_id}:${item.dataset.quizIndex}`;
+        recordQuizAnswer(quizKey, selected === answer);
         button.classList.add(selected === answer ? "correct" : "wrong");
         if (selected !== answer) {
           item.querySelector(`[data-option="${answer}"]`).classList.add("correct");
+          recordWrongQuiz(
+            `${state.lesson.lesson_id}:${item.dataset.quizIndex}`,
+            state.lesson.quiz[Number(item.dataset.quizIndex)],
+            answer
+          );
+        } else {
+          clearWrongQuiz(`${state.lesson.lesson_id}:${item.dataset.quizIndex}`);
         }
         state.quizAnswered.add(Number(item.dataset.question));
         checkPhase2Completion();
       });
     });
+  });
+}
+
+function createClozeExercise() {
+  const example = state.lesson.key_pattern?.example || state.lesson.sentences[0]?.text || "";
+  const vocabularyWords = (state.lesson.vocabulary || []).map((item) => item.word);
+  let answer = vocabularyWords.find((word) =>
+    new RegExp(`\\b${escapeRegExp(word)}\\b`, "i").test(example)
+  );
+
+  if (!answer) {
+    answer = example
+      .match(/[A-Za-z][A-Za-z'-]{4,}/g)
+      ?.find((word) => !["after", "before", "where", "while", "which", "would", "could", "should", "their", "people", "because", "these", "those"].includes(word.toLowerCase()));
+  }
+
+  if (!answer) {
+    answer = "practice";
+  }
+  const cloze = example.replace(
+    new RegExp(`\\b${escapeRegExp(answer)}\\b`, "i"),
+    "_____"
+  );
+  return { cloze, answer };
+}
+
+function renderProductionPractice() {
+  const container = $("#productionPractice");
+  if (!container) return;
+  const progress = getProductionProgress();
+  const cloze = createClozeExercise();
+  const pattern = state.lesson.key_pattern?.pattern || "";
+  const example = state.lesson.key_pattern?.example || "";
+
+  container.innerHTML = `
+    <h2>把課文變成自己的英文</h2>
+    <div class="production-progress">
+      <strong id="productionStatus">${progress.completed ? "已完成" : "進行中"}</strong>
+      <span>詞語填空、句型改寫、自寫短句</span>
+    </div>
+    <section class="production-task">
+      <h3>1. 詞語填空</h3>
+      <p>${escapeHtml(cloze.cloze)}</p>
+      <div class="production-answer-row">
+        <input id="clozeAnswer" type="text" autocomplete="off" placeholder="輸入正確單字" value="${escapeHtml(progress.clozeAnswer || "")}" />
+        <button id="checkCloze" class="secondary-button" type="button">檢查答案</button>
+      </div>
+      <p id="clozeFeedback" class="production-feedback" aria-live="polite"></p>
+    </section>
+    <section class="production-task">
+      <h3>2. 句型改寫</h3>
+      <p>課文句型：<strong>${escapeHtml(pattern)}</strong></p>
+      <p>參考例句：${escapeHtml(example)}</p>
+      <label for="patternRewrite">使用相同句型寫一句自己的話</label>
+      <textarea id="patternRewrite" rows="3" placeholder="Write your own sentence...">${escapeHtml(progress.rewrite || "")}</textarea>
+    </section>
+    <section class="production-task">
+      <h3>3. 自寫短句</h3>
+      <label for="personalSentence">用今天學到的一個單字，寫一句與自己相關的英文句子</label>
+      <textarea id="personalSentence" rows="3" placeholder="Today I ...">${escapeHtml(progress.personal || "")}</textarea>
+    </section>
+    <div class="action-row">
+      <button id="saveProduction" class="primary-button" type="button">儲存練習</button>
+      <button id="completeProduction" class="secondary-button" type="button">完成練習</button>
+    </div>
+  `;
+
+  const clozeAnswer = $("#clozeAnswer");
+  const patternRewrite = $("#patternRewrite");
+  const personalSentence = $("#personalSentence");
+
+  clozeAnswer.addEventListener("input", () => {
+    const current = getProductionProgress();
+    current.clozeAnswer = clozeAnswer.value;
+    saveProductionProgress(current);
+  });
+  patternRewrite.addEventListener("input", () => {
+    const current = getProductionProgress();
+    current.rewrite = patternRewrite.value;
+    saveProductionProgress(current);
+  });
+  personalSentence.addEventListener("input", () => {
+    const current = getProductionProgress();
+    current.personal = personalSentence.value;
+    saveProductionProgress(current);
+  });
+
+  $("#checkCloze").addEventListener("click", () => {
+    const correct = clozeAnswer.value.trim().toLowerCase() === cloze.answer.toLowerCase();
+    $("#clozeFeedback").textContent = correct
+      ? `✓ 正確：${cloze.answer}`
+      : `再試一次，正確答案是「${cloze.answer}」。`;
+    $("#clozeFeedback").className = `production-feedback ${correct ? "correct" : "incorrect"}`;
+  });
+
+  $("#saveProduction").addEventListener("click", () => {
+    saveCurrentProductionDraft();
+    showToast("句型產出練習已儲存");
+  });
+
+  $("#completeProduction").addEventListener("click", () => {
+    const current = getProductionProgress();
+    const clozeCorrect = clozeAnswer.value.trim().toLowerCase() === cloze.answer.toLowerCase();
+    if (!clozeCorrect || !patternRewrite.value.trim() || !personalSentence.value.trim()) {
+      showToast("請完成填空、句型改寫與自寫短句");
+      return;
+    }
+    current.completed = true;
+    current.completedAt = new Date().toISOString();
+    saveProductionProgress(current);
+    $("#productionStatus").textContent = "已完成";
+    showToast("句型產出練習已完成！");
+  });
+
+  if (progress.completed) {
+    $("#productionStatus").textContent = "已完成";
+  }
+}
+
+function saveCurrentProductionDraft() {
+  saveProductionProgress({
+    ...getProductionProgress(),
+    clozeAnswer: $("#clozeAnswer")?.value || "",
+    rewrite: $("#patternRewrite")?.value || "",
+    personal: $("#personalSentence")?.value || "",
   });
 }
 
@@ -494,6 +979,481 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
+function escapeRegExp(value) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function renderInterestPreferences() {
+  const container = $("#interestPreferences");
+  if (!container) return;
+  state.interests = getInterests();
+  container.innerHTML = `
+    <div class="interest-options">
+      ${INTEREST_OPTIONS.map((option) => `
+        <label class="interest-option">
+          <input type="checkbox" value="${option.id}" ${state.interests.includes(option.id) ? "checked" : ""} />
+          <span>${escapeHtml(option.label)}</span>
+        </label>
+      `).join("")}
+    </div>
+    <div class="action-row">
+      <button id="saveInterests" class="primary-button" type="button">儲存興趣偏好</button>
+    </div>
+    <p id="interestStatus" class="empty-state">${state.interests.length
+      ? `目前偏好：${state.interests.map((id) => INTEREST_OPTIONS.find((option) => option.id === id)?.label).join("、")}`
+      : "目前未設定偏好，會優先載入最新教材。"}</p>
+  `;
+  $("#saveInterests").addEventListener("click", () => {
+    const selected = [...container.querySelectorAll("input[type=checkbox]:checked")]
+      .map((input) => input.value);
+    saveInterests(selected);
+    const status = $("#interestStatus");
+    status.textContent = selected.length
+      ? `已儲存偏好：${selected.map((id) => INTEREST_OPTIONS.find((option) => option.id === id)?.label).join("、")}`
+      : "已清除偏好，將優先載入最新教材。";
+    showToast("興趣偏好已儲存");
+    loadLesson(state.tier).catch(handleLoadError);
+  });
+}
+
+async function renderLearningDashboard() {
+  const cards = await getSrsCards();
+  const memberCards = cards.filter((card) => card.memberId === state.memberId);
+  const masteredCount = memberCards.filter((card) => card.mastered).length;
+  const dueCount = memberCards.filter((card) =>
+    !card.mastered && card.dueAt <= Date.now()
+  ).length;
+  const reviewedToday = getReviewedTodayWords();
+
+  let completedLessonCount = 0;
+  const completionPrefix = `daily15-completed-${state.memberId}-`;
+  for (let index = 0; index < localStorage.length; index += 1) {
+    const key = localStorage.key(index);
+    if (key?.startsWith(completionPrefix) && localStorage.getItem(key)) {
+      completedLessonCount += 1;
+    }
+  }
+
+  let shadowCompleted = 0;
+  let shadowPractices = 0;
+  let productionCompleted = 0;
+  const shadowPrefix = `daily15-shadowing-${state.memberId}-`;
+  const productionPrefix = `daily15-production-${state.memberId}-`;
+  for (let index = 0; index < localStorage.length; index += 1) {
+    const key = localStorage.key(index);
+    if (key?.startsWith(shadowPrefix)) {
+      try {
+        const progress = JSON.parse(localStorage.getItem(key) || "{}");
+        for (const entry of Object.values(progress)) {
+          shadowPractices += Number(entry?.practices || 0);
+          if (entry?.completed) shadowCompleted += 1;
+        }
+      } catch {
+        // Ignore malformed local shadowing history.
+      }
+    }
+    if (key?.startsWith(productionPrefix)) {
+      try {
+        const progress = JSON.parse(localStorage.getItem(key) || "{}");
+        if (progress.completed) productionCompleted += 1;
+      } catch {
+        // Ignore malformed local production history.
+      }
+    }
+  }
+
+  const container = $("#dashboardMetrics");
+  if (container) {
+    container.innerHTML = `
+      <div class="dashboard-metric"><strong>${getSrsStreak()}</strong><span>連續學習天數</span></div>
+      <div class="dashboard-metric"><strong>${masteredCount}</strong><span>已掌握單字</span></div>
+      <div class="dashboard-metric"><strong>${reviewedToday.size}</strong><span>今日複習單字</span></div>
+      <div class="dashboard-metric"><strong>${dueCount}</strong><span>待複習卡片</span></div>
+      <div class="dashboard-metric"><strong>${completedLessonCount}</strong><span>已完成課程</span></div>
+      <div class="dashboard-metric"><strong>${shadowCompleted}</strong><span>已完成跟讀句</span></div>
+      <div class="dashboard-metric"><strong>${shadowPractices}</strong><span>累計跟讀練習</span></div>
+      <div class="dashboard-metric"><strong>${productionCompleted}</strong><span>已完成產出練習</span></div>
+    `;
+  }
+
+  const currentLessonStatus = $("#dashboardCurrentStatus");
+  if (currentLessonStatus && state.lesson) {
+    const shadowProgress = getShadowingProgress();
+    const shadowCurrent = state.lesson.sentences.filter((sentence) =>
+      shadowProgress[String(sentence.id)]?.completed
+    ).length;
+    const productionProgress = getProductionProgress();
+    const lessonCompleted = Boolean(localStorage.getItem(completionStorageKey(state.lesson.lesson_id)));
+    currentLessonStatus.innerHTML = `
+      <li>今日教材：<strong>${escapeHtml(state.lesson.title)}</strong></li>
+      <li>閱讀課程：<strong>${lessonCompleted ? "已完成" : "未完成"}</strong></li>
+      <li>逐句跟讀：<strong>${shadowCurrent} / ${state.lesson.sentences.length} 句完成</strong></li>
+      <li>句型產出：<strong>${productionProgress.completed ? "已完成" : "未完成"}</strong></li>
+    `;
+  }
+}
+
+function getWeekReviewItems() {
+  const weakWords = [];
+  try {
+    const stored = JSON.parse(localStorage.getItem(weeklyReviewStorageKey()) || "{}");
+    for (const [word, entry] of Object.entries(stored.weakWords || {})) {
+      weakWords.push({
+        word,
+        count: Number(entry.count || 0),
+        again: Number(entry.again || 0),
+        hard: Number(entry.hard || 0),
+      });
+    }
+  } catch {
+    // Ignore malformed local weak-word history.
+  }
+
+  const incompleteSentences = [];
+  const shadowPrefix = `daily15-shadowing-${state.memberId}-`;
+  for (let index = 0; index < localStorage.length; index += 1) {
+    const key = localStorage.key(index);
+    if (!key?.startsWith(shadowPrefix)) continue;
+    const lessonId = key.slice(shadowPrefix.length);
+    try {
+      const progress = JSON.parse(localStorage.getItem(key) || "{}");
+      const incompleteCount = Object.values(progress).filter((entry) => !entry.completed).length;
+      if (incompleteCount) {
+        incompleteSentences.push({ lessonId, count: incompleteCount });
+      }
+    } catch {
+      // Ignore malformed local shadowing history.
+    }
+  }
+
+  const incompleteProduction = [];
+  const productionPrefix = `daily15-production-${state.memberId}-`;
+  for (let index = 0; index < localStorage.length; index += 1) {
+    const key = localStorage.key(index);
+    if (!key?.startsWith(productionPrefix)) continue;
+    const lessonId = key.slice(productionPrefix.length);
+    try {
+      const progress = JSON.parse(localStorage.getItem(key) || "{}");
+      if (!progress.completed) {
+        incompleteProduction.push({ lessonId, text: progress.personal || "" });
+      }
+    } catch {
+      // Ignore malformed local production history.
+    }
+  }
+
+  return {
+    weakWords: weakWords
+      .sort((left, right) => (right.again + right.hard) - (left.again + left.hard))
+      .slice(0, 8),
+    incompleteSentences: incompleteSentences.slice(0, 8),
+    incompleteProduction: incompleteProduction.slice(0, 8),
+  };
+}
+
+function renderWeeklyReview() {
+  const container = $("#weeklyReview");
+  if (!container) return;
+  const review = getWeekReviewItems();
+  const weakWordHtml = review.weakWords.length
+    ? review.weakWords.map((item) =>
+      `<li><strong>${escapeHtml(item.word)}</strong>（不認識 ${item.again} 次／模糊 ${item.hard} 次）</li>`
+    ).join("")
+    : "<li>本週目前沒有模糊或不認識的單字。</li>";
+  const shadowHtml = review.incompleteSentences.length
+    ? review.incompleteSentences.map((item) =>
+      `<li>${escapeHtml(item.lessonId)}：未完成 ${item.count} 句跟讀</li>`
+    ).join("")
+    : "<li>目前沒有未完成跟讀的課程。</li>";
+  const productionHtml = review.incompleteProduction.length
+    ? review.incompleteProduction.map((item) =>
+      `<li>${escapeHtml(item.lessonId)}：句型產出練習尚未完成</li>`
+    ).join("")
+    : "<li>目前沒有未完成的句型產出練習。</li>";
+
+  container.innerHTML = `
+    <div class="weekly-review-grid">
+      <section>
+        <h3>需要加強的單字</h3>
+        <ol>${weakWordHtml}</ol>
+      </section>
+      <section>
+        <h3>未完成跟讀句</h3>
+        <ul>${shadowHtml}</ul>
+      </section>
+      <section>
+        <h3>未完成產出練習</h3>
+        <ul>${productionHtml}</ul>
+      </section>
+    </div>
+  `;
+}
+
+function getWrongQuizItems() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(wrongQuizStorageKey()) || "{}");
+    return Object.entries(stored).map(([key, item]) => ({ key, ...item }));
+  } catch {
+    return [];
+  }
+}
+
+async function getBadgeData() {
+  const cards = await getSrsCards();
+  const memberCards = cards.filter((card) => card.memberId === state.memberId);
+  const masteredCount = memberCards.filter((card) => card.mastered).length;
+  const streak = getSrsStreak();
+  const reviewed = getReviewedTodayWords().size;
+
+  let shadowCompleted = 0;
+  let productionCompleted = 0;
+  let completedLessons = 0;
+  for (let index = 0; index < localStorage.length; index += 1) {
+    const key = localStorage.key(index);
+    if (key?.startsWith(`daily15-completed-${state.memberId}-`) && localStorage.getItem(key)) {
+      completedLessons += 1;
+    }
+    if (key?.startsWith(`daily15-shadowing-${state.memberId}-`)) {
+      try {
+        const progress = JSON.parse(localStorage.getItem(key) || "{}");
+        shadowCompleted += Object.values(progress).filter((entry) => entry.completed).length;
+      } catch {
+        // Ignore malformed local shadowing history.
+      }
+    }
+    if (key?.startsWith(`daily15-production-${state.memberId}-`)) {
+      try {
+        if (JSON.parse(localStorage.getItem(key) || "{}").completed) productionCompleted += 1;
+      } catch {
+        // Ignore malformed local production history.
+      }
+    }
+  }
+
+  const score =
+    reviewed * 2
+    + masteredCount * 3
+    + streak * 5
+    + completedLessons * 8
+    + shadowCompleted
+    + productionCompleted * 10;
+  const league = score >= 150
+    ? "金級學習者"
+    : score >= 70
+      ? "銀級學習者"
+      : "銅級學習者";
+  const badges = [
+    { name: "第一步", detail: "完成今日複習", earned: reviewed > 0 },
+    { name: "詞彙達人", detail: "掌握 10 個單字", earned: masteredCount >= 10 },
+    { name: "跟讀高手", detail: "完成 10句跟讀", earned: shadowCompleted >= 10 },
+    { name: "產出之星", detail: "完成產出練習", earned: productionCompleted > 0 },
+    { name: "閱讀三連", detail: "連續學習 3 天", earned: streak >= 3 },
+  ];
+  return { score, league, badges };
+}
+
+function renderWrongQuizReplay() {
+  const container = $("#wrongQuizReplay");
+  if (!container) return;
+  const items = getWrongQuizItems();
+  if (!items.length) {
+    container.innerHTML = "<p class=\"empty-state\">目前沒有待重做的閱讀錯題。</p>";
+    return;
+  }
+  container.innerHTML = items.map((item, itemIndex) => `
+    <section class="wrong-quiz-item" data-wrong-key="${escapeHtml(item.key)}">
+      <p><strong>${itemIndex + 1}. ${escapeHtml(item.question)}</strong></p>
+      <div class="wrong-quiz-options">
+        ${item.options.map((option, optionIndex) => `
+          <button class="secondary-button" type="button" data-wrong-answer="${optionIndex}">${escapeHtml(option)}</button>
+        `).join("")}
+      </div>
+      <p class="wrong-quiz-feedback" aria-live="polite"></p>
+    </section>
+  `).join("");
+
+  container.querySelectorAll(".wrong-quiz-item").forEach((item) => {
+    item.querySelectorAll("[data-wrong-answer]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const record = getWrongQuizItems().find((entry) => entry.key === item.dataset.wrongKey);
+        if (!record) return;
+        const selected = Number(button.dataset.wrongAnswer);
+        const feedback = item.querySelector(".wrong-quiz-feedback");
+        item.querySelectorAll("[data-wrong-answer]").forEach((optionButton) => {
+          optionButton.disabled = true;
+        });
+        if (selected === record.answerIndex) {
+          clearWrongQuiz(record.key);
+          feedback.textContent = "✓ 重做正確，已移除本題錯題紀錄。";
+          feedback.className = "wrong-quiz-feedback correct";
+        } else {
+          record.wrongCount = (record.wrongCount || 0) + 1;
+          feedback.textContent = "再試一次，正確答案已重點標示。";
+          feedback.className = "wrong-quiz-feedback incorrect";
+          const correctButton = item.querySelector(`[data-wrong-answer="${record.answerIndex}"]`);
+          correctButton?.classList.add("correct");
+        }
+      });
+    });
+  });
+}
+
+function getQuizHistoryTotals() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(quizHistoryStorageKey()) || "{}");
+    return Object.values(stored).reduce((totals, entry) => {
+      totals.correct += Number(entry.correct || 0);
+      totals.wrong += Number(entry.wrong || 0);
+      return totals;
+    }, { correct: 0, wrong: 0 });
+  } catch {
+    return { correct: 0, wrong: 0 };
+  }
+}
+
+function getActiveReviewDays() {
+  const days = new Set();
+  const prefix = `daily15-srs-review-${state.memberId}-`;
+  for (let index = 0; index < localStorage.length; index += 1) {
+    const key = localStorage.key(index);
+    if (!key?.startsWith(prefix)) continue;
+    const dateKey = key.slice(prefix.length);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(dateKey)) {
+      try {
+        const reviews = JSON.parse(localStorage.getItem(key) || "[]");
+        if (Array.isArray(reviews) && reviews.length) days.add(dateKey);
+      } catch {
+        // Ignore malformed local review history.
+      }
+    }
+  }
+  return [...days].sort().reverse();
+}
+
+function getPersonalizedTaskData() {
+  const weakWords = getWeekReviewItems().weakWords;
+  const primaryWord = weakWords[0]?.word
+    || state.lesson?.vocabulary?.[0]?.word
+    || "practice";
+  const wrongQuizCount = getWrongQuizItems().length;
+  const shadowProgress = state.lesson ? getShadowingProgress() : {};
+  const shadowCompleted = state.lesson
+    ? state.lesson.sentences.filter((sentence) => shadowProgress[String(sentence.id)]?.completed).length
+    : 0;
+  const totalShadow = state.lesson?.sentences?.length || 0;
+  const productionProgress = getProductionProgress();
+
+  return {
+    primaryWord,
+    wrongQuizCount,
+    shadowCompleted,
+    totalShadow,
+    productionCompleted: Boolean(productionProgress.completed),
+  };
+}
+
+function renderPersonalizedPractice() {
+  const container = $("#personalizedPractice");
+  if (!container) return;
+  const task = getPersonalizedTaskData();
+  const vocabularyEntry = state.lesson?.vocabulary?.find((item) =>
+    item.word.toLowerCase() === task.primaryWord
+  );
+  const meaning = vocabularyEntry?.meaning_zh
+    || "回想這個單字的中文意思";
+  const pattern = state.lesson?.key_pattern?.pattern || "使用今天的句型";
+  const needsShadow = task.totalShadow > 0 && task.shadowCompleted < task.totalShadow;
+
+  container.innerHTML = `
+    <div class="personalized-tasks">
+      <section>
+        <span class="task-type">今日弱字任務</span>
+        <h3>${escapeHtml(task.primaryWord)}</h3>
+        <p>先回想意思：<strong>${escapeHtml(meaning)}</strong></p>
+      </section>
+      <section>
+        <span class="task-type">錯題重現</span>
+        <h3>${task.wrongQuizCount} 題待重做</h3>
+        <p>${task.wrongQuizCount
+          ? "優先在錯題重現區重新作答。"
+          : "目前沒有待重做的閱讀錯題。"}</p>
+      </section>
+      <section>
+        <span class="task-type">今日跟讀任務</span>
+        <h3>${task.shadowCompleted} / ${task.totalShadow} 句完成</h3>
+        <p>${needsShadow
+          ? "再完成未跟讀的句子，重點練習口說節奏。"
+          : "本課逐句跟讀已完成。"}</p>
+      </section>
+      <section>
+        <span class="task-type">句型產出任務</span>
+        <h3>${escapeHtml(pattern)}</h3>
+        <p>${task.productionCompleted
+          ? "產出練習已完成，可再寫另一句。"
+          : "完成句型改寫與自寫短句。"}</p>
+      </section>
+    </div>
+  `;
+}
+
+function renderLearningAnalysis() {
+  const container = $("#learningAnalysis");
+  if (!container) return;
+  const quiz = getQuizHistoryTotals();
+  const totalAnswers = quiz.correct + quiz.wrong;
+  const accuracy = totalAnswers
+    ? Math.round((quiz.correct / totalAnswers) * 100)
+    : 0;
+  const activeDays = getActiveReviewDays();
+  const weakWords = getWeekReviewItems().weakWords.slice(0, 3);
+  const wrongItems = getWrongQuizItems();
+  const primaryWeakness = weakWords.length
+    ? weakWords.map((item) => item.word).join("、")
+    : "目前沒有明顯弱字";
+  const recommendation = accuracy >= 80
+    ? "整體正確率良好：保持難度，加入較多句型改寫。"
+    : accuracy > 0
+      ? "整體正確率仍有提升空間：先重做錯題，再複習弱字。"
+      : "先完成兩題閱讀測驗，系統會開始累積正確率與弱點分析。";
+
+  container.innerHTML = `
+    <div class="analysis-metrics">
+      <div><strong>${accuracy}%</strong><span>累計測驗正確率</span></div>
+      <div><strong>${activeDays.length}</strong><span>本機複習活躍天數</span></div>
+      <div><strong>${wrongItems.length}</strong><span>待重做錯題</span></div>
+      <div><strong>${weakWords.length}</strong><span>主要弱字數量</span></div>
+    </div>
+    <div class="analysis-insights">
+      <p><strong>主要弱點：</strong>${escapeHtml(primaryWeakness)}</p>
+      <p><strong>學習建議：</strong>${escapeHtml(recommendation)}</p>
+      <p><strong>最近活躍：</strong>${activeDays.length
+        ? escapeHtml(activeDays.slice(0, 7).join("、"))
+        : "尚未累積複習紀錄"}</p>
+    </div>
+  `;
+}
+
+async function renderPersonalAchievements() {
+  const container = $("#achievementBoard");
+  if (!container) return;
+  const achievement = await getBadgeData();
+  container.innerHTML = `
+    <div class="achievement-league">
+      <strong>${escapeHtml(achievement.league)}</strong>
+      <span>本週個人分數：${achievement.score}</span>
+    </div>
+    <div class="badge-grid">
+      ${achievement.badges.map((badge) => `
+        <div class="achievement-badge ${badge.earned ? "earned" : ""}">
+          <span>${badge.earned ? "✓" : "○"}</span>
+          <strong>${escapeHtml(badge.name)}</strong>
+          <small>${escapeHtml(badge.detail)}</small>
+        </div>
+      `).join("")}
+    </div>
+  `;
+}
+
 function setPhase(phase) {
   document.querySelectorAll(".phase").forEach((button) => {
     button.classList.toggle("active", button.dataset.phase === String(phase));
@@ -502,6 +1462,15 @@ function setPhase(phase) {
   $(`#phase${phase}`).classList.add("active");
   if (phase === 2 && state.lesson && !state.phase2StartedAt) {
     state.phase2StartedAt = Date.now();
+  }
+  if (phase === 4) {
+    renderLearningDashboard().catch(handleStorageError);
+    renderInterestPreferences();
+    renderWeeklyReview();
+    renderWrongQuizReplay();
+    renderLearningAnalysis();
+    renderPersonalizedPractice();
+    renderPersonalAchievements().catch(handleStorageError);
   }
 }
 
@@ -542,11 +1511,24 @@ function speakSentence(text, button) {
     showToast("此瀏覽器不支援語音朗讀");
     return;
   }
+  const index = Number(button.dataset.sentenceIndex);
+  recordSentencePractice(state.lesson.sentences[index].id);
   state.currentSentence = text;
   state.currentSentenceButton?.classList.remove("active");
   state.currentSentenceButton = button;
   button.classList.add("active");
   speakText(text, text);
+}
+
+function speakWord(word) {
+  if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
+    showToast("此瀏覽器不支援語音朗讀");
+    return;
+  }
+  state.currentSentence = null;
+  state.currentSentenceButton?.classList.remove("active");
+  state.currentSentenceButton = null;
+  speakText(word, null, 0.85);
 }
 
 function speakText(text, sentence = null, rate = state.utteranceRate) {
@@ -874,6 +1856,7 @@ async function createMemberBackup() {
     updated_at: nowIso,
     settings: {
       level: state.userLevel,
+      interests: getInterests(),
       updated_at: state.userLevel
         ? localStorage.getItem(levelUpdatedAtKey()) || new Date(0).toISOString()
         : nowIso,
@@ -917,6 +1900,18 @@ function validateMemberBackup(data) {
   const level = data.settings.level;
   if (level !== null && !PERSONAL_LEVELS.includes(level)) {
     throw new Error("備份中的程度標籤無效。");
+  }
+  const interests = data.settings.interests;
+  if (
+    interests !== undefined
+    && (
+      !Array.isArray(interests)
+      || interests.some((interest) =>
+        !INTEREST_OPTIONS.some((option) => option.id === interest)
+      )
+    )
+  ) {
+    throw new Error("備份中的主題興趣設定無效。");
   }
   const settingsUpdatedAt = data.settings.updated_at
     ? parseBackupTimestamp(data.settings.updated_at, "settings.updated_at")
@@ -989,7 +1984,7 @@ function validateMemberBackup(data) {
   return {
     sourceMember,
     backupUpdatedAt,
-    settings: { level, updatedAt: settingsUpdatedAt },
+    settings: { level, interests: interests || [], updatedAt: settingsUpdatedAt },
     srsCards,
     completedLessons,
     drafts,
@@ -1057,6 +2052,13 @@ async function importMemberBackup(file) {
     state.userLevel = backup.settings.level;
     $("#levelBadge").textContent = `閱讀估級 ${state.userLevel}`;
     levelChanged = true;
+  }
+
+  if (
+    backup.settings.updatedAt
+    > (Date.parse(localStorage.getItem(levelUpdatedAtKey()) || "") || 0)
+  ) {
+    saveInterests(backup.settings.interests || []);
   }
 
   if (levelChanged) {

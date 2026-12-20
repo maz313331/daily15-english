@@ -66,10 +66,10 @@
 - 第三次 Actions run [49111552866](https://github.com/maz313331/daily15-english/actions/runs/49111552866) 使用修正後版本成功；教材生成及提交步驟皆通過
 - 自動提交 [2ef6b959](https://github.com/maz313331/daily15-english/commit/2ef6b959f07b7d97134b5a33d3a41cf3de92f647)，包含 2026-12-13 basic／intermediate／advanced 三版 JSON、三個 MP3、索引與來源歷史更新
 - Repository 已改為 Public，GitHub Pages 已上線；瀏覽器確認首頁可讀取 2026-12-13 最新教材，basic／intermediate／advanced 三個難度均載入成功。實機手機安裝及離線播放尚未測試；Telegram 仍未設定
-- 已建立多人試用 SOP：包含 12 題閱讀估級、建議級別對照、手機／離線測試及回報格式；估級只供教材分級參考，非正式 CEFR 檢定
+- 已建立試用 SOP：包含 12 題閱讀估級、建議級別對照、桌機／手機／離線測試；估級只供教材分級參考，非正式 CEFR 檢定
 
 ### Beta 試用及完成後建議順序
-1. **進行 Beta 試用**：依 [小規模試用 SOP](./BETA_TESTING_SOP.md) 邀請 2–5 位試用者，涵蓋不同英文程度；請他們測試估級、教材、手機操作與音訊。
+1. **進行 Beta 試用**：依 [試用 SOP](./BETA_TESTING_SOP.md) 邀請不同英文程度的試用者，測試估級、教材、桌機／手機操作與音訊。
 2. **整理並分類回饋**：記錄估級與實際感受是否相符、題目疑問、錯誤重現步驟及裝置／瀏覽器；先分出阻礙使用的問題、內容問題和改善建議。
 3. **修正高優先問題**：優先修正測驗、教材載入或手機操作的阻斷問題，再調整題目和介面。
 4. **回歸測試與確認發布**：修正後重跑驗證和測試；在 Android Chrome 或 iPhone Safari 檢查三種難度、閱讀測驗、音檔及 PWA 離線功能，再確認 Pages 更新。
