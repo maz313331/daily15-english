@@ -75,6 +75,24 @@ class GeminiGenerationTests(unittest.TestCase):
             ("gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.8-flash"),
         )
 
+    def test_build_lesson_keeps_multi_sentence_traditional_chinese_translations(self):
+        draft = sample_draft()
+        draft.paragraph_index[0] = ["First sentence.", "Second sentence."]
+        draft.paragraph_translation_zh[0] = ["第一句。", "第二句！"]
+
+        lesson = pipeline.build_lesson(
+            "2026-12-21",
+            "basic",
+            {"url": "https://example.com/article", "category": "technology"},
+            draft,
+        )
+
+        self.assertEqual(
+            [sentence["translation_zh"] for sentence in lesson["sentences"][:2]],
+            ["第一句。", "第二句！"],
+        )
+        pipeline.validate_lesson(lesson)
+
     def test_invalid_glossary_gets_one_correction_before_model_fallback(self):
         draft = sample_draft()
         invalid_data = json.loads(draft.model_dump_json())

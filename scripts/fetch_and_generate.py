@@ -355,7 +355,7 @@ def split_complete_sentences(items: list[str]) -> list[str]:
     text = " ".join(item.strip() for item in items if item.strip())
     sentences = [
         sentence.strip()
-        for sentence in re.split(r"(?<=[.!?])\s+", text)
+        for sentence in re.split(r"(?:(?<=[.!?])\s+|(?<=[。！？])\s*)", text)
         if sentence.strip()
     ]
     if len(sentences) <= 1:
