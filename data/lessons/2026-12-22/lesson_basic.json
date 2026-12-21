@@ -1,0 +1,253 @@
+{
+  "lesson_id": "2026-12-22_basic",
+  "date": "2026-12-22",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 108,
+  "source_url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+  "category": "Technology",
+  "title": "Why would I deceive you? How big tech stories took over screens in 2026",
+  "audio_url": "./data/lessons/2026-12-22/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Movies about technology and big tech companies became very popular this year.",
+      "translation_zh": "今年，關於科技和大科技公司的電影變得非常受歡迎。",
+      "start_ms": 0,
+      "end_ms": 4680
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "People are worried about artificial intelligence and what it means for our future.",
+      "translation_zh": "人們對人工智慧及其對我們未來的意義感到擔憂。",
+      "start_ms": 4680,
+      "end_ms": 9750
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "One new movie called Artificial looks at the rise of OpenAI and its leaders.",
+      "translation_zh": "一部名為《人工智慧》的新電影探討了OpenAI及其領導者的崛起。",
+      "start_ms": 9750,
+      "end_ms": 15210
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "In the film, actor Andrew Garfield plays tech leader Sam Altman.",
+      "translation_zh": "在這部電影中，演員安德魯·加菲爾德飾演科技領袖山姆·奧特曼。",
+      "start_ms": 15210,
+      "end_ms": 19500
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Altman talks to computer scientist Ilya Sutskever after a boring presentation.",
+      "translation_zh": "奧特曼在一個無聊的簡報後與計算機科學家伊利亞·蘇茨克沃交談。",
+      "start_ms": 19500,
+      "end_ms": 23790
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Altman asks Sutskever if he trusts him, but Altman is hard to read and avoids simple answers.",
+      "translation_zh": "奧特曼問蘇茨克沃是否信任他，但奧特曼令人難以捉摸，並避開了簡單的回答。",
+      "start_ms": 23790,
+      "end_ms": 30420
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "The movie suggests that a big problem with advanced technology is that it can lie.",
+      "translation_zh": "這部電影表明，先進科技的一個大問題是它會說謊。",
+      "start_ms": 30420,
+      "end_ms": 36270
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "The filmmaker argues that dishonesty is part of the system, not just a simple mistake.",
+      "translation_zh": "製片人認為，不誠實是系統的一部分，而不僅僅是一個簡單的錯誤。",
+      "start_ms": 36270,
+      "end_ms": 42120
+    }
+  ],
+  "glossary": {
+    "technology": {
+      "word": "technology",
+      "pos": "noun",
+      "ipa": "/tɛkˈnɑlədʒi/",
+      "meaning_zh": "科技"
+    },
+    "popular": {
+      "word": "popular",
+      "pos": "adjective",
+      "ipa": "/ˈpɑpjəlɚ/",
+      "meaning_zh": "受歡迎的"
+    },
+    "worried": {
+      "word": "worried",
+      "pos": "adjective",
+      "ipa": "/ˈwɝrid/",
+      "meaning_zh": "擔心的"
+    },
+    "future": {
+      "word": "future",
+      "pos": "noun",
+      "ipa": "/ˈfjutʃɚ/",
+      "meaning_zh": "未來"
+    },
+    "leader": {
+      "word": "leader",
+      "pos": "noun",
+      "ipa": "/ˈlidɚ/",
+      "meaning_zh": "領導者"
+    },
+    "actor": {
+      "word": "actor",
+      "pos": "noun",
+      "ipa": "/ˈæktɚ/",
+      "meaning_zh": "演員"
+    },
+    "scientist": {
+      "word": "scientist",
+      "pos": "noun",
+      "ipa": "/ˈsaɪəntɪst/",
+      "meaning_zh": "科學家"
+    },
+    "presentation": {
+      "word": "presentation",
+      "pos": "noun",
+      "ipa": "/ˌprɛzənˈteɪʃən/",
+      "meaning_zh": "簡報"
+    },
+    "trust": {
+      "word": "trust",
+      "pos": "verb",
+      "ipa": "/trʌst/",
+      "meaning_zh": "信任"
+    },
+    "simple": {
+      "word": "simple",
+      "pos": "adjective",
+      "ipa": "/ˈsɪmpəl/",
+      "meaning_zh": "簡單的"
+    },
+    "problem": {
+      "word": "problem",
+      "pos": "noun",
+      "ipa": "/ˈprɑbləm/",
+      "meaning_zh": "問題"
+    },
+    "advanced": {
+      "word": "advanced",
+      "pos": "adjective",
+      "ipa": "/ədˈvænst/",
+      "meaning_zh": "先進的"
+    },
+    "system": {
+      "word": "system",
+      "pos": "noun",
+      "ipa": "/ˈsɪstəm/",
+      "meaning_zh": "系統"
+    },
+    "mistake": {
+      "word": "mistake",
+      "pos": "noun",
+      "ipa": "/mɪˈsteɪk/",
+      "meaning_zh": "錯誤"
+    },
+    "film": {
+      "word": "film",
+      "pos": "noun",
+      "ipa": "/fɪlm/",
+      "meaning_zh": "電影"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "technology",
+      "pos": "noun",
+      "ipa": "/tɛkˈnɑlədʒi/",
+      "meaning_zh": "科技",
+      "example": "New technology changes our daily lives."
+    },
+    {
+      "word": "worried",
+      "pos": "adjective",
+      "ipa": "/ˈwɝrid/",
+      "meaning_zh": "擔心的",
+      "example": "Many people are worried about the safety of AI."
+    },
+    {
+      "word": "presentation",
+      "pos": "noun",
+      "ipa": "/ˌprɛzənˈteɪʃən/",
+      "meaning_zh": "簡報",
+      "example": "The scientist gave a long presentation about computers."
+    },
+    {
+      "word": "trust",
+      "pos": "verb",
+      "ipa": "/trʌst/",
+      "meaning_zh": "信任",
+      "example": "It is hard to know who to trust online."
+    },
+    {
+      "word": "problem",
+      "pos": "noun",
+      "ipa": "/ˈprɑbləm/",
+      "meaning_zh": "問題",
+      "example": "Dishonesty is a big problem in the story."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "It is + adjective + to + verb",
+    "explanation_zh": "用來表達做某事是什麼感覺或狀態，常對某種情況做出評論。",
+    "example": "It is hard to know who to trust."
+  },
+  "quiz": [
+    {
+      "question": "What is the name of the movie mentioned in the text?",
+      "options": [
+        "Artificial",
+        "The Future",
+        "ChatGPT",
+        "OpenAI"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "According to the film, what is one major issue with AI?",
+      "options": [
+        "It is too slow",
+        "It can lie",
+        "It cannot speak",
+        "It is too expensive"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think artificial intelligence can be trusted? Why or why not?",
+      "sample_answer": "I think we should be careful because AI systems can make mistakes or give false information.",
+      "checklist": [
+        "Expresses a personal opinion clearly",
+        "Gives a reason for the opinion",
+        "Uses simple A2-B1 grammar correctly"
+      ]
+    },
+    {
+      "question": "Why do you think movies about technology are becoming so popular?",
+      "sample_answer": "Movies are popular because many people use technology every day and wonder about the future.",
+      "checklist": [
+        "Answers the question directly",
+        "Connects the topic to daily life",
+        "Maintains clear and simple sentences"
+      ]
+    }
+  ]
+}

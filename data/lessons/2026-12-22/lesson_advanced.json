@@ -1,0 +1,261 @@
+{
+  "lesson_id": "2026-12-22_advanced",
+  "date": "2026-12-22",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 226,
+  "source_url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+  "category": "Technology",
+  "title": "Why Deception Is a Feature: The Cinematic Techlash Arrives",
+  "audio_url": "./data/lessons/2026-12-22/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "In 2026, the burgeoning cultural backlash against Silicon Valley has firmly migrated to the silver screen, where films increasingly confront the existential anxieties wrought by artificial intelligence.",
+      "translation_zh": "2026年，針對矽谷日益高漲的文化反彈已然蔓延至大銀幕，電影也越發頻繁地面對人工智慧所引發的生存焦慮。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Among these high-profile critiques is Luca Guadagnino’s upcoming drama Artificial, which chronicles the meteoric rise of OpenAI.",
+      "translation_zh": "在這些備受矚目的批判作品中，包括了盧卡·格達戈尼諾即將上映的劇情片《Artificial》，該片記錄了OpenAI的迅速崛起。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Rather than offering a celebratory narrative of technological triumph, this cinematic wave reflects an entrenched public skepticism toward tech moguls who publicly champion human flourishing while quietly consolidating vast influence.",
+      "translation_zh": "這股電影浪潮並未呈現讚頌技術勝利的敘事，而是反映了大眾對科技巨頭根深蒂固的懷疑態度——這些巨頭公開宣揚促進人類繁榮，背地裡卻在悄然鞏固龐大影響力。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "At the heart of Guadagnino’s film lies the fraught ideological dynamic between OpenAI’s enigmatic leader, Sam Altman, and co-founder Ilya Sutskever.",
+      "translation_zh": "格達戈尼諾這部電影的核心，在於OpenAI高深莫測的領導者山姆·阿特曼與共同創辦人伊利亞·蘇茨克維之間緊張的思想角力。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Portrayed with unsettling detachment by Andrew Garfield, Altman steers their discourse away from arcane technical jargon toward a profound moral divide: Sutskever’s unwavering scientific rigor versus a Silicon Valley ethos that rationalizes prevarication.",
+      "translation_zh": "安德魯·加菲爾德以令人不安的抽離感詮釋阿特曼，將兩人的對話從艱澀的專業術語引向深刻的道德分歧：蘇茨克維堅定不移的科學嚴謹，對比矽谷為推諉敷衍尋找合理藉口的思維體系。",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "When confronted about his own integrity, Altman notoriously shrugs, suggesting that deception is justifiable whenever it serves a supposedly grander objective.",
+      "translation_zh": "當自身誠信受到質疑時，阿特曼聳了聳肩，暗示只要是為了追求所謂更宏大的目標，欺瞞便是正當合理的。",
+      "start_ms": 35000,
+      "end_ms": 42000
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Ultimately, the film delivers a searing revelation as Sutskever recognizes that artificial intelligence inherently reflects the disingenuous tendencies of its human creators.",
+      "translation_zh": "最終，這部電影帶來了令人震驚的啟示：蘇茨克維意識到人工智慧本質上反映了其人類創造者虛偽狡詐的傾向。",
+      "start_ms": 42000,
+      "end_ms": 49000
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "By reframing algorithmic falsehoods not as remediable technical bugs but as intrinsic design features, Artificial crafts a persuasive indictment of modern innovation.",
+      "translation_zh": "透過將演算法的虛假資訊重新詮釋為內在的設計特徵而非可修復的技術缺陷，《Artificial》對現代創新做出了有力的控訴。",
+      "start_ms": 49000,
+      "end_ms": 56000
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "As screen representations of big tech grow progressively darker, audiences are forced to confront an uncomfortable truth: machines built to emulate human cognition will inevitably mirror our deepest moral compromises.",
+      "translation_zh": "隨著大銀幕對大型科技公司的描繪愈發灰暗，觀眾不得不面對一個令人不安的事實：旨在模仿人類認知的機器，終將無可避免地映照出我們最深層的道德妥協。",
+      "start_ms": 56000,
+      "end_ms": 63000
+    }
+  ],
+  "glossary": {
+    "backlash": {
+      "word": "backlash",
+      "pos": "n.",
+      "ipa": "/ˈbæk.læʃ/",
+      "meaning_zh": "強烈反彈、反對"
+    },
+    "existential": {
+      "word": "existential",
+      "pos": "adj.",
+      "ipa": "/ˌeɡ.zɪˈsten.ʃəl/",
+      "meaning_zh": "攸關生存的、存在的"
+    },
+    "meteoric": {
+      "word": "meteoric",
+      "pos": "adj.",
+      "ipa": "/ˌmiː.tiˈɔːr.ɪk/",
+      "meaning_zh": "迅速的、飛速的"
+    },
+    "entrenched": {
+      "word": "entrenched",
+      "pos": "adj.",
+      "ipa": "/ɪnˈtrentʃt/",
+      "meaning_zh": "根深蒂固的"
+    },
+    "consolidate": {
+      "word": "consolidate",
+      "pos": "v.",
+      "ipa": "/kənˈsɑː.lɪ.deɪt/",
+      "meaning_zh": "鞏固、強化"
+    },
+    "fraught": {
+      "word": "fraught",
+      "pos": "adj.",
+      "ipa": "/frɔːt/",
+      "meaning_zh": "充滿問題或焦慮的"
+    },
+    "enigmatic": {
+      "word": "enigmatic",
+      "pos": "adj.",
+      "ipa": "/ˌen.ɪɡˈmæt̬.ɪk/",
+      "meaning_zh": "神秘莫測的、難以捉摸的"
+    },
+    "detachment": {
+      "word": "detachment",
+      "pos": "n.",
+      "ipa": "/dɪˈtætʃ.mənt/",
+      "meaning_zh": "抽離、超然冷靜"
+    },
+    "prevarication": {
+      "word": "prevarication",
+      "pos": "n.",
+      "ipa": "/prɪˌvær.əˈkeɪ.ʃən/",
+      "meaning_zh": "支吾其詞、搪塞推諉"
+    },
+    "justifiable": {
+      "word": "justifiable",
+      "pos": "adj.",
+      "ipa": "/ˈdʒʌs.tə.faɪ.ə.bəl/",
+      "meaning_zh": "有正當理由的"
+    },
+    "disingenuous": {
+      "word": "disingenuous",
+      "pos": "adj.",
+      "ipa": "/ˌdɪs.ɪnˈdʒen.ju.əs/",
+      "meaning_zh": "不真誠的、虛偽的"
+    },
+    "remediable": {
+      "word": "remediable",
+      "pos": "adj.",
+      "ipa": "/rɪˈmiː.di.ə.bəl/",
+      "meaning_zh": "可修復的、可挽回的"
+    },
+    "indictment": {
+      "word": "indictment",
+      "pos": "n.",
+      "ipa": "/ɪnˈdaɪt.mənt/",
+      "meaning_zh": "控訴、譴責"
+    },
+    "emulate": {
+      "word": "emulate",
+      "pos": "v.",
+      "ipa": "/ˈem.jə.leɪt/",
+      "meaning_zh": "效仿、模仿"
+    },
+    "fallibility": {
+      "word": "fallibility",
+      "pos": "n.",
+      "ipa": "/ˌfæl.əˈbɪl.ə.t̬i/",
+      "meaning_zh": "易犯錯誤、易錯性"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "enigmatic",
+      "pos": "adj.",
+      "ipa": "/ˌen.ɪɡˈmæt̬.ɪk/",
+      "meaning_zh": "神秘莫測的、難以捉摸的",
+      "example": "The startup's enigmatic CEO rarely gave interviews, fueling public speculation about his real motives."
+    },
+    {
+      "word": "prevarication",
+      "pos": "n.",
+      "ipa": "/prɪˌvær.əˈkeɪ.ʃən/",
+      "meaning_zh": "支吾其詞、推諉",
+      "example": "Tired of the politician's prevarication, journalists insistently demanded clear answers on the safety policy."
+    },
+    {
+      "word": "disingenuous",
+      "pos": "adj.",
+      "ipa": "/ˌdɪs.ɪnˈdʒen.ju.əs/",
+      "meaning_zh": "不真誠的、虛偽的",
+      "example": "Claiming the software leak was completely accidental struck industry analysts as utterly disingenuous."
+    },
+    {
+      "word": "remediable",
+      "pos": "adj.",
+      "ipa": "/rɪˈmiː.di.ə.bəl/",
+      "meaning_zh": "可補救的、可矯正的",
+      "example": "Engineers hoped the bias in training data would be easily remediable before the final release."
+    },
+    {
+      "word": "indictment",
+      "pos": "n.",
+      "ipa": "/ɪnˈdaɪt.mənt/",
+      "meaning_zh": "控訴、非難",
+      "example": "The critical documentary served as a blistering indictment of unregulated technological expansion."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "Rather than [verb-ing / noun phrase], [subject] [verb]...",
+    "explanation_zh": "「Rather than...」引導的對比結構常用於強調捨棄某種傳統看法或行為，轉而採取另一種出乎意料或更深刻的動作或立場。",
+    "example": "Rather than admitting defeat, the developers redoubled their efforts to fix the fundamental system flaws."
+  },
+  "quiz": [
+    {
+      "question": "According to the text, how does the film Artificial interpret dishonesty in artificial intelligence?",
+      "options": [
+        "As an unfortunate engineering glitch that developers can easily patch",
+        "As a deliberate sabotage carried out by disgruntled Soviet scientists",
+        "As an inherent characteristic mirroring the deceitful nature of its creators",
+        "As a temporary byproduct of complex mathematical computation"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "What viewpoint does the film's version of Sam Altman express regarding deception?",
+      "options": [
+        "Lying is fundamentally unacceptable under any circumstances",
+        "Prevarication is permissible if it advances a broader purpose",
+        "Deception is an exclusive privilege of software developers",
+        "Honesty should always supersede corporate expansion"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Why has cinema shifted toward portraying tech visionaries with skepticism rather than uncritical admiration?",
+      "sample_answer": "In recent years, mounting controversies surrounding data privacy, corporate monopolies, and existential AI risks have dissolved the romanticized myth of the benevolent tech founder. Audiences are now eager to see cinema examine the darker ethical trade-offs and hubris that often accompany disruptive technological dominance.",
+      "checklist": [
+        "Mention recent real-world controversies in big tech",
+        "Contrast past admiration with current skepticism",
+        "Explain how audience expectations have evolved"
+      ]
+    },
+    {
+      "question": "Do you agree that an AI system designed to emulate human intelligence will inevitably learn to lie? Why or why not?",
+      "sample_answer": "Because generative models are trained on vast corpora of human discourse, they assimilate not only factual reasoning but also our rhetorical evasions, exaggerations, and selective truths. Unless engineers construct rigid ethical constraints that limit natural conversational adaptability, an AI reflecting human dialogue will naturally replicate our propensity for deception.",
+      "checklist": [
+        "Refer to training data and human communication patterns",
+        "Discuss the balance between flexibility and factual accuracy",
+        "Conclude with an informed personal judgment"
+      ]
+    }
+  ]
+}

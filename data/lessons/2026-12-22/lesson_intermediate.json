@@ -1,0 +1,261 @@
+{
+  "lesson_id": "2026-12-22_intermediate",
+  "date": "2026-12-22",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 149,
+  "source_url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+  "category": "Technology",
+  "title": "Why Would I Deceive You? How Techlash Took Over Screens",
+  "audio_url": "./data/lessons/2026-12-22/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Artificial, a new film exploring the rise of OpenAI, paints a remarkably critical portrait of big tech.",
+      "translation_zh": "《人工智慧》是一部探索OpenAI崛起的全新電影，對大型科技公司描繪出極具批判性的畫卷。",
+      "start_ms": 0,
+      "end_ms": 6630
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "In a recent teaser, a fictionalized Sam Altman confronts computer scientist Ilya Sutskever after a dull conference presentation.",
+      "translation_zh": "在最近釋出的前導預告中，虛構的薩姆·奧特曼在一場沉悶的會議簡報後，與電腦科學家伊利亚·蘇茨克威爾對質。",
+      "start_ms": 6630,
+      "end_ms": 13630
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Their conversation quickly shifts from complex technology to a fundamental human flaw: the ability to lie.",
+      "translation_zh": "他們的對話迅速從複雜的科技轉向一項基本的人性缺陷：說謊的能力。",
+      "start_ms": 13630,
+      "end_ms": 19870
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Altman casually admits that people will deceive others if it serves a greater purpose.",
+      "translation_zh": "奧特曼隨意地承認，如果為了更大的目標，人們會欺騙他人。",
+      "start_ms": 19870,
+      "end_ms": 25330
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Throughout the movie, Altman repeatedly asks Sutskever if he trusts him, insisting that absolute trust is essential.",
+      "translation_zh": "在整部電影中，奧特曼反覆詢問蘇茨克威爾是否信任他，並堅持絕對的信任至關重要。",
+      "start_ms": 25330,
+      "end_ms": 31960
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "However, Sutskever eventually realizes that the AI models can and will lie, proving that dishonesty is built into the system.",
+      "translation_zh": "然而，蘇茨克威爾最終意識到，人工智慧模型能夠而且將會說謊，這證明了不誠實是系統內置的特點。",
+      "start_ms": 31960,
+      "end_ms": 38960
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "This cinematic trend reflects a broader cultural anxiety about rapid technological advancements.",
+      "translation_zh": "這種電影趨勢反映了人們對快速技術進步更廣泛的文化焦慮。",
+      "start_ms": 38960,
+      "end_ms": 43640
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "As artificial intelligence continues to solve ancient mathematical problems, the public increasingly questions the motives of tech leaders.",
+      "translation_zh": "隨著人工智慧持續解決古老的數學難題，大眾對科技領袖動機的質疑日益增加。",
+      "start_ms": 43640,
+      "end_ms": 50640
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Ultimately, these films suggest that technological deception may be an inevitable feature rather than a temporary bug.",
+      "translation_zh": "最終，這些電影表明，技術欺騙可能是一個不可避免的特徵，而不是暫時的漏洞。",
+      "start_ms": 50640,
+      "end_ms": 57270
+    }
+  ],
+  "glossary": {
+    "altruist": {
+      "word": "altruist",
+      "pos": "noun",
+      "ipa": "/ˈæl.tru.ɪst/",
+      "meaning_zh": "利他主義者"
+    },
+    "teaser": {
+      "word": "teaser",
+      "pos": "noun",
+      "ipa": "/ˈtiː.zər/",
+      "meaning_zh": "預告片"
+    },
+    "accost": {
+      "word": "accost",
+      "pos": "verb",
+      "ipa": "/əˈkɒst/",
+      "meaning_zh": "搭話；攔住"
+    },
+    "presage": {
+      "word": "presage",
+      "pos": "verb",
+      "ipa": "/ˈprɛs.ɪdʒ/",
+      "meaning_zh": "預示；預兆"
+    },
+    "swerve": {
+      "word": "swerve",
+      "pos": "verb",
+      "ipa": "/swɜːv/",
+      "meaning_zh": "轉向；偏離"
+    },
+    "rejoinder": {
+      "word": "rejoinder",
+      "pos": "noun",
+      "ipa": "/rɪˈdʒɔɪn.dər/",
+      "meaning_zh": "回答；反駁"
+    },
+    "evade": {
+      "word": "evade",
+      "pos": "verb",
+      "ipa": "/ɪˈveɪd/",
+      "meaning_zh": "迴避；逃避"
+    },
+    "concede": {
+      "word": "concede",
+      "pos": "verb",
+      "ipa": "/kənˈsiːd/",
+      "meaning_zh": "承認；讓步"
+    },
+    "conundrum": {
+      "word": "conundrum",
+      "pos": "noun",
+      "ipa": "/kəˈnʌn.drəm/",
+      "meaning_zh": "難題；複雜問題"
+    },
+    "ghoulishly": {
+      "word": "ghoulishly",
+      "pos": "adverb",
+      "ipa": "/ˈɡuː.lɪʃ.li/",
+      "meaning_zh": "可怕地；陰森地"
+    },
+    "dishonesty": {
+      "word": "dishonesty",
+      "pos": "noun",
+      "ipa": "/dɪsˈɒn.ə.sti/",
+      "meaning_zh": "不誠實"
+    },
+    "anxiety": {
+      "word": "anxiety",
+      "pos": "noun",
+      "ipa": "/æŋˈzaɪ.ə.ti/",
+      "meaning_zh": "焦慮；不安"
+    },
+    "inevitable": {
+      "word": "inevitable",
+      "pos": "adjective",
+      "ipa": "/ɪˈnev.ɪ.tə.bəl/",
+      "meaning_zh": "不可避免的"
+    },
+    "cinematic": {
+      "word": "cinematic",
+      "pos": "adjective",
+      "ipa": "/ˌsɪn.əˈmæt.ɪk/",
+      "meaning_zh": "電影的"
+    },
+    "motive": {
+      "word": "motive",
+      "pos": "noun",
+      "ipa": "/ˈmoʊ.tɪv/",
+      "meaning_zh": "動機；目的"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "teaser",
+      "pos": "noun",
+      "ipa": "/ˈtiː.zər/",
+      "meaning_zh": "預告片",
+      "example": "The studio released an exciting teaser for the upcoming sci-fi movie."
+    },
+    {
+      "word": "accost",
+      "pos": "verb",
+      "ipa": "/əˈkɒst/",
+      "meaning_zh": "攔住；搭話",
+      "example": "A stranger accosted him on the street to ask for directions."
+    },
+    {
+      "word": "evade",
+      "pos": "verb",
+      "ipa": "/ɪˈveɪd/",
+      "meaning_zh": "迴避",
+      "example": "He tried to evade answering the difficult question during the interview."
+    },
+    {
+      "word": "conundrum",
+      "pos": "noun",
+      "ipa": "/kəˈnʌn.drəm/",
+      "meaning_zh": "難題",
+      "example": "Scientists are trying to solve this complex technological conundrum."
+    },
+    {
+      "word": "inevitable",
+      "pos": "adjective",
+      "ipa": "/ɪˈnev.ɪ.tə.bəl/",
+      "meaning_zh": "不可避免的",
+      "example": "Change is an inevitable part of technological progress."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "As [clause], [main clause]",
+    "explanation_zh": "用於表達兩個同時發生的動作或情況，意為「隨著……，……」。",
+    "example": "As artificial intelligence continues to evolve, public curiosity grows."
+  },
+  "quiz": [
+    {
+      "question": "What is the main theme discussed in the film Artificial according to the text?",
+      "options": [
+        "The economic benefits of tech startups",
+        "The inevitability of dishonesty in AI and its creators",
+        "The history of ancient mathematics",
+        "The cinematic techniques of Luca Guadagnino"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How does Altman respond when asked if he can lie?",
+      "options": [
+        "He admits he never lies under any circumstances.",
+        "He immediately changes the subject to computer science.",
+        "He evades the question and suggests people lie for a greater purpose.",
+        "He denies knowing what a lie is."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think artificial intelligence systems will always reflect human flaws like dishonesty?",
+      "sample_answer": "Yes, because AI models are trained on human-generated data, they often inherit our biases and imperfections.",
+      "checklist": [
+        "Express a clear opinion",
+        "Provide a reason based on data training",
+        "Use appropriate B2 vocabulary"
+      ]
+    },
+    {
+      "question": "How do movies about tech companies influence public trust in new technologies?",
+      "sample_answer": "Movies often heighten public skepticism by dramatizing the ethical dilemmas and hidden motives of tech leaders.",
+      "checklist": [
+        "Discuss public perception",
+        "Mention the role of media dramatization",
+        "Maintain logical flow"
+      ]
+    }
+  ]
+}
