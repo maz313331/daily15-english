@@ -1,0 +1,261 @@
+{
+  "lesson_id": "2026-12-24_basic",
+  "date": "2026-12-24",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 109,
+  "source_url": "https://www.theguardian.com/thefilter/2026/dec/23/best-sad-light-lamp-therapy-lamp-tested-uk",
+  "category": "Technology",
+  "title": "The Best Sad Therapy Lamps in the UK to Beat the Winter Blues",
+  "audio_url": "./data/lessons/2026-12-24/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Many people feel sad or tired during the dark winter months.",
+      "translation_zh": "許多人在黑暗的冬天會感到悲傷或疲倦。",
+      "start_ms": 0,
+      "end_ms": 4290
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "This is often called seasonal affective disorder, or Sad.",
+      "translation_zh": "這通常被稱為季節性情緒失調，或簡稱季節性憂鬱。",
+      "start_ms": 4290,
+      "end_ms": 7800
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Special lights, called Sad lamps, can help people feel better and sleep better.",
+      "translation_zh": "被稱為季節性憂鬱治療燈的特殊燈具，可以幫助人們感覺更好、睡得更好。",
+      "start_ms": 7800,
+      "end_ms": 12870
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Our reviewer tested 10 different light therapy devices over several months.",
+      "translation_zh": "我們的評論員在幾個月內測試了 10 種不同的光療設備。",
+      "start_ms": 12870,
+      "end_ms": 16770
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "They checked each lamp for brightness, ease of use, and extra features.",
+      "translation_zh": "他們檢查了每盞燈的亮度、使用便利性以及額外功能。",
+      "start_ms": 16770,
+      "end_ms": 21450
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Some devices look like traditional desk lamps, while others are worn like glasses.",
+      "translation_zh": "有些設備看起來像傳統的檯燈，而另一些則像眼鏡一樣佩戴。",
+      "start_ms": 21450,
+      "end_ms": 26520
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "The Luminette 3 glasses are a top choice because you can wear them while moving around.",
+      "translation_zh": "Luminette 3 眼鏡是最佳選擇，因為你可以在四處走動時佩戴它們。",
+      "start_ms": 26520,
+      "end_ms": 32370
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "For a lower price, the Beurer TL 35 is a great travel-friendly option.",
+      "translation_zh": "以較低的價格來說，Beurer TL 35 是一個非常適合旅行的好選擇。",
+      "start_ms": 32370,
+      "end_ms": 37050
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Always talk to a doctor before using light therapy if you have eye problems.",
+      "translation_zh": "如果你有眼睛問題，在使用光療之前務必先諮詢醫生。",
+      "start_ms": 37050,
+      "end_ms": 42510
+    }
+  ],
+  "glossary": {
+    "sad": {
+      "word": "sad",
+      "pos": "adj",
+      "ipa": "/sæd/",
+      "meaning_zh": "悲傷的"
+    },
+    "winter": {
+      "word": "winter",
+      "pos": "n",
+      "ipa": "/ˈwɪntər/",
+      "meaning_zh": "冬天"
+    },
+    "light": {
+      "word": "light",
+      "pos": "n",
+      "ipa": "/laɪt/",
+      "meaning_zh": "光；燈"
+    },
+    "sleep": {
+      "word": "sleep",
+      "pos": "v",
+      "ipa": "/sliːp/",
+      "meaning_zh": "睡覺"
+    },
+    "test": {
+      "word": "test",
+      "pos": "v",
+      "ipa": "/test/",
+      "meaning_zh": "測試"
+    },
+    "month": {
+      "word": "month",
+      "pos": "n",
+      "ipa": "/mʌnθ/",
+      "meaning_zh": "月份"
+    },
+    "desk": {
+      "word": "desk",
+      "pos": "n",
+      "ipa": "/desk/",
+      "meaning_zh": "書桌"
+    },
+    "glasses": {
+      "word": "glasses",
+      "pos": "n",
+      "ipa": "/ˈɡlæsɪz/",
+      "meaning_zh": "眼鏡"
+    },
+    "choice": {
+      "word": "choice",
+      "pos": "n",
+      "ipa": "/tʃɔɪs/",
+      "meaning_zh": "選擇"
+    },
+    "price": {
+      "word": "price",
+      "pos": "n",
+      "ipa": "/praɪs/",
+      "meaning_zh": "價格"
+    },
+    "travel": {
+      "word": "travel",
+      "pos": "v",
+      "ipa": "/ˈtrævəl/",
+      "meaning_zh": "旅行"
+    },
+    "doctor": {
+      "word": "doctor",
+      "pos": "n",
+      "ipa": "/ˈdɒktər/",
+      "meaning_zh": "醫生"
+    },
+    "eye": {
+      "word": "eye",
+      "pos": "n",
+      "ipa": "/aɪ/",
+      "meaning_zh": "眼睛"
+    },
+    "bright": {
+      "word": "bright",
+      "pos": "adj",
+      "ipa": "/braɪt/",
+      "meaning_zh": "明亮的"
+    },
+    "mood": {
+      "word": "mood",
+      "pos": "n",
+      "ipa": "/muːd/",
+      "meaning_zh": "情緒"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "seasonal",
+      "pos": "adj",
+      "ipa": "/ˈsiːzənəl/",
+      "meaning_zh": "季節性的",
+      "example": "Seasonal changes can affect how we feel."
+    },
+    {
+      "word": "therapy",
+      "pos": "n",
+      "ipa": "/ˈθerəpi/",
+      "meaning_zh": "治療",
+      "example": "Light therapy can help people with winter blues."
+    },
+    {
+      "word": "reviewer",
+      "pos": "n",
+      "ipa": "/rɪˈvjuːər/",
+      "meaning_zh": "評論員",
+      "example": "The reviewer tested many different lamps."
+    },
+    {
+      "word": "brightness",
+      "pos": "n",
+      "ipa": "/ˈbraɪtnəs/",
+      "meaning_zh": "亮度",
+      "example": "You can change the brightness of the lamp."
+    },
+    {
+      "word": "portable",
+      "pos": "adj",
+      "ipa": "/ˈpɔːtəbl/",
+      "meaning_zh": "便攜的",
+      "example": "This small lamp is very portable for travel."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "called + [name]",
+    "explanation_zh": "用來介紹某事物的名稱或稱呼。",
+    "example": "Special lights, called Sad lamps, can help people feel better."
+  },
+  "quiz": [
+    {
+      "question": "What are Sad lamps used to help with?",
+      "options": [
+        "Cooking food faster",
+        "Beating winter blues and improving sleep",
+        "Cleaning the house",
+        "Learning a new language"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What is one special feature of the Luminette 3?",
+      "options": [
+        "It is worn like glasses",
+        "It makes coffee",
+        "It plays music",
+        "It cools the room"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How do you usually feel during dark winter days?",
+      "sample_answer": "I often feel tired and sleepy when the days get shorter in winter.",
+      "checklist": [
+        "Mention energy levels",
+        "Describe mood in winter",
+        "Use simple adjectives"
+      ]
+    },
+    {
+      "question": "Would you use a light therapy lamp? Why or why not?",
+      "sample_answer": "Yes, I would use one because I need more energy and bright light in the morning.",
+      "checklist": [
+        "State a clear choice",
+        "Give a reason",
+        "Talk about morning habits"
+      ]
+    }
+  ]
+}

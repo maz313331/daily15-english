@@ -1,0 +1,261 @@
+{
+  "lesson_id": "2026-12-24_intermediate",
+  "date": "2026-12-24",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 149,
+  "source_url": "https://www.theguardian.com/thefilter/2026/dec/23/best-sad-light-lamp-therapy-lamp-tested-uk",
+  "category": "Technology",
+  "title": "Testing the Best SAD Therapy Lamps to Beat the Winter Blues",
+  "audio_url": "./data/lessons/2026-12-24/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Many people experience a significant drop in mood and energy during the dark winter months.",
+      "translation_zh": "許多人在黑暗的冬季會經歷情緒和精力的顯著下降。",
+      "start_ms": 0,
+      "end_ms": 5850
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "This medical condition, known as seasonal affective disorder, is closely linked to a lack of natural sunlight.",
+      "translation_zh": "這種被稱為季節性情緒失調的醫療狀況，與缺乏自然陽光密切相關。",
+      "start_ms": 5850,
+      "end_ms": 12480
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "To combat these winter blues, many individuals turn to specialized therapy lamps that mimic natural daylight.",
+      "translation_zh": "為了對抗這些冬季憂鬱，許多人轉而使用模仿自然日光的高效治療燈。",
+      "start_ms": 12480,
+      "end_ms": 18720
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "After testing ten different models, our reviewer carefully evaluated each device for brightness, ease of use, and convenience.",
+      "translation_zh": "在測試了十種不同的型號後，我們的評論員仔細評估了每款設備的亮度、易用性和便利性。",
+      "start_ms": 18720,
+      "end_ms": 25720
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "The top-performing products ranged from traditional desktop lamps to innovative wearable glasses.",
+      "translation_zh": "表現最好的產品從傳統的桌面燈到創新的穿戴式眼鏡不等。",
+      "start_ms": 25720,
+      "end_ms": 30400
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "While these devices can greatly improve alertness and sleep, experts advise consulting a doctor before starting light therapy.",
+      "translation_zh": "雖然這些設備可以大大提高警覺性和睡眠質量，但專家建議在開始光療前諮詢醫生。",
+      "start_ms": 30400,
+      "end_ms": 37400
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Among the tested options, the Luminette 3 glasses stood out as the best overall choice due to their unique wearable design.",
+      "translation_zh": "在所有測試選項中，Luminette 3 眼鏡因其獨特的穿戴式設計而脫穎而出，成為最佳整體選擇。",
+      "start_ms": 37400,
+      "end_ms": 44400
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Meanwhile, budget-friendly models like the Beurer TL 35 offer powerful illumination in a compact, travel-friendly format.",
+      "translation_zh": "同時，像 Beurer TL 35 這樣經濟實惠的型號，以緊湊且便攜的格式提供了強大的照明。",
+      "start_ms": 44400,
+      "end_ms": 50250
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Ultimately, investing in a reliable therapy lamp can make dark winter days feel much brighter and more manageable.",
+      "translation_zh": "最終，投資一盞可靠的治療燈可以讓黑暗的冬日感覺更加明亮且易於應對。",
+      "start_ms": 50250,
+      "end_ms": 57250
+    }
+  ],
+  "glossary": {
+    "seasonal": {
+      "word": "seasonal",
+      "pos": "adjective",
+      "ipa": "/ˈsiːzənl/",
+      "meaning_zh": "季節性的"
+    },
+    "affective": {
+      "word": "affective",
+      "pos": "adjective",
+      "ipa": "/əˈfektɪv/",
+      "meaning_zh": "情感的，情緒的"
+    },
+    "disorder": {
+      "word": "disorder",
+      "pos": "noun",
+      "ipa": "/dɪsˈɔːrdər/",
+      "meaning_zh": "失調，障礙"
+    },
+    "combat": {
+      "word": "combat",
+      "pos": "verb",
+      "ipa": "/ˈkɑːmbæt/",
+      "meaning_zh": "對抗，打擊"
+    },
+    "mimic": {
+      "word": "mimic",
+      "pos": "verb",
+      "ipa": "/ˈmɪmɪk/",
+      "meaning_zh": "模仿，模擬"
+    },
+    "evaluate": {
+      "word": "evaluate",
+      "pos": "verb",
+      "ipa": "/ɪˈvæljueɪt/",
+      "meaning_zh": "評估，評價"
+    },
+    "brightness": {
+      "word": "brightness",
+      "pos": "noun",
+      "ipa": "/ˈbraɪtnəs/",
+      "meaning_zh": "亮度"
+    },
+    "convenience": {
+      "word": "convenience",
+      "pos": "noun",
+      "ipa": "/kənˈviːniəns/",
+      "meaning_zh": "便利，方便"
+    },
+    "innovative": {
+      "word": "innovative",
+      "pos": "adjective",
+      "ipa": "/ˈɪnəveɪtɪv/",
+      "meaning_zh": "創新的"
+    },
+    "wearable": {
+      "word": "wearable",
+      "pos": "adjective",
+      "ipa": "/ˈwerəbl/",
+      "meaning_zh": "可穿戴的"
+    },
+    "alertness": {
+      "word": "alertness",
+      "pos": "noun",
+      "ipa": "/əˈlɜːrtnəs/",
+      "meaning_zh": "機警，清醒"
+    },
+    "consult": {
+      "word": "consult",
+      "pos": "verb",
+      "ipa": "/kənˈsʌlt/",
+      "meaning_zh": "諮詢，請教"
+    },
+    "illumination": {
+      "word": "illumination",
+      "pos": "noun",
+      "ipa": "/ɪˌluːmɪˈneɪʃn/",
+      "meaning_zh": "照明，光照"
+    },
+    "compact": {
+      "word": "compact",
+      "pos": "adjective",
+      "ipa": "/ˈkɑːmpækt/",
+      "meaning_zh": "小巧的，緊湊的"
+    },
+    "manageable": {
+      "word": "manageable",
+      "pos": "adjective",
+      "ipa": "/ˈmænɪdʒəbl/",
+      "meaning_zh": "易於處理的"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "seasonal",
+      "pos": "adjective",
+      "ipa": "/ˈsiːzənl/",
+      "meaning_zh": "季節性的",
+      "example": "Seasonal changes can heavily influence a person's mood."
+    },
+    {
+      "word": "combat",
+      "pos": "verb",
+      "ipa": "/ˈkɑːmbæt/",
+      "meaning_zh": "對抗，打擊",
+      "example": "Drinking tea can help combat the afternoon fatigue."
+    },
+    {
+      "word": "mimic",
+      "pos": "verb",
+      "ipa": "/ˈmɪmɪk/",
+      "meaning_zh": "模仿，模擬",
+      "example": "This special bulb is designed to mimic natural sunlight."
+    },
+    {
+      "word": "evaluate",
+      "pos": "verb",
+      "ipa": "/ɪˈvæljueɪt/",
+      "meaning_zh": "評估，評價",
+      "example": "We need to evaluate the performance of each device carefully."
+    },
+    {
+      "word": "consult",
+      "pos": "verb",
+      "ipa": "/kənˈsʌlt/",
+      "meaning_zh": "諮詢，請教",
+      "example": "Always consult your doctor before starting a new therapy."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "known as...",
+    "explanation_zh": "用來介紹某個專有名詞或醫學術語的定義。",
+    "example": "This medical condition, known as seasonal affective disorder, is linked to lack of sunlight."
+  },
+  "quiz": [
+    {
+      "question": "What is seasonal affective disorder closely linked to?",
+      "options": [
+        "Too much summer heat",
+        "A lack of natural sunlight",
+        "Eating too much sugar",
+        "A lack of physical exercise"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Why did the Luminette 3 stand out as the best overall choice?",
+      "options": [
+        "It was the cheapest option available.",
+        "It is shaped like a traditional desk lamp.",
+        "It features a unique wearable glasses design.",
+        "It comes with a built-in coffee maker."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Have you ever felt your mood change during the darker winter months? How do you usually handle it?",
+      "sample_answer": "Yes, I often feel less energetic during winter. I try to handle it by going for walks during lunch breaks to catch as much daylight as possible.",
+      "checklist": [
+        "Discusses personal experience with winter mood changes",
+        "Mentions a strategy to cope with low energy",
+        "Uses appropriate B1+-B2 vocabulary"
+      ]
+    },
+    {
+      "question": "Do you think wearable technology like light therapy glasses is more convenient than traditional desk lamps? Why or why not?",
+      "sample_answer": "I think wearable technology is much more convenient because you can move around and do chores while receiving light therapy.",
+      "checklist": [
+        "Compares wearable devices with traditional lamps",
+        "Provides clear reasons for the preference",
+        "Maintains a coherent and logical argument"
+      ]
+    }
+  ]
+}
