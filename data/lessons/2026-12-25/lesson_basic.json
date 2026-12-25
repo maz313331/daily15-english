@@ -1,0 +1,261 @@
+{
+  "lesson_id": "2026-12-25_basic",
+  "date": "2026-12-25",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 112,
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+  "category": "Technology",
+  "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+  "audio_url": "./data/lessons/2026-12-25/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Datacenters on land use a lot of fresh water and power, usually from fossil fuels.",
+      "translation_zh": "陸地上的資料中心使用大量淡水和電力，通常來自化石燃料。",
+      "start_ms": 0,
+      "end_ms": 5850
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Some companies now want to build floating datacenters in the ocean.",
+      "translation_zh": "一些公司現在希望在海中建造浮動資料中心。",
+      "start_ms": 5850,
+      "end_ms": 10140
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "These new systems would use wave or thermal energy and sea water for cooling.",
+      "translation_zh": "這些新系統將使用波浪能或熱能以及海水進行冷卻。",
+      "start_ms": 10140,
+      "end_ms": 15600
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "One company, Panthalassa, builds wave-powered floating nodes that look like giant lollipops.",
+      "translation_zh": "其中一家公司 Panthalassa 建造了由波浪驅動、外形像巨大棒棒糖的浮動節點。",
+      "start_ms": 15600,
+      "end_ms": 20280
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Another startup, Drogue, plans to use ocean thermal energy conversion on ships.",
+      "translation_zh": "另一家新創公司 Drogue 則計畫在船隻上使用海洋溫差發電。",
+      "start_ms": 20280,
+      "end_ms": 24960
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Both companies hope to supply green power for the growing AI industry.",
+      "translation_zh": "兩家公司都希望為不斷成長的人工智慧產業提供綠色電力。",
+      "start_ms": 24960,
+      "end_ms": 29640
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "However, experts warn that ocean datacenters may still cause environmental problems.",
+      "translation_zh": "然而，專家警告說，海洋資料中心可能仍然會造成環境問題。",
+      "start_ms": 29640,
+      "end_ms": 33930
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "They could leak chemicals, disturb marine life, or block animal migration routes.",
+      "translation_zh": "它們可能會洩漏化學物質、干擾海洋生物或阻擋動物遷徙路線。",
+      "start_ms": 33930,
+      "end_ms": 38610
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Clear rules and strict safety measures are still needed to protect the ocean.",
+      "translation_zh": "保護海洋仍然需要明確的規則和嚴格的安全措施。",
+      "start_ms": 38610,
+      "end_ms": 43680
+    }
+  ],
+  "glossary": {
+    "datacenter": {
+      "word": "datacenter",
+      "pos": "noun",
+      "ipa": "/ˈdeɪtəˌsɛntər/",
+      "meaning_zh": "資料中心"
+    },
+    "fossil": {
+      "word": "fossil",
+      "pos": "noun",
+      "ipa": "/ˈfɑsəl/",
+      "meaning_zh": "化石"
+    },
+    "fuel": {
+      "word": "fuel",
+      "pos": "noun",
+      "ipa": "/ˈfjuəl/",
+      "meaning_zh": "燃料"
+    },
+    "floating": {
+      "word": "floating",
+      "pos": "adjective",
+      "ipa": "/ˈfloʊtɪŋ/",
+      "meaning_zh": "浮動的"
+    },
+    "cooling": {
+      "word": "cooling",
+      "pos": "noun",
+      "ipa": "/ˈkulɪŋ/",
+      "meaning_zh": "冷卻"
+    },
+    "node": {
+      "word": "node",
+      "pos": "noun",
+      "ipa": "/noʊd/",
+      "meaning_zh": "節點"
+    },
+    "startup": {
+      "word": "startup",
+      "pos": "noun",
+      "ipa": "/ˈstɑrtˌʌp/",
+      "meaning_zh": "新創公司"
+    },
+    "thermal": {
+      "word": "thermal",
+      "pos": "adjective",
+      "ipa": "/ˈθɜrməl/",
+      "meaning_zh": "熱的、溫差的"
+    },
+    "industry": {
+      "word": "industry",
+      "pos": "noun",
+      "ipa": "/ˈɪndəstri/",
+      "meaning_zh": "產業"
+    },
+    "expert": {
+      "word": "expert",
+      "pos": "noun",
+      "ipa": "/ˈɛkspərt/",
+      "meaning_zh": "專家"
+    },
+    "environment": {
+      "word": "environment",
+      "pos": "noun",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "meaning_zh": "環境"
+    },
+    "chemical": {
+      "word": "chemical",
+      "pos": "noun",
+      "ipa": "/ˈkɛmɪkəl/",
+      "meaning_zh": "化學物質"
+    },
+    "migration": {
+      "word": "migration",
+      "pos": "noun",
+      "ipa": "/maɪˈɡreɪʃən/",
+      "meaning_zh": "遷徙"
+    },
+    "rule": {
+      "word": "rule",
+      "pos": "noun",
+      "ipa": "/rul/",
+      "meaning_zh": "規則"
+    },
+    "safety": {
+      "word": "safety",
+      "pos": "noun",
+      "ipa": "/ˈseɪfti/",
+      "meaning_zh": "安全"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "datacenter",
+      "pos": "noun",
+      "ipa": "/ˈdeɪtəˌsɛntər/",
+      "meaning_zh": "資料中心",
+      "example": "The company built a new datacenter to store user information."
+    },
+    {
+      "word": "fossil",
+      "pos": "noun",
+      "ipa": "/ˈfɑsəl/",
+      "meaning_zh": "化石",
+      "example": "We need to reduce our reliance on fossil fuels."
+    },
+    {
+      "word": "floating",
+      "pos": "adjective",
+      "ipa": "/ˈfloʊtɪŋ/",
+      "meaning_zh": "浮動的",
+      "example": "They found a floating structure on the lake."
+    },
+    {
+      "word": "thermal",
+      "pos": "adjective",
+      "ipa": "/ˈθɜrməl/",
+      "meaning_zh": "熱的",
+      "example": "Thermal energy from the ocean can generate electricity."
+    },
+    {
+      "word": "migration",
+      "pos": "noun",
+      "ipa": "/maɪˈɡreɪʃən/",
+      "meaning_zh": "遷徙",
+      "example": "Whale migration can be affected by human activities in the ocean."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "Instead of + V-ing, ...",
+    "explanation_zh": "用來表示「取代……，改為……」的意思。",
+    "example": "Instead of using fossil fuels, they use ocean energy to power the datacenters."
+  },
+  "quiz": [
+    {
+      "question": "What power source do floating datacenters mainly use?",
+      "options": [
+        "Methane gas only",
+        "Ocean energy like waves and thermal power",
+        "Coal and oil",
+        "Nuclear energy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What is one major concern experts have about ocean datacenters?",
+      "options": [
+        "They use too much fresh water",
+        "They might disrupt marine life and migration routes",
+        "They are too expensive to build on land",
+        "They make too much noise underground"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think building datacenters in the ocean is a good idea to protect land resources? Why or why not?",
+      "sample_answer": "Yes, because it saves fresh water and uses clean energy. However, we must make sure it does not harm marine animals.",
+      "checklist": [
+        "Express a clear opinion",
+        "Mention land versus ocean benefits",
+        "Discuss potential environmental risks"
+      ]
+    },
+    {
+      "question": "What rules do you think governments should create for companies operating in international waters?",
+      "sample_answer": "Governments should set strict limits on chemical leaks and noise to protect whales and fish.",
+      "checklist": [
+        "Suggest regulatory measures",
+        "Focus on international waters",
+        "Protect marine life"
+      ]
+    }
+  ]
+}

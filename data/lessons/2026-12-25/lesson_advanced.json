@@ -1,0 +1,261 @@
+{
+  "lesson_id": "2026-12-25_advanced",
+  "date": "2026-12-25",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 220,
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+  "category": "Technology",
+  "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+  "audio_url": "./data/lessons/2026-12-25/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "As terrestrial data centers continue to strain local power grids and consume vast quantities of freshwater, innovative enterprises are increasingly looking offshore for sustainable alternatives.",
+      "translation_zh": "随着陆地数据中心继续对地方电网造成压力并消耗大量淡水，创新企业正越来越多地将目光投向近海以寻找可持续的替代方案。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Projects like Panthalassa's wave-powered floating nodes and Drogue's thermal-energy conversion vessels represent a paradigm shift in how artificial intelligence infrastructure might be powered.",
+      "translation_zh": "像 Panthalassa 的波浪能浮动节点和 Drogue 的热能转换船这样的项目，代表了人工智能基础设施供电方式的范式转变。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "By harnessing marine renewable energy, these startups aim to circumvent the ecological degradation associated with fossil-fuel-reliant facilities on land.",
+      "translation_zh": "通过利用海洋可再生能源，这些初创公司旨在规避与陆地上依赖化石燃料的设施相关的生态退化。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Despite the undeniable allure of utilizing boundless ocean energy, marine ecologists caution that these offshore installations introduce complex localized hazards.",
+      "translation_zh": "尽管利用无边海洋能源的诱惑不可否认，但海洋生态学家警告说，这些海上设施带来了复杂的局部危害。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "The deployment of large arrays of floating infrastructure could inadvertently disrupt the migratory pathways of vulnerable marine species, such as whales and sea turtles, forcing them to expend precious biological reserves.",
+      "translation_zh": "大规模浮动基础设施的部署可能会无意中扰乱鲸鱼和海龟等脆弱海洋物种的迁徙路线，迫使它们消耗宝贵的生物储备。",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Furthermore, technologies relying on deep-ocean water exchange or chemical coolants carry inherent risks of accidental leakage, which could destabilize delicate marine ecosystems if regulatory oversight remains ambiguous.",
+      "translation_zh": "此外，依赖深层海水交换或化学冷却剂的技术带有意外泄漏的固有风险，如果监管监督仍然模棱两可，这可能会破坏脆弱的海洋生态系统。",
+      "start_ms": 35000,
+      "end_ms": 42000
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Navigating international waters further complicates accountability, as jurisdictional vacuums can hinder effective environmental enforcement.",
+      "translation_zh": "在国际水域航行使问责制变得更加复杂，因为管辖权的真空可能会阻碍有效的环境保护执法。",
+      "start_ms": 42000,
+      "end_ms": 47460
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Nevertheless, proponents maintain that the localized trade-offs of ocean-based computing are ultimately negligible when contrasted with the runaway carbon emissions of traditional land-based server farms.",
+      "translation_zh": "然而，支持者坚持认为，与传统陆地服务器农场失控的碳排放相比，海洋计算的局部权衡最终是微不足道的。",
+      "start_ms": 47460,
+      "end_ms": 54460
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "As pilot trials progress into broader deployment phases, developers must proactively collaborate with conservationists to ensure that the relentless expansion of AI does not simply migrate its destructive footprint from the mainland to the deep blue.",
+      "translation_zh": "随着试点试验进入更广泛的部署阶段，开发人员必须积极与自然保护主义者合作，以确保人工智能的不懈扩张不会仅仅将其破坏性足迹从大陆转移到深蓝色的大海中。",
+      "start_ms": 54460,
+      "end_ms": 61460
+    }
+  ],
+  "glossary": {
+    "terrestrial": {
+      "word": "terrestrial",
+      "pos": "adj.",
+      "ipa": "/təˈrestriəl/",
+      "meaning_zh": "陆地的，地球的"
+    },
+    "strain": {
+      "word": "strain",
+      "pos": "v.",
+      "ipa": "/streɪn/",
+      "meaning_zh": "使承受压力，拉紧"
+    },
+    "paradigm": {
+      "word": "paradigm",
+      "pos": "n.",
+      "ipa": "/ˈpærədaɪm/",
+      "meaning_zh": "范式，典范"
+    },
+    "circumvent": {
+      "word": "circumvent",
+      "pos": "v.",
+      "ipa": "/ˌsɜːrkəmˈvent/",
+      "meaning_zh": "规避，绕过"
+    },
+    "allure": {
+      "word": "allure",
+      "pos": "n.",
+      "ipa": "/əˈlʊr/",
+      "meaning_zh": "诱惑力，魅力"
+    },
+    "inadvertently": {
+      "word": "inadvertently",
+      "pos": "adv.",
+      "ipa": "/ˌɪnədˈvɜːrtntli/",
+      "meaning_zh": "不经意地，无意中"
+    },
+    "reserves": {
+      "word": "reserves",
+      "pos": "n.",
+      "ipa": "/rɪˈzɜːrvz/",
+      "meaning_zh": "储备，内向，储备金"
+    },
+    "ambiguous": {
+      "word": "ambiguous",
+      "pos": "adj.",
+      "ipa": "/æmˈbɪɡjuəs/",
+      "meaning_zh": "模棱两可的，不明确的"
+    },
+    "jurisdictional": {
+      "word": "jurisdictional",
+      "pos": "adj.",
+      "ipa": "/ˌdʒʊrɪsˈdɪkʃənl/",
+      "meaning_zh": "司法权的，管辖权的"
+    },
+    "negligible": {
+      "word": "negligible",
+      "pos": "adj.",
+      "ipa": "/ˈneɡlɪdʒəbl/",
+      "meaning_zh": "微不足道的，可以忽略的"
+    },
+    "proactively": {
+      "word": "proactively",
+      "pos": "adv.",
+      "ipa": "/proʊˈæktɪvli/",
+      "meaning_zh": "积极主动地"
+    },
+    "harness": {
+      "word": "harness",
+      "pos": "v.",
+      "ipa": "/ˈhɑːrnɪs/",
+      "meaning_zh": "利用，控制"
+    },
+    "ecological": {
+      "word": "ecological",
+      "pos": "adj.",
+      "ipa": "/ˌiːkəˈlɑːdʒɪkl/",
+      "meaning_zh": "生态的"
+    },
+    "oversight": {
+      "word": "oversight",
+      "pos": "n.",
+      "ipa": "/ˈoʊvərsaɪt/",
+      "meaning_zh": "监管，疏忽"
+    },
+    "footprint": {
+      "word": "footprint",
+      "pos": "n.",
+      "ipa": "/ˈfʊtprɪnt/",
+      "meaning_zh": "足迹，占地面积"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "terrestrial",
+      "pos": "adj.",
+      "ipa": "/təˈrestriəl/",
+      "meaning_zh": "陆地的，地球的",
+      "example": "Terrestrial ecosystems are increasingly affected by climate change."
+    },
+    {
+      "word": "circumvent",
+      "pos": "v.",
+      "ipa": "/ˌsɜːrkəmˈvent/",
+      "meaning_zh": "规避，绕过",
+      "example": "The company tried to circumvent local zoning laws."
+    },
+    {
+      "word": "inadvertently",
+      "pos": "adv.",
+      "ipa": "/ˌɪnədˈvɜːrtntli/",
+      "meaning_zh": "无意地，不经意地",
+      "example": "He inadvertently deleted an important file."
+    },
+    {
+      "word": "ambiguous",
+      "pos": "adj.",
+      "ipa": "/æmˈbɪɡjuəs/",
+      "meaning_zh": "模棱两可的",
+      "example": "The instructions were completely ambiguous."
+    },
+    {
+      "word": "negligible",
+      "pos": "adj.",
+      "ipa": "/ˈneɡlɪdʒəbl/",
+      "meaning_zh": "微不足道的",
+      "example": "The financial cost of the error was negligible."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "By [doing sth], [subject] aim to [do sth]",
+    "explanation_zh": "用于表达通过某种手段或行动，来达到某个长远目标或意图的高级句型。",
+    "example": "By harnessing marine renewable energy, these startups aim to circumvent ecological degradation."
+  },
+  "quiz": [
+    {
+      "question": "What is one major advantage of floating datacenters compared to land-based ones?",
+      "options": [
+        "They completely eliminate all environmental risks.",
+        "They are powered by ocean energy and cooled by sea water.",
+        "They are strictly regulated by international treaties without loopholes.",
+        "They do not require any satellite communication."
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What is a primary ecological concern raised by marine expert Andrea Copping regarding ocean datacenters?",
+      "options": [
+        "They consume massive amounts of fresh groundwater.",
+        "They create excessive noise pollution that deafens humans on land.",
+        "They might disrupt whale migratory routes and leak harmful substances like ammonia.",
+        "They immediately melt polar ice caps."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think moving data centers to international waters is a viable long-term solution for the AI boom? Why or why not?",
+      "sample_answer": "While it offers relief to burdened land grids and utilizes clean wave energy, the lack of strict international regulation and potential risks to marine life make it a contentious strategy.",
+      "checklist": [
+        "Addresses regulatory challenges",
+        "Weighs energy benefits against ecological risks",
+        "Provides a well-supported conclusion"
+      ]
+    },
+    {
+      "question": "How can tech companies balance the skyrocketing energy demands of artificial intelligence with environmental preservation?",
+      "sample_answer": "Tech companies must invest heavily in renewable microgrids, optimize software efficiency, and closely collaborate with conservationists before deploying novel infrastructure.",
+      "checklist": [
+        "Discusses technological optimization",
+        "Mentions collaboration with environmental experts",
+        "Considers sustainable scaling"
+      ]
+    }
+  ]
+}

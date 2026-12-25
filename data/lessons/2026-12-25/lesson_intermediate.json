@@ -1,0 +1,284 @@
+{
+  "lesson_id": "2026-12-25_intermediate",
+  "date": "2026-12-25",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 221,
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+  "category": "Technology",
+  "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+  "audio_url": "./data/lessons/2026-12-25/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them.",
+      "translation_zh": "建造這些資料中心的企業表示，將資料中心搬到海上，可能是解決其在陸地上造成環境損害的方案。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Datacenters on US soil are largely powered by methane gas and guzzle huge amounts of fresh water for cooling.",
+      "translation_zh": "美國本土的資料中心大多靠甲烷氣體發電，並消耗大量淡水進行冷卻。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Floating datacenters, on the other hand, are powered by the ocean’s energy and cooled by sea water.",
+      "translation_zh": "相對地，浮動資料中心則利用海洋能源發電，並以海水進行冷卻。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "One company, Panthalassa, is building floating datacenters called nodes that generate energy using wave movement, similar to a hydroelectric dam.",
+      "translation_zh": "其中一家名為Panthalassa的公司正在建造稱為「節點」的浮動資料中心，利用類似水力發電水壩的海浪運動來產生能量。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "A pilot node recently completed initial trials in the Salish Sea and is expected to launch into the Pacific Ocean soon.",
+      "translation_zh": "一個試驗節點最近在薩利希海完成初步試驗，預計很快會在太平洋下水。",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Meanwhile, another startup named Drogue plans to repurpose ships to carry datacenters powered by ocean thermal energy conversion.",
+      "translation_zh": "同時，另一家名為Drogue的新創公司則計畫改造船隻，以承載利用海洋溫差發電的資料中心。",
+      "start_ms": 35000,
+      "end_ms": 42000
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "While these marine solutions bypass land-based energy grid constraints, experts warn they bring their own localized environmental risks.",
+      "translation_zh": "雖然這些海洋解決方案避開了陸地電網的限制，但專家警告它們會帶來自身的區域性環境風險。",
+      "start_ms": 42000,
+      "end_ms": 49000
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "For instance, using ammonia and petroleum lubricants could result in accidental chemical leaks that threaten marine life.",
+      "translation_zh": "例如，使用氨水和石油潤滑劑可能會導致意外的化學物質洩漏，威脅海洋生物。",
+      "start_ms": 49000,
+      "end_ms": 55630
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Furthermore, discharging deep-ocean water near the surface might alter local currents and release stored carbon into the atmosphere.",
+      "translation_zh": "此外，將深海水排放到接近表層處，可能會改變當地海流，並將儲存的碳釋放到大氣中。",
+      "start_ms": 55630,
+      "end_ms": 62630
+    },
+    {
+      "id": 10,
+      "paragraph_index": 3,
+      "text": "Conservationists are also concerned that large arrays of floating datacenters could disrupt the migration routes of whales and turtles.",
+      "translation_zh": "保育人士也擔心，大量部署在海上的浮動資料中心可能會干擾鯨魚和海龜的遷徙路線。",
+      "start_ms": 62630,
+      "end_ms": 69630
+    },
+    {
+      "id": 11,
+      "paragraph_index": 3,
+      "text": "Bright lights on offshore infrastructure might additionally attract and endanger seabirds through collisions.",
+      "translation_zh": "離岸基礎設施上的強光還可能吸引海鳥並因碰撞而使其陷入危險。",
+      "start_ms": 69630,
+      "end_ms": 74700
+    },
+    {
+      "id": 12,
+      "paragraph_index": 3,
+      "text": "Although company founders insist they will minimize these risks, regulatory oversight in international waters remains uncertain.",
+      "translation_zh": "儘管公司創辦人堅稱他們會將這些風險降到最低，但在國際水域中的法規監管仍然充滿不確定性。",
+      "start_ms": 74700,
+      "end_ms": 80940
+    }
+  ],
+  "glossary": {
+    "datacenter": {
+      "word": "datacenter",
+      "pos": "noun",
+      "ipa": "/ˈdeɪ.təˌsen.tɚ/",
+      "meaning_zh": "資料中心"
+    },
+    "methane": {
+      "word": "methane",
+      "pos": "noun",
+      "ipa": "/ˈmeθ.eɪn/",
+      "meaning_zh": "甲烷"
+    },
+    "guzzle": {
+      "word": "guzzle",
+      "pos": "verb",
+      "ipa": "/ˈɡʌz.əl/",
+      "meaning_zh": "狂飲；大量消耗"
+    },
+    "reservoir": {
+      "word": "reservoir",
+      "pos": "noun",
+      "ipa": "/ˈrez.ɚ.vwɑːr/",
+      "meaning_zh": "水庫；蓄水池"
+    },
+    "turbine": {
+      "word": "turbine",
+      "pos": "noun",
+      "ipa": "/ˈtɝː.baɪn/",
+      "meaning_zh": "渦輪機"
+    },
+    "enclosure": {
+      "word": "enclosure",
+      "pos": "noun",
+      "ipa": "/ɪnˈkloʊ.ʒɚ/",
+      "meaning_zh": "圍場；封閉空間"
+    },
+    "preliminary": {
+      "word": "preliminary",
+      "pos": "adjective",
+      "ipa": "/prɪˈlɪm.ə.ner.i/",
+      "meaning_zh": "初步的；預備的"
+    },
+    "obstruct": {
+      "word": "obstruct",
+      "pos": "verb",
+      "ipa": "/əbˈstrʌkt/",
+      "meaning_zh": "阻塞；阻礙"
+    },
+    "repurpose": {
+      "word": "repurpose",
+      "pos": "verb",
+      "ipa": "/ˌriːˈpɝː.pəs/",
+      "meaning_zh": "改變用途"
+    },
+    "desalination": {
+      "word": "desalination",
+      "pos": "noun",
+      "ipa": "/ˌdiːˌsæl.əˈneɪ.shən/",
+      "meaning_zh": "海水淡化"
+    },
+    "equatorial": {
+      "word": "equatorial",
+      "pos": "adjective",
+      "ipa": "/ˌiː.kwəˈtɔːr.i.əl/",
+      "meaning_zh": "赤道的"
+    },
+    "ammonia": {
+      "word": "ammonia",
+      "pos": "noun",
+      "ipa": "/əˈmoʊ.ni.ə/",
+      "meaning_zh": "氨；氨水"
+    },
+    "migratory": {
+      "word": "migratory",
+      "pos": "adjective",
+      "ipa": "/ˈmaɪ.ɡrə.tɔːr.i/",
+      "meaning_zh": "遷徙的"
+    },
+    "entanglement": {
+      "word": "entanglement",
+      "pos": "noun",
+      "ipa": "/ɪnˈtæŋ.ɡəl.mənt/",
+      "meaning_zh": "糾纏；纏繞"
+    },
+    "infrastructure": {
+      "word": "infrastructure",
+      "pos": "noun",
+      "ipa": "/ˈɪn.frəˌstrʌk.tʃɚ/",
+      "meaning_zh": "基礎設施"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "repurpose",
+      "pos": "verb",
+      "ipa": "/ˌriːˈpɝː.pəs/",
+      "meaning_zh": "改變用途",
+      "example": "The startup plans to repurpose old ships into ocean-powered datacenters."
+    },
+    {
+      "word": "preliminary",
+      "pos": "adjective",
+      "ipa": "/prɪˈlɪm.ə.ner.i/",
+      "meaning_zh": "初步的",
+      "example": "The pilot node successfully completed its preliminary trials in the sea."
+    },
+    {
+      "word": "obstruct",
+      "pos": "verb",
+      "ipa": "/əbˈstrʌkt/",
+      "meaning_zh": "阻礙；堵塞",
+      "example": "There are no continents to obstruct the powerful ocean waves in that region."
+    },
+    {
+      "word": "entanglement",
+      "pos": "noun",
+      "ipa": "/ɪnˈtæŋ.ɡəl.mənt/",
+      "meaning_zh": "纏繞",
+      "example": "Because the nodes do not use long cables, there is no risk of marine entanglement."
+    },
+    {
+      "word": "infrastructure",
+      "pos": "noun",
+      "ipa": "/ˈɪn.frəˌstrʌk.tʃɚ/",
+      "meaning_zh": "基礎設施",
+      "example": "Seabirds can sometimes collide with offshore industrial infrastructure."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "While + [clause], [clause]",
+    "explanation_zh": "用於表達對比或讓步，意指「雖然……但是……」，能有效串聯正反觀點。",
+    "example": "While these marine solutions bypass land-based grid constraints, experts warn they bring localized environmental risks."
+  },
+  "quiz": [
+    {
+      "question": "What is the primary power source for Panthalassa's floating datacenter nodes?",
+      "options": [
+        "Methane gas",
+        "Wave energy",
+        "Nuclear energy",
+        "Solar power"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What is one major environmental concern raised by Andrea Copping regarding ocean thermal energy conversion?",
+      "options": [
+        "Noise pollution destroying coral reefs",
+        "Accidental leaks of ammonia and petroleum lubricants",
+        "Excessive heating of the atmosphere by computers",
+        "Interference with satellite communications"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think moving datacenters to the ocean is a good solution for the AI boom? Why or why not?",
+      "sample_answer": "I think it is an innovative idea because it reduces fresh water usage and utilizes natural clean energy, but strict regulations are necessary to protect marine life.",
+      "checklist": [
+        "States a clear personal opinion",
+        "Weighs environmental benefits against potential risks",
+        "Mentions the need for regulation"
+      ]
+    },
+    {
+      "question": "What challenges might companies face when operating floating datacenters in international waters?",
+      "sample_answer": "Companies might face a lack of legal oversight and enforcement, making it harder to handle accidents like chemical spills or equipment failures.",
+      "checklist": [
+        "Identifies governance issues in international waters",
+        "Considers potential accidents or maintenance challenges"
+      ]
+    }
+  ]
+}
