@@ -47,6 +47,9 @@ class GlossaryEntry(BaseModel):
     pos: str
     ipa: str
     meaning_zh: str
+    example: str = Field(min_length=1)
+    usage_zh: str = Field(min_length=1)
+    collocations: list[str] = Field(min_length=1, max_length=3)
 
 
 class Sentence(BaseModel):
@@ -240,6 +243,9 @@ For each English sentence in paragraph_index, provide a Traditional Chinese tran
 paragraph_translation_zh at the same paragraph and sentence position.
 Return the structured result only.
 The glossary must contain exactly 15 distinct entries (the valid range is 15-25).
+For every glossary entry, include a clear English example sentence, a concise Traditional
+Chinese usage note, and 1-3 common English collocations. Keep the example and collocations
+appropriate to the word's meaning and level.
 
 Title: {candidate['title']}
 Source text: {candidate['text'][:8000]}
@@ -285,7 +291,9 @@ Source text: {candidate['text'][:8000]}
                     f"{prompt}\n\n"
                     "Your previous JSON failed validation. Return a complete corrected "
                     "JSON object that matches the schema. The glossary must contain "
-                    "exactly 15 distinct entries.\n"
+                    "exactly 15 distinct entries. Each glossary entry must also include "
+                    "an English example, a Traditional Chinese usage note, and 1-3 "
+                    "common collocations.\n"
                     f"Validation errors:\n{issues}\n\n"
                     f"Previous response:\n{response_text[:12000]}"
                 )

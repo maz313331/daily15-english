@@ -140,6 +140,22 @@ h2 { margin: 0 0 16px; }
   font-size: 0.9rem;
 }
 
+.audio-controls {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 -4px 14px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.97);
+  padding: 8px 4px;
+}
+
+.article-card { align-self: start; }
+
 .article-text {
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(1.08rem, 2vw, 1.22rem);
@@ -151,6 +167,7 @@ h2 { margin: 0 0 16px; }
   display: block;
   margin-bottom: 8px;
 }
+.article-text:not(.sentence-mode) p { margin-bottom: 18px; }
 .sentence-line {
   display: block;
 }
@@ -164,6 +181,7 @@ h2 { margin: 0 0 16px; }
   padding: 9px 12px;
   color: var(--muted);
 }
+.shadowing-progress[hidden] { display: none; }
 .shadowing-progress strong {
   color: var(--teal-dark);
   font-size: 1.08rem;
@@ -296,6 +314,30 @@ h2 { margin: 0 0 16px; }
   line-height: 1.5;
 }
 
+.glossary-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 7px;
+  margin-bottom: 4px;
+}
+
+.glossary-search input {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  color: var(--ink);
+  padding: 9px 10px;
+  font: inherit;
+}
+
+.glossary-search-hint {
+  min-height: 1.2em;
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
 .speech-install-help {
   margin: 0 0 12px;
   color: var(--ink);
@@ -343,6 +385,25 @@ h2 { margin: 0 0 16px; }
   background: #edf7f4;
   padding: 12px;
   line-height: 1.6;
+}
+
+.dictionary-definition + .dictionary-definition {
+  border-top: 1px solid var(--line);
+  padding-top: 4px;
+}
+
+.dictionary-source {
+  display: block;
+  margin-top: 10px;
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.dictionary-source a {
+  color: var(--teal-dark);
 }
 
 .vocabulary-grid {
@@ -655,6 +716,7 @@ h2 { margin: 0 0 16px; }
   gap: 8px;
   margin-top: 14px;
 }
+.audio-controls { margin-top: 0; }
 
 .speed-control, .loop-control {
   display: inline-flex;
@@ -847,5 +909,7 @@ textarea {
   .personalized-tasks { grid-template-columns: 1fr; }
   .phase { font-size: 0.82rem; }
   .phase span { display: block; margin: 0 0 3px; }
+  .audio-controls { top: 0; gap: 6px; }
+  .audio-controls button { padding: 8px 10px; }
   .start-button { right: 10px; bottom: 10px; }
 }

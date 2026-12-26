@@ -7,7 +7,7 @@
     <meta name="description" content="Daily15 English - 每天十五分鐘英文閱讀練習" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icons/daily15-192.png" />
-    <link rel="stylesheet" href="./styles.css?v=8" />
+    <link rel="stylesheet" href="./styles.css?v=9" />
     <title>Daily15 English</title>
   </head>
   <body>
@@ -61,8 +61,7 @@
               <span id="lessonDate"></span>
               <span id="wordCount"></span>
             </div>
-            <div id="shadowingProgress" class="shadowing-progress" aria-label="逐句跟讀進度"></div>
-            <div id="articleText" class="article-text"></div>
+            <div id="shadowingProgress" class="shadowing-progress" aria-label="逐句跟讀進度" hidden></div>
             <div class="audio-controls">
               <button id="listenButton" type="button" class="primary-button">朗讀文章</button>
               <button id="stopButton" type="button" class="secondary-button">停止朗讀</button>
@@ -81,11 +80,12 @@
                 循環跟讀
               </label>
             </div>
+            <div id="articleText" class="article-text"></div>
           </article>
 
           <aside class="card glossary-card">
             <p class="section-label">離線詞彙</p>
-            <p class="glossary-hint">使用右側詞彙表查看解釋與音標；跟讀練習以文章或單句朗讀為主。</p>
+            <p class="glossary-hint">點選詞彙，或選取文章中的單字後查詢。未收錄字會送至線上英文字典；只傳查詢單字與字典釋義，不傳整篇文章，結果會快取在本機。</p>
             <details class="speech-install-help">
               <summary>Android／iPhone 語音安裝步驟</summary>
               <div class="speech-install-steps">
@@ -107,6 +107,17 @@
                 <p>下載完成後重新開啟瀏覽器再試。語音清單與離線支援依裝置和系統版本而異。</p>
               </div>
             </details>
+            <form id="glossarySearchForm" class="glossary-search">
+              <input
+                id="glossarySearch"
+                type="search"
+                autocomplete="off"
+                aria-label="查詢文章單字"
+                placeholder="輸入或選取文章單字"
+              />
+              <button class="secondary-button" type="submit">查詢</button>
+            </form>
+            <p id="glossarySearchHint" class="glossary-search-hint" aria-live="polite"></p>
             <div id="glossaryList" class="glossary-list"></div>
             <div id="glossaryDetail" class="glossary-detail">點擊單字查看解釋</div>
           </aside>
@@ -141,7 +152,7 @@
         <div class="learning-dashboard">
           <article class="card dashboard-version">
             <p class="section-label">版本資訊</p>
-            <h2>Daily15 English <span id="appVersion">v1.8.0</span></h2>
+            <h2>Daily15 English <span id="appVersion">v1.10.0</span></h2>
             <p>本機優先學習系統｜成員、SRS 與草稿資料保存在此瀏覽器。</p>
           </article>
 
@@ -209,7 +220,7 @@
                   <li><strong>Item 7</strong> — 本週複習包：模糊單字、未完成跟讀與產出練習。</li>
                   <li><strong>Item 8</strong> — 閱讀錯題重現、個人徽章與個人等級。</li>
                   <li><strong>Item 9</strong> — 本機個人化題目生成與學習分析。</li>
-                  <li>單字與例句發音、逐句朗讀、逐句中譯對照。</li>
+                  <li>一般文章閱讀、逐句中譯與跟讀模式、文章單字離線查詢。</li>
                 </ul>
               </section>
               <section>
@@ -291,6 +302,6 @@
         </div>
       </div>
     </dialog>
-    <script src="./app.js?v=22"></script>
+    <script src="./app.js?v=25"></script>
   </body>
 </html>

@@ -20,6 +20,7 @@ const state = {
   members: ["default"],
   recallRevealed: new Set(),
   interests: [],
+  dictionarySearchId: 0,
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -388,6 +389,9 @@ async function loadLesson(tier = state.tier) {
   $("#translationButton").classList.remove("active");
   $("#translationButton").setAttribute("aria-pressed", "false");
   $("#translationButton").textContent = "逐句對照翻譯";
+  $("#glossarySearch").value = "";
+  $("#glossarySearchHint").textContent = "";
+  state.dictionarySearchId += 1;
   state.tier = tier;
   const lessonEntry = getPreferredLessonEntry();
   const tierPath = lessonEntry.tiers[tier];
@@ -418,12 +422,15 @@ function openSrsDatabase() {
     return Promise.reject(new Error("此瀏覽器不支援 IndexedDB，無法保存複習字庫。"));
   }
   return new Promise((resolve, reject) => {
-    const request = indexedDB.open("daily15-learning", 1);
+    const request = indexedDB.open("daily15-learning", 2);
     request.onupgradeneeded = () => {
       const database = request.result;
       if (!database.objectStoreNames.contains("srs")) {
         const store = database.createObjectStore("srs", { keyPath: "id" });
         store.createIndex("memberId", "memberId", { unique: false });
+      }
+      if (!database.objectStoreNames.contains("dictionary")) {
+        database.createObjectStore("dictionary", { keyPath: "id" });
       }
     };
     request.onsuccess = () => {
@@ -433,6 +440,53 @@ function openSrsDatabase() {
     };
     request.onerror = () => reject(request.error || new Error("無法開啟複習字庫。"));
   });
+}
+
+function readCachedDictionaryEntry(word) {
+  return openSrsDatabase().then((database) => new Promise((resolve, reject) => {
+    const transaction = database.transaction("dictionary", "readwrite");
+    const store = transaction.objectStore("dictionary");
+    const request = store.get(normalizeDictionaryTerm(word));
+    let result = null;
+
+    request.onsuccess = () => {
+      result = request.result || null;
+      if (result) {
+        result.lastUsedAt = Date.now();
+        store.put(result);
+      }
+    };
+    request.onerror = () => reject(request.error || new Error("無法讀取離線字典快取。"));
+    transaction.oncomplete = () => resolve(result);
+    transaction.onerror = () => reject(transaction.error || new Error("離線字典快取讀取失敗。"));
+    transaction.onabort = () => reject(transaction.error || new Error("離線字典快取讀取已取消。"));
+  }));
+}
+
+function saveCachedDictionaryEntry(entry) {
+  return openSrsDatabase().then((database) => new Promise((resolve, reject) => {
+    const transaction = database.transaction("dictionary", "readwrite");
+    const store = transaction.objectStore("dictionary");
+    const now = Date.now();
+    store.put({
+      ...entry,
+      id: normalizeDictionaryTerm(entry.queryWord),
+      cachedAt: now,
+      lastUsedAt: now,
+    });
+    const request = store.getAll();
+    request.onsuccess = () => {
+      const entries = request.result.sort(
+        (left, right) => (left.lastUsedAt || left.cachedAt) - (right.lastUsedAt || right.cachedAt)
+      );
+      entries.slice(0, Math.max(0, entries.length - 500))
+        .forEach((cachedEntry) => store.delete(cachedEntry.id));
+    };
+    request.onerror = () => reject(request.error || new Error("無法整理離線字典快取。"));
+    transaction.oncomplete = () => resolve();
+    transaction.onerror = () => reject(transaction.error || new Error("無法儲存離線字典快取。"));
+    transaction.onabort = () => reject(transaction.error || new Error("離線字典快取儲存已取消。"));
+  }));
 }
 
 async function getSrsCards() {
@@ -666,51 +720,68 @@ function checkPhase2Completion() {
 }
 
 function renderArticle() {
-  if (state.lesson.sentences?.length) {
-    const paragraphs = new Map();
-    state.lesson.sentences.forEach((sentence, index) => {
-      if (!paragraphs.has(sentence.paragraph_index)) paragraphs.set(sentence.paragraph_index, []);
-      paragraphs.get(sentence.paragraph_index).push({ sentence, index });
-    });
-    const shadowing = getShadowingProgress();
-    const completedCount = state.lesson.sentences.filter((sentence) =>
-      shadowing[String(sentence.id)]?.completed
-    ).length;
+  const sentences = state.lesson.sentences || [];
+  const articleText = $("#articleText");
+  const progress = $("#shadowingProgress");
+  progress.hidden = !state.translationVisible;
+  articleText.classList.toggle("sentence-mode", state.translationVisible);
 
-    $("#articleText").innerHTML = [...paragraphs.values()]
-      .map((paragraph) => `<p>${paragraph.map(({ sentence, index }) => `
-        <span class="sentence-row">
-          <span class="sentence-line">
-            <span class="sentence-text">${escapeHtml(sentence.text)}</span>
-            <button class="sentence-button" type="button" data-sentence-index="${index}" aria-label="朗讀第 ${index + 1} 句" title="朗讀句子">🔊</button>
-          </span>
-          ${sentence.translation_zh ? `<span class="sentence-translation"${state.translationVisible ? "" : " hidden"}>${escapeHtml(sentence.translation_zh)}</span>` : ""}
-          <span class="sentence-shadowing">
-            <button class="sentence-complete secondary-button" type="button" data-shadowing-index="${index}" ${shadowing[String(sentence.id)]?.completed ? "disabled" : ""}>
-              ${shadowing[String(sentence.id)]?.completed ? "✓ 已完成跟讀" : "完成跟讀"}
-            </button>
-            <span class="sentence-practice-count">練習 ${shadowing[String(sentence.id)]?.practices || 0} 次</span>
-          </span>
-        </span>
-      `).join(" ")}</p>`)
-      .join("");
-    $("#shadowingProgress").innerHTML = `
-      <strong>${completedCount} / ${state.lesson.sentences.length}</strong>
-      <span>句已完成跟讀</span>
-    `;
-    $("#shadowingProgress").classList.toggle("complete", completedCount === state.lesson.sentences.length);
-    $("#articleText").querySelectorAll(".sentence-button").forEach((button) => {
-      const index = Number(button.dataset.sentenceIndex);
-      button.addEventListener("click", () => speakSentence(state.lesson.sentences[index].text, button));
-    });
-    $("#articleText").querySelectorAll("[data-shadowing-index]").forEach((button) => {
-      button.addEventListener("click", () => {
-        const index = Number(button.dataset.shadowingIndex);
-        const sentence = state.lesson.sentences[index];
-        completeShadowingSentence(sentence.id);
-      });
-    });
+  if (!sentences.length) {
+    articleText.textContent = "目前教材沒有文章內容。";
+    progress.replaceChildren();
+    return;
   }
+
+  const paragraphs = new Map();
+  sentences.forEach((sentence, index) => {
+    if (!paragraphs.has(sentence.paragraph_index)) paragraphs.set(sentence.paragraph_index, []);
+    paragraphs.get(sentence.paragraph_index).push({ sentence, index });
+  });
+
+  if (!state.translationVisible) {
+    articleText.innerHTML = [...paragraphs.values()]
+      .map((paragraph) => `<p>${paragraph.map(({ sentence }) => escapeHtml(sentence.text)).join(" ")}</p>`)
+      .join("");
+    return;
+  }
+
+  const shadowing = getShadowingProgress();
+  const completedCount = sentences.filter((sentence) =>
+    shadowing[String(sentence.id)]?.completed
+  ).length;
+
+  articleText.innerHTML = [...paragraphs.values()]
+    .map((paragraph) => `<p>${paragraph.map(({ sentence, index }) => `
+      <span class="sentence-row">
+        <span class="sentence-line">
+          <span class="sentence-text">${escapeHtml(sentence.text)}</span>
+          <button class="sentence-button" type="button" data-sentence-index="${index}" aria-label="朗讀第 ${index + 1} 句" title="朗讀句子">🔊</button>
+        </span>
+        ${sentence.translation_zh ? `<span class="sentence-translation">${escapeHtml(sentence.translation_zh)}</span>` : ""}
+        <span class="sentence-shadowing">
+          <button class="sentence-complete secondary-button" type="button" data-shadowing-index="${index}" ${shadowing[String(sentence.id)]?.completed ? "disabled" : ""}>
+            ${shadowing[String(sentence.id)]?.completed ? "✓ 已完成跟讀" : "完成跟讀"}
+          </button>
+          <span class="sentence-practice-count">練習 ${shadowing[String(sentence.id)]?.practices || 0} 次</span>
+        </span>
+      </span>
+    `).join(" ")}</p>`)
+    .join("");
+  progress.innerHTML = `
+    <strong>${completedCount} / ${sentences.length}</strong>
+    <span>句已完成跟讀</span>
+  `;
+  progress.classList.toggle("complete", completedCount === sentences.length);
+  articleText.querySelectorAll(".sentence-button").forEach((button) => {
+    const index = Number(button.dataset.sentenceIndex);
+    button.addEventListener("click", () => speakSentence(sentences[index].text, button));
+  });
+  articleText.querySelectorAll("[data-shadowing-index]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const index = Number(button.dataset.shadowingIndex);
+      completeShadowingSentence(sentences[index].id);
+    });
+  });
 }
 
 function recordSentencePractice(sentenceId) {
@@ -747,21 +818,74 @@ function completeShadowingSentence(sentenceId) {
     : `已完成跟讀：${completedCount}/${state.lesson.sentences.length} 句`);
 }
 
-function showGlossaryEntry(key) {
-  const entry = state.lesson.glossary[key];
-  const vocabularyEntry = state.lesson.vocabulary?.find(
-    (item) => item.word.toLowerCase() === entry.word.toLowerCase()
-  );
-  const example = vocabularyEntry?.example || "";
+function normalizeDictionaryTerm(value) {
+  return String(value || "")
+    .trim()
+    .toLowerCase()
+    .replace(/[_-]+/g, " ")
+    .replace(/\s+/g, " ");
+}
+
+function dictionaryTermVariants(value) {
+  const normalized = normalizeDictionaryTerm(value);
+  const variants = new Set([normalized]);
+  const words = normalized.split(" ");
+  const lastWord = words.pop();
+  if (!lastWord) return variants;
+
+  const addVariant = (word) => variants.add([...words, word].join(" "));
+  const invariantWords = new Set(["news", "series", "species"]);
+  if (!invariantWords.has(lastWord) && /ies$/.test(lastWord) && lastWord.length > 3) {
+    addVariant(`${lastWord.slice(0, -3)}y`);
+  } else if (!invariantWords.has(lastWord) && /(ches|shes|xes|zes|sses)$/.test(lastWord)) {
+    addVariant(lastWord.slice(0, -2));
+  } else if (!invariantWords.has(lastWord) && /[^s]s$/.test(lastWord) && lastWord.length > 3) {
+    addVariant(lastWord.slice(0, -1));
+  }
+  if (/ied$/.test(lastWord) && lastWord.length > 4) {
+    addVariant(`${lastWord.slice(0, -3)}y`);
+  } else if (/ed$/.test(lastWord) && lastWord.length > 3) {
+    addVariant(lastWord.slice(0, -2));
+    addVariant(lastWord.slice(0, -1));
+  }
+  if (/ing$/.test(lastWord) && lastWord.length > 5) {
+    addVariant(lastWord.slice(0, -3));
+    addVariant(`${lastWord.slice(0, -3)}e`);
+  }
+  return variants;
+}
+
+function findArticleExample(word) {
+  const escaped = word.trim().split(/\s+/).map(escapeRegExp).join("\\s+");
+  if (!escaped) return "";
+  const pattern = new RegExp(`\\b${escaped}\\b`, "i");
+  return state.lesson.sentences?.find((sentence) => pattern.test(sentence.text))?.text || "";
+}
+
+function renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry) {
+  const entry = glossaryEntry || vocabularyEntry;
+  const word = entry?.word || searchTerm.trim();
+  const generatedExample = glossaryEntry?.example || vocabularyEntry?.example || "";
+  const example = generatedExample
+    || findArticleExample(searchTerm)
+    || findArticleExample(word);
+  const exampleLabel = generatedExample ? "課程 AI 例句" : "文章例句";
+  const collocations = Array.isArray(glossaryEntry?.collocations)
+    ? glossaryEntry.collocations.filter((item) => typeof item === "string" && item.trim())
+    : [];
+
   $("#glossaryDetail").innerHTML = `
-    <strong>${escapeHtml(entry.word)}</strong>
-    <span> · ${escapeHtml(entry.ipa)} · ${escapeHtml(entry.pos)}</span>
-    <p>${escapeHtml(entry.meaning_zh)}</p>
+    <strong>${escapeHtml(word)}</strong>
+    ${entry?.ipa || entry?.pos ? `<span> · ${escapeHtml(entry.ipa || "")} · ${escapeHtml(entry.pos || "")}</span>` : ""}
+    ${entry?.meaning_zh ? `<p><strong>字典解釋：</strong>${escapeHtml(entry.meaning_zh)}</p>` : ""}
+    ${glossaryEntry?.usage_zh ? `<p><strong>用法：</strong>${escapeHtml(glossaryEntry.usage_zh)}</p>` : ""}
+    ${collocations.length ? `<p><strong>常見搭配：</strong>${collocations.map(escapeHtml).join("；")}</p>` : ""}
+    ${example ? `<p><strong>${exampleLabel}：</strong><br>${escapeHtml(example)}</p>` : ""}
     <button id="pronounceGlossaryWord" class="secondary-button" type="button">🔊 唸單字</button>
     ${example ? `<button id="pronounceGlossaryExample" class="secondary-button" type="button">🔊 唸例句</button>` : ""}
     <button id="collectGlossaryWord" class="secondary-button" type="button">收藏單字</button>
   `;
-  $("#pronounceGlossaryWord").addEventListener("click", () => speakWord(entry.word));
+  $("#pronounceGlossaryWord").addEventListener("click", () => speakWord(word));
   if (example) {
     $("#pronounceGlossaryExample").addEventListener("click", () => {
       speakText(example, null, state.utteranceRate);
@@ -772,6 +896,226 @@ function showGlossaryEntry(key) {
   );
 }
 
+function safeHttpsUrl(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" ? url.href : "";
+  } catch {
+    return "";
+  }
+}
+
+function renderOnlineDictionaryEntry(entry, options = {}) {
+  const dictionaryExamples = entry.definitions.filter((item) => item.example);
+  const articleExample = dictionaryExamples.length
+    ? ""
+    : findArticleExample(entry.queryWord) || findArticleExample(entry.word);
+  const sourceLinks = (entry.sourceUrls || [])
+    .map((sourceUrl) => safeHttpsUrl(sourceUrl))
+    .filter(Boolean)
+    .map((sourceUrl) => `<a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">Wiktionary</a>`);
+  const licenseUrl = safeHttpsUrl(entry.license?.url);
+  const synonyms = [...new Set(entry.definitions.flatMap((item) => item.synonyms || []))]
+    .filter(Boolean)
+    .slice(0, 8);
+
+  $("#glossaryDetail").innerHTML = `
+    <strong>${escapeHtml(entry.word)}</strong>
+    ${entry.phonetic ? `<span> · ${escapeHtml(entry.phonetic)}</span>` : ""}
+    ${entry.definitions.map((item) => `
+      <section class="dictionary-definition">
+        <p><strong>${escapeHtml(item.partOfSpeech || "詞義")}：</strong>${escapeHtml(item.definition)}</p>
+        ${item.meaning_zh ? `<p><strong>參考中譯：</strong>${escapeHtml(item.meaning_zh)}</p>` : ""}
+        ${item.example ? `<p><strong>字典例句：</strong><br>${escapeHtml(item.example)}</p>` : ""}
+      </section>
+    `).join("")}
+    ${synonyms.length ? `<p><strong>同義詞：</strong>${synonyms.map(escapeHtml).join("、")}</p>` : ""}
+    ${articleExample ? `<p><strong>文章例句：</strong><br>${escapeHtml(articleExample)}</p>` : ""}
+    ${entry.translationWarning ? `<small>部分中文參考翻譯暫時無法取得，以上保留英文原義供參考。</small>` : ""}
+    <footer class="dictionary-source">
+      <span>字典資料：</span>
+      ${sourceLinks.length ? sourceLinks.join("、") : `<a href="https://dictionaryapi.dev/" target="_blank" rel="noopener noreferrer">Free Dictionary API</a>`}
+      ${entry.license?.name && licenseUrl ? ` · <a href="${escapeHtml(licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(entry.license.name)}</a>` : ""}
+      <br><span>中譯參考：<a href="https://mymemory.translated.net/" target="_blank" rel="noopener noreferrer">MyMemory</a></span>
+      ${options.cacheWarning ? `<br><span>${escapeHtml(options.cacheWarning)}</span>` : ""}
+      ${options.cached ? `<br><span>此結果已儲存在本機，可供離線查閱。</span>` : ""}
+    </footer>
+  `;
+}
+
+function renderUnlistedWord(searchTerm, message) {
+  const articleExample = findArticleExample(searchTerm);
+  $("#glossaryDetail").innerHTML = `
+    <strong>${escapeHtml(searchTerm)}</strong>
+    <p>${escapeHtml(message)}</p>
+    ${articleExample ? `<p><strong>文章例句：</strong><br>${escapeHtml(articleExample)}</p>` : ""}
+  `;
+}
+
+function fetchWithTimeout(url, timeoutMs = 2500) {
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+  return fetch(url, { cache: "no-store", signal: controller.signal })
+    .finally(() => clearTimeout(timeoutId));
+}
+
+async function fetchOnlineDictionaryEntry(word) {
+  const url = `https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word.toLowerCase())}`;
+  const response = await fetchWithTimeout(url);
+  if (response.status === 404) return null;
+  if (!response.ok) {
+    throw new Error(`英文字典服務回應 HTTP ${response.status}`);
+  }
+
+  const payload = await response.json();
+  const record = Array.isArray(payload)
+    ? payload.find((item) => normalizeDictionaryTerm(item.word) === normalizeDictionaryTerm(word))
+      || payload[0]
+    : null;
+  if (!record || !Array.isArray(record.meanings)) return null;
+
+  const definitions = record.meanings.flatMap((meaning) =>
+    (meaning.definitions || []).map((item) => ({
+      partOfSpeech: meaning.partOfSpeech || "",
+      definition: typeof item.definition === "string" ? item.definition.trim() : "",
+      example: typeof item.example === "string" ? item.example.trim() : "",
+      synonyms: [...new Set([
+        ...(meaning.synonyms || []),
+        ...(item.synonyms || []),
+      ])].filter((synonym) => typeof synonym === "string" && synonym.trim()).slice(0, 8),
+      meaning_zh: "",
+    }))
+  ).filter((item) => item.definition).slice(0, 5);
+  if (!definitions.length) return null;
+
+  return {
+    queryWord: word,
+    word: typeof record.word === "string" ? record.word : word,
+    phonetic: record.phonetic
+      || record.phonetics?.find((item) => item.text)?.text
+      || "",
+    definitions,
+    sourceUrls: Array.isArray(record.sourceUrls)
+      ? record.sourceUrls.filter((item) => typeof item === "string")
+      : [],
+    license: record.license && typeof record.license === "object"
+      ? {
+        name: typeof record.license.name === "string" ? record.license.name : "",
+        url: typeof record.license.url === "string" ? record.license.url : "",
+      }
+      : null,
+  };
+}
+
+async function translateDictionaryDefinition(definition) {
+  if (new TextEncoder().encode(definition).length > 500) return "";
+  const url = new URL("https://api.mymemory.translated.net/get");
+  url.searchParams.set("q", definition);
+  url.searchParams.set("langpair", "en|zh-TW");
+  const response = await fetchWithTimeout(url);
+  if (!response.ok) {
+    throw new Error(`中譯服務回應 HTTP ${response.status}`);
+  }
+  const result = await response.json();
+  if (result.responseStatus !== 200) {
+    throw new Error("中譯服務目前無法提供結果");
+  }
+  const match = Number(result.responseData?.match || 0);
+  return match >= 0.8 && typeof result.responseData?.translatedText === "string"
+    ? result.responseData.translatedText.trim()
+    : "";
+}
+
+async function addChineseDictionaryTranslations(entry) {
+  let translationWarning = entry.definitions.length > 3;
+  for (const definition of entry.definitions.slice(0, 3)) {
+    try {
+      definition.meaning_zh = await translateDictionaryDefinition(definition.definition);
+      if (!definition.meaning_zh) translationWarning = true;
+    } catch (error) {
+      console.error(error);
+      translationWarning = true;
+    }
+  }
+  entry.translationWarning = translationWarning;
+}
+
+async function showGlossaryEntry(searchTerm) {
+  const requestId = ++state.dictionarySearchId;
+  const searchVariants = dictionaryTermVariants(searchTerm);
+  const matchesSearch = (value) => searchVariants.has(normalizeDictionaryTerm(value));
+  const glossaryEntry = Object.entries(state.lesson.glossary || {})
+    .find(([key, entry]) =>
+      matchesSearch(key)
+      || matchesSearch(entry.word)
+    )?.[1];
+  const vocabularyEntry = state.lesson.vocabulary?.find(
+    (item) => matchesSearch(item.word)
+  );
+  const entry = glossaryEntry || vocabularyEntry;
+  if (entry) {
+    renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry);
+    $("#glossarySearchHint").textContent = `離線詞彙：${searchTerm}`;
+    return;
+  }
+
+  const queryWord = searchTerm.trim().replace(/^[^A-Za-z]+|[^A-Za-z'-]+$/g, "");
+  if (!/^[A-Za-z]+(?:[-'][A-Za-z]+)*$/.test(queryWord)) {
+    renderUnlistedWord(searchTerm, "本課離線詞彙未收錄此詞；線上字典目前支援單一英文單字查詢。");
+    return;
+  }
+
+  renderUnlistedWord(searchTerm, "離線詞彙未收錄，正在連線查詢字典……");
+  $("#glossarySearchHint").textContent = "將查詢單字送至線上英文字典；英文釋義會另取得參考中譯，結果快取於本機。";
+
+  let cachedEntry = null;
+  let cacheWarning = "";
+  try {
+    cachedEntry = await readCachedDictionaryEntry(queryWord);
+  } catch (error) {
+    console.error(error);
+    cacheWarning = "本機快取無法使用，此次查詢結果可能無法離線保存。";
+  }
+  if (requestId !== state.dictionarySearchId) return;
+  if (cachedEntry) {
+    renderOnlineDictionaryEntry(cachedEntry, { cached: true });
+    $("#glossarySearchHint").textContent = `離線字典快取：${queryWord}`;
+    return;
+  }
+
+  let onlineEntry;
+  try {
+    onlineEntry = await fetchOnlineDictionaryEntry(queryWord);
+  } catch (error) {
+    console.error(error);
+    if (requestId !== state.dictionarySearchId) return;
+    renderUnlistedWord(searchTerm, `線上字典查詢失敗：${error.message}`);
+    $("#glossarySearchHint").textContent = "查詢失敗；請確認網路後重試。";
+    showToast("線上字典查詢失敗");
+    return;
+  }
+  if (requestId !== state.dictionarySearchId) return;
+  if (!onlineEntry) {
+    renderUnlistedWord(searchTerm, "本課離線詞彙與線上字典都未收錄此字。");
+    $("#glossarySearchHint").textContent = "沒有找到字典資料。";
+    return;
+  }
+
+  await addChineseDictionaryTranslations(onlineEntry);
+  if (requestId !== state.dictionarySearchId) return;
+  try {
+    await saveCachedDictionaryEntry(onlineEntry);
+  } catch (error) {
+    console.error(error);
+    cacheWarning = "本次結果未能保存至本機，離線時無法查閱。";
+  }
+  if (requestId !== state.dictionarySearchId) return;
+  renderOnlineDictionaryEntry(onlineEntry, { cacheWarning });
+  $("#glossarySearchHint").textContent = cacheWarning
+    ? "線上查詢完成，但無法儲存離線快取。"
+    : `線上查詢完成並已快取：${queryWord}`;
+}
+
 function renderGlossary() {
   const entries = Object.entries(state.lesson.glossary);
   $("#glossaryList").innerHTML = entries.map(([key, entry]) => `
@@ -780,11 +1124,34 @@ function renderGlossary() {
     </button>
   `).join("");
   $("#glossaryDetail").textContent = "點擊單字查看解釋";
+  $("#glossarySearchHint").textContent =
+    "先查本課離線詞彙；未收錄時會線上查詢單字並快取結果。";
 
   document.querySelectorAll(".glossary-word").forEach((button) => {
-    button.addEventListener("click", () => showGlossaryEntry(button.dataset.word));
+    button.addEventListener("click", () => {
+      const entry = state.lesson.glossary[button.dataset.word];
+      $("#glossarySearch").value = entry.word;
+      showGlossaryEntry(entry.word).catch(handleDictionaryLookupError);
+    });
   });
 }
+
+function handleDictionaryLookupError(error) {
+  console.error(error);
+  showToast(`字典查詢發生錯誤：${error.message || "請稍後再試"}`);
+}
+
+document.addEventListener("selectionchange", () => {
+  const selection = window.getSelection();
+  const anchor = selection?.anchorNode;
+  if (!selection || selection.isCollapsed || !anchor || !$("#articleText").contains(anchor)) return;
+
+  const selectedText = selection.toString().trim();
+  if (/^[A-Za-z][A-Za-z\s'-]{0,59}$/.test(selectedText)) {
+    $("#glossarySearch").value = selectedText;
+    $("#glossarySearchHint").textContent = "已帶入選取內容，按「查詢」查看離線詞彙。";
+  }
+});
 
 function renderQuiz() {
   $("#quiz").innerHTML = state.lesson.quiz.map((item, index) => `
@@ -2154,18 +2521,26 @@ $("#translationButton").addEventListener("click", () => {
   state.translationVisible = !state.translationVisible;
   $("#translationButton").classList.toggle("active", state.translationVisible);
   $("#translationButton").setAttribute("aria-pressed", String(state.translationVisible));
-  $("#articleText").querySelectorAll(".sentence-translation").forEach((translation) => {
-    translation.hidden = !state.translationVisible;
-  });
-  $("#translationButton").textContent = state.translationVisible ? "隱藏逐句翻譯" : "逐句對照翻譯";
+  $("#translationButton").textContent = state.translationVisible ? "一般文章閱讀" : "逐句對照翻譯";
+  renderArticle();
   if (state.translationVisible) {
-    const translatedCount = $("#articleText").querySelectorAll(".sentence-translation").length;
+    const translatedCount = state.lesson.sentences
+      .filter((sentence) => sentence.translation_zh).length;
     showToast(
       translatedCount
-        ? "中文翻譯已顯示在每句英文下方"
-        : "本課程目前沒有逐句翻譯資料"
+        ? "已切換逐句對照與跟讀模式"
+        : "本課程目前沒有逐句翻譯資料，仍可進行跟讀"
     );
   }
+});
+$("#glossarySearchForm").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const searchTerm = $("#glossarySearch").value.trim();
+  if (!searchTerm) {
+    showToast("請輸入或選取文章中的英文單字");
+    return;
+  }
+  showGlossaryEntry(searchTerm).catch(handleDictionaryLookupError);
 });
 $("#stopButton").addEventListener("click", () => {
   window.speechSynthesis?.cancel();

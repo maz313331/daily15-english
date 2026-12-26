@@ -31,6 +31,9 @@ def sample_draft() -> pipeline.LessonDraft:
                 "pos": "noun",
                 "ipa": "/tɜːm/",
                 "meaning_zh": "詞語",
+                "example": "A useful term in this sentence.",
+                "usage_zh": "用於表示一個概念。",
+                "collocations": ["common term"],
             }
             for index in range(15)
         },
@@ -90,6 +93,37 @@ class GeminiGenerationTests(unittest.TestCase):
         self.assertEqual(
             [sentence["translation_zh"] for sentence in lesson["sentences"][:2]],
             ["第一句。", "第二句！"],
+        )
+        pipeline.validate_lesson(lesson)
+
+    def test_build_lesson_preserves_glossary_usage_metadata(self):
+        draft = sample_draft()
+        draft.glossary["term0"].example = "The term appears in this example."
+        draft.glossary["term0"].usage_zh = "用於說明一個概念。"
+        draft.glossary["term0"].collocations = ["common term", "technical term"]
+
+        lesson = pipeline.build_lesson(
+            "2026-12-21",
+            "basic",
+            {"url": "https://example.com/article", "category": "technology"},
+            draft,
+        )
+
+        self.assertEqual(
+            lesson["glossary"]["term0"],
+            {
+                "word": "term0",
+                "pos": "noun",
+                "ipa": "/tɜːm/",
+                "meaning_zh": "詞語",
+                "example": "The term appears in this example.",
+                "usage_zh": "用於說明一個概念。",
+                "collocations": ["common term", "technical term"],
+            },
+        )
+        self.assertEqual(
+            lesson["glossary"]["term1"]["example"],
+            "A useful term in this sentence.",
         )
         pipeline.validate_lesson(lesson)
 
