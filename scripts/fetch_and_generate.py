@@ -22,12 +22,30 @@ LESSONS_DIR = DATA_DIR / "lessons"
 TMP_DIR = ROOT / ".tmp"
 TZ = ZoneInfo("Asia/Taipei")
 
-RSS_FEEDS = [
-    "https://feeds.bbci.co.uk/news/technology/rss.xml",
-    "https://feeds.npr.org/1007/rss.xml",
-    "https://www.theguardian.com/uk/technology/rss",
-    "https://news.mit.edu/topic/mitarticles",
-]
+TOPIC_FEEDS = {
+    "technology": (
+        "https://feeds.bbci.co.uk/news/technology/rss.xml",
+        "https://feeds.npr.org/1007/rss.xml",
+        "https://www.theguardian.com/uk/technology/rss",
+        "https://news.mit.edu/topic/mitarticles",
+    ),
+    "work": (
+        "https://feeds.bbci.co.uk/news/business/rss.xml",
+        "https://www.theguardian.com/uk/business/rss",
+    ),
+    "social": (
+        "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "https://www.theguardian.com/society/rss",
+    ),
+    "health": (
+        "https://feeds.bbci.co.uk/news/health/rss.xml",
+        "https://www.theguardian.com/lifeandstyle/health-and-wellbeing/rss",
+    ),
+    "environment": (
+        "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+        "https://www.theguardian.com/environment/rss",
+    ),
+}
 
 TIER_CONFIG = {
     "basic": ("A2-B1", "A2-B1 vocabulary, short clear sentences, and common explanations."),
@@ -143,34 +161,54 @@ def extract_article(entry) -> str:
     return text
 
 
-def find_candidates() -> list[dict]:
+def topic_rotation_for_day(day: datetime) -> tuple[str, ...]:
+    topics = tuple(TOPIC_FEEDS)
+    offset = day.date().toordinal() % len(topics)
+    return topics[offset:] + topics[:offset]
+
+
+def find_candidates(now: datetime | None = None) -> list[dict]:
+    now = now or datetime.now(TZ)
     history_path = DATA_DIR / "history_urls.json"
     history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else []
-    cutoff_24 = datetime.now(TZ) - timedelta(hours=24)
-    cutoff_72 = datetime.now(TZ) - timedelta(hours=72)
-    candidates_24 = []
-    candidates_72 = []
+    cutoff_24 = now - timedelta(hours=24)
+    cutoff_72 = now - timedelta(hours=72)
+    candidates_by_topic = {}
+    seen_links = set(history)
 
-    for feed_url in RSS_FEEDS:
-        feed = feedparser.parse(feed_url)
-        for entry in feed.entries:
-            link = entry.get("link")
-            if not link or link in history:
-                continue
-            parsed = entry.get("published_parsed") or entry.get("updated_parsed")
-            published = datetime(*parsed[:6], tzinfo=TZ) if parsed else datetime.now(TZ)
-            text = extract_article(entry)
-            if word_count(text) < 180:
-                continue
-            candidate = {"title": entry.get("title", "Untitled"), "url": link, "text": text[:9000], "category": "Technology"}
-            if published >= cutoff_24:
-                candidates_24.append(candidate)
-            elif published >= cutoff_72:
-                candidates_72.append(candidate)
+    for topic, feed_urls in TOPIC_FEEDS.items():
+        candidates_24 = []
+        candidates_72 = []
+        for feed_url in feed_urls:
+            feed = feedparser.parse(feed_url)
+            for entry in feed.entries:
+                link = entry.get("link")
+                if not link or link in seen_links:
+                    continue
+                parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+                published = datetime(*parsed[:6], tzinfo=TZ) if parsed else now
+                text = extract_article(entry)
+                if word_count(text) < 180:
+                    continue
+                seen_links.add(link)
+                candidate = {
+                    "title": entry.get("title", "Untitled"),
+                    "url": link,
+                    "text": text[:9000],
+                    "category": topic,
+                }
+                if published >= cutoff_24:
+                    candidates_24.append(candidate)
+                elif published >= cutoff_72:
+                    candidates_72.append(candidate)
+        candidates_by_topic[topic] = candidates_24 or candidates_72
 
-    pool = candidates_24 or candidates_72
-    random.shuffle(pool)
-    return pool[:3]
+    for topic in topic_rotation_for_day(now):
+        pool = candidates_by_topic[topic]
+        if pool:
+            random.shuffle(pool)
+            return pool[:3]
+    return []
 
 
 def gemini_status_code(error: BaseException) -> str | None:

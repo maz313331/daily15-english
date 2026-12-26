@@ -1,5 +1,6 @@
 import json
 import unittest
+from datetime import datetime
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
@@ -72,6 +73,42 @@ def sample_draft() -> pipeline.LessonDraft:
 
 
 class GeminiGenerationTests(unittest.TestCase):
+    def test_topic_rotation_advances_daily_through_all_categories(self):
+        first_day = datetime(2026, 12, 26, tzinfo=pipeline.TZ)
+        first_rotation = pipeline.topic_rotation_for_day(first_day)
+        next_rotation = pipeline.topic_rotation_for_day(
+            datetime(2026, 12, 27, tzinfo=pipeline.TZ)
+        )
+
+        self.assertEqual(set(first_rotation), set(pipeline.TOPIC_FEEDS))
+        self.assertEqual(next_rotation, first_rotation[1:] + first_rotation[:1])
+
+    def test_find_candidates_falls_back_to_next_topic_and_tags_candidate(self):
+        now = datetime(2026, 12, 26, 12, tzinfo=pipeline.TZ)
+        rotation = pipeline.topic_rotation_for_day(now)
+        next_topic = rotation[1]
+        article = {
+            "title": "A recent article",
+            "link": "https://example.com/article",
+        }
+
+        def parse_feed(url):
+            topic = next(
+                topic
+                for topic, urls in pipeline.TOPIC_FEEDS.items()
+                if url in urls
+            )
+            return SimpleNamespace(entries=[article] if topic == next_topic else [])
+
+        with (
+            patch.object(pipeline.feedparser, "parse", side_effect=parse_feed),
+            patch.object(pipeline, "extract_article", return_value="word " * 200),
+        ):
+            candidates = pipeline.find_candidates(now)
+
+        self.assertEqual(len(candidates), 1)
+        self.assertEqual(candidates[0]["category"], next_topic)
+
     def test_configured_models_include_current_flash_fallback(self):
         self.assertEqual(
             pipeline.GEMINI_MODELS,

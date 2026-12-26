@@ -74,17 +74,41 @@ const INTEREST_KEYWORDS = {
   environment: ["environment", "climate", "energy", "solar", "craft", "sustainable"],
 };
 
+function lessonMatchesInterest(lesson, interest) {
+  const category = String(lesson.category || "").toLowerCase();
+  if (category === interest) return true;
+  const text = `${category} ${lesson.title || ""}`.toLowerCase();
+  return (INTEREST_KEYWORDS[interest] || []).some((keyword) => text.includes(keyword));
+}
+
 function lessonInterestScore(lesson) {
   const text = `${lesson.category || ""} ${lesson.title || ""}`.toLowerCase();
+  const category = String(lesson.category || "").toLowerCase();
   return state.interests.reduce((score, interest) => {
     const keywords = INTEREST_KEYWORDS[interest] || [];
-    return score + keywords.filter((keyword) => text.includes(keyword)).length;
+    return score
+      + (category === interest ? 1 : 0)
+      + keywords.filter((keyword) => text.includes(keyword)).length;
   }, 0);
+}
+
+function dailyInterestForDate(interests, date = new Date()) {
+  if (!interests.length) return null;
+  const localDay = Math.floor(
+    Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000
+  );
+  return interests[localDay % interests.length];
 }
 
 function getPreferredLessonEntry() {
   if (!state.index?.lessons?.length) throw new Error("找不到可用教材。");
   if (!state.interests.length) return state.index.lessons[0];
+  const dailyInterest = dailyInterestForDate(state.interests);
+  const matchingLessons = state.index.lessons
+    .filter((lesson) => lessonMatchesInterest(lesson, dailyInterest))
+    .sort((left, right) => String(right.date).localeCompare(String(left.date)));
+  if (matchingLessons.length) return matchingLessons[0];
+
   return [...state.index.lessons]
     .sort((left, right) => {
       const scoreDiff = lessonInterestScore(right) - lessonInterestScore(left);
