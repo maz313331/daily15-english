@@ -1,0 +1,285 @@
+{
+  "lesson_id": "2026-12-26_basic",
+  "date": "2026-12-26",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 147,
+  "source_url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+  "category": "Technology",
+  "title": "Floating Drones Clean US Lakes Using UV Light",
+  "audio_url": "./data/lessons/2026-12-26/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Harmful algae are a big problem in US lakes during hot summer months.",
+      "translation_zh": "有害藻類是美國湖泊在炎熱夏季時的一大問題。",
+      "start_ms": 0,
+      "end_ms": 5070
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "They kill fish and make the water dangerous for people and pets.",
+      "translation_zh": "它們會殺死魚類，並使水對人類和寵物造成危險。",
+      "start_ms": 5070,
+      "end_ms": 9750
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Usually, cities use toxic chemicals to clean the water.",
+      "translation_zh": "通常，城市會使用有毒化學物質來淨化水質。",
+      "start_ms": 9750,
+      "end_ms": 13260
+    },
+    {
+      "id": 4,
+      "paragraph_index": 0,
+      "text": "Now, a startup company called Caddis Technologies has a better way.",
+      "translation_zh": "現在，一家名為卡迪斯技術的新創公司有了一個更好的方法。",
+      "start_ms": 13260,
+      "end_ms": 17550
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "The company made a floating drone that uses ultraviolet (UV) light to destroy the algae.",
+      "translation_zh": "該公司製造了一款漂浮無人機，利用紫外線（UV）光來消滅藻類。",
+      "start_ms": 17550,
+      "end_ms": 23400
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "The drone takes in lake water, cleans it with UV light, and puts it back right away.",
+      "translation_zh": "無人機能吸入湖水，用紫外線殺菌淨化，然後立即將水排回。",
+      "start_ms": 23400,
+      "end_ms": 30030
+    },
+    {
+      "id": 7,
+      "paragraph_index": 1,
+      "text": "It does not use any chemicals or create waste.",
+      "translation_zh": "它不使用任何化學物質，也不產生廢棄物。",
+      "start_ms": 30030,
+      "end_ms": 33540
+    },
+    {
+      "id": 8,
+      "paragraph_index": 1,
+      "text": "One drone can clean thousands of litres of water every hour.",
+      "translation_zh": "一台無人機能每小時淨化數千公升的水。",
+      "start_ms": 33540,
+      "end_ms": 37830
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Last summer, a park in Cleveland used one of these drones on a public pond.",
+      "translation_zh": "去年夏天，克利夫蘭的一個公園在一個公共池塘上使用了這種無人機。",
+      "start_ms": 37830,
+      "end_ms": 43680
+    },
+    {
+      "id": 10,
+      "paragraph_index": 2,
+      "text": "The park workers saw an 80 percent drop in chemical use.",
+      "translation_zh": "公園工作人員發現化學品的使用量下降了百分之八十。",
+      "start_ms": 43680,
+      "end_ms": 47580
+    },
+    {
+      "id": 11,
+      "paragraph_index": 2,
+      "text": "The drone also checks water temperature and clarity while it works.",
+      "translation_zh": "無人機在工作同時還能檢測水溫和水質清澈度。",
+      "start_ms": 47580,
+      "end_ms": 51870
+    },
+    {
+      "id": 12,
+      "paragraph_index": 2,
+      "text": "Park leaders are very happy and plan to use the drones again next year.",
+      "translation_zh": "公園負責人非常滿意，並計劃明年再次使用這些無人機。",
+      "start_ms": 51870,
+      "end_ms": 57330
+    }
+  ],
+  "glossary": {
+    "drone": {
+      "word": "drone",
+      "pos": "noun",
+      "ipa": "/droʊn/",
+      "meaning_zh": "無人機"
+    },
+    "algae": {
+      "word": "algae",
+      "pos": "noun",
+      "ipa": "/ˈældʒi/",
+      "meaning_zh": "藻類"
+    },
+    "startup": {
+      "word": "startup",
+      "pos": "noun",
+      "ipa": "/ˈstɑːrtʌp/",
+      "meaning_zh": "新創公司"
+    },
+    "chemical": {
+      "word": "chemical",
+      "pos": "noun",
+      "ipa": "/ˈkɛmɪkəl/",
+      "meaning_zh": "化學物質"
+    },
+    "waste": {
+      "word": "waste",
+      "pos": "noun",
+      "ipa": "/weɪst/",
+      "meaning_zh": "廢棄物"
+    },
+    "destroy": {
+      "word": "destroy",
+      "pos": "verb",
+      "ipa": "/dɪˈstrɔɪ/",
+      "meaning_zh": "破壞、消滅"
+    },
+    "toxic": {
+      "word": "toxic",
+      "pos": "adjective",
+      "ipa": "/ˈtɑːksɪk/",
+      "meaning_zh": "有毒的"
+    },
+    "clarity": {
+      "word": "clarity",
+      "pos": "noun",
+      "ipa": "/ˈklærəti/",
+      "meaning_zh": "清晰度、清澈度"
+    },
+    "reduce": {
+      "word": "reduce",
+      "pos": "verb",
+      "ipa": "/rɪˈduːs/",
+      "meaning_zh": "減少"
+    },
+    "pond": {
+      "word": "pond",
+      "pos": "noun",
+      "ipa": "/pɑːnd/",
+      "meaning_zh": "池塘"
+    },
+    "public": {
+      "word": "public",
+      "pos": "adjective",
+      "ipa": "/ˈpʌblɪk/",
+      "meaning_zh": "公共的"
+    },
+    "drop": {
+      "word": "drop",
+      "pos": "noun",
+      "ipa": "/drɑːp/",
+      "meaning_zh": "下降"
+    },
+    "temperature": {
+      "word": "temperature",
+      "pos": "noun",
+      "ipa": "/ˈtɛmprətʃər/",
+      "meaning_zh": "溫度"
+    },
+    "leader": {
+      "word": "leader",
+      "pos": "noun",
+      "ipa": "/ˈliːdər/",
+      "meaning_zh": "領導者"
+    },
+    "plan": {
+      "word": "plan",
+      "pos": "verb",
+      "ipa": "/plæn/",
+      "meaning_zh": "計劃"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "drone",
+      "pos": "noun",
+      "ipa": "/droʊn/",
+      "meaning_zh": "無人機",
+      "example": "The drone flew over the lake to check the water."
+    },
+    {
+      "word": "algae",
+      "pos": "noun",
+      "ipa": "/ˈældʒi/",
+      "meaning_zh": "藻類",
+      "example": "Green algae can make the water unsafe for fish."
+    },
+    {
+      "word": "startup",
+      "pos": "noun",
+      "ipa": "/ˈstɑːrtʌp/",
+      "meaning_zh": "新創公司",
+      "example": "A small startup created the new cleaning machine."
+    },
+    {
+      "word": "chemical",
+      "pos": "noun",
+      "ipa": "/ˈkɛmɪkəl/",
+      "meaning_zh": "化學物質",
+      "example": "We should try to use fewer chemicals in nature."
+    },
+    {
+      "word": "destroy",
+      "pos": "verb",
+      "ipa": "/dɪˈstrɔɪ/",
+      "meaning_zh": "消滅、破壞",
+      "example": "The UV light helps destroy harmful bacteria."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "used to + verb",
+    "explanation_zh": "用來表達某物被拿來做什麼用途。",
+    "example": "The drone is used to clean lake water."
+  },
+  "quiz": [
+    {
+      "question": "What do the floating drones use to clean the water?",
+      "options": [
+        "Toxic chemicals",
+        "UV light",
+        "Salt water",
+        "Hot air"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How did the park in Cleveland benefit from the drone?",
+      "options": [
+        "It used 80 percent fewer chemicals.",
+        "It made the pond deeper.",
+        "It caught more fish.",
+        "It stopped the rain."
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think using robots to clean nature is a good idea? Why?",
+      "sample_answer": "Yes, I think it is a great idea because robots do not pollute the environment like chemicals do.",
+      "checklist": [
+        "States a clear opinion",
+        "Gives a reason using because",
+        "Uses simple A2-B1 grammar"
+      ]
+    },
+    {
+      "question": "How can people help keep local lakes and rivers clean?",
+      "sample_answer": "People can stop throwing trash in the water and use fewer plastic bags.",
+      "checklist": [
+        "Suggests a practical action",
+        "Uses everyday vocabulary",
+        "Keeps sentences short and clear"
+      ]
+    }
+  ]
+}

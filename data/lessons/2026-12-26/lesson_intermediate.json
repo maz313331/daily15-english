@@ -1,0 +1,261 @@
+{
+  "lesson_id": "2026-12-26_intermediate",
+  "date": "2026-12-26",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 175,
+  "source_url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+  "category": "Technology",
+  "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+  "audio_url": "./data/lessons/2026-12-26/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "In a small office in Ohio, a startup called Caddis Technologies has developed an autonomous drone that uses ultraviolet light to destroy harmful algal blooms.",
+      "translation_zh": "在俄亥俄州的一间小办公室里，一家名为Caddis Technologies的新创公司开发了一种自主无人机，利用紫外线来消灭有害的藻华。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "These widespread green slicks pose a significant danger to aquatic life, pets, and humans alike.",
+      "translation_zh": "这些大面积扩散的绿膜对水生生物、宠物和人类都构成了重大威胁。",
+      "start_ms": 7000,
+      "end_ms": 12850
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Unlike traditional methods that rely on toxic chemicals, this innovative device simply sucks in lake water, treats it with UV light, and immediately returns it clean.",
+      "translation_zh": "与依赖有毒化学物质的传统方法不同，这种创新设备只需吸入湖水，用紫外线进行处理，然后立即将其干净地排出。",
+      "start_ms": 12850,
+      "end_ms": 19850
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Harmful algal blooms have become a major crisis across the US Midwest and the Great Lakes region.",
+      "translation_zh": "有害藻华已成为美国中西部和五大湖区的一场重大危机。",
+      "start_ms": 19850,
+      "end_ms": 26480
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Driven by climate change, intensive agriculture, and fertilizer runoff, these toxic growths thrive during hot summer months.",
+      "translation_zh": "在气候变化、集约化农业和肥料径流的推动下，这些有毒的植物在炎热的夏季大量繁殖。",
+      "start_ms": 26480,
+      "end_ms": 33110
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "They threaten drinking water sources for hundreds of thousands of residents and cause massive financial losses in property values and tourism.",
+      "translation_zh": "它们威胁着数十万居民的饮用水源，并导致房地产价值和旅游业遭受巨大的经济损失。",
+      "start_ms": 33110,
+      "end_ms": 40110
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Recently, local parks departments have started contracting with Caddis to clean public ponds.",
+      "translation_zh": "最近，当地公园部门开始与Caddis签约，以清理公共池塘。",
+      "start_ms": 40110,
+      "end_ms": 45180
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "In tests, the UV drones achieved an 80% reduction in chemical cleaning agents while simultaneously gathering essential water quality data.",
+      "translation_zh": "在测试中，紫外线无人机使化学清洁剂的使用量减少了80%，同时还收集了重要的水质数据。",
+      "start_ms": 45180,
+      "end_ms": 52180
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Powered by batteries and solar panels, these eco-friendly drones can operate continuously, offering cities a promising, chemical-free solution to fight water pollution.",
+      "translation_zh": "这些环保无人机由电池和太阳能电池板供电，可以连续运行，为城市应对水污染提供了一种充满希望且无化学物质的解决方案。",
+      "start_ms": 52180,
+      "end_ms": 59180
+    }
+  ],
+  "glossary": {
+    "startup": {
+      "word": "startup",
+      "pos": "noun",
+      "ipa": "/ˈstɑːrtʌp/",
+      "meaning_zh": "新创公司"
+    },
+    "autonomous": {
+      "word": "autonomous",
+      "pos": "adjective",
+      "ipa": "/ɔːˈtɑːnəməs/",
+      "meaning_zh": "自主的"
+    },
+    "algal": {
+      "word": "algal",
+      "pos": "adjective",
+      "ipa": "/ˈælɡəl/",
+      "meaning_zh": "藻类的"
+    },
+    "bloom": {
+      "word": "bloom",
+      "pos": "noun",
+      "ipa": "/bluːm/",
+      "meaning_zh": "开花，在此指水华/藻华"
+    },
+    "aquatic": {
+      "word": "aquatic",
+      "pos": "adjective",
+      "ipa": "/əˈkwætɪk/",
+      "meaning_zh": "水生的"
+    },
+    "dispense": {
+      "word": "dispense",
+      "pos": "verb",
+      "ipa": "/dɪˈspens/",
+      "meaning_zh": "分配，排出"
+    },
+    "agriculture": {
+      "word": "agriculture",
+      "pos": "noun",
+      "ipa": "/ˈæɡrɪkʌltʃər/",
+      "meaning_zh": "农业"
+    },
+    "runoff": {
+      "word": "runoff",
+      "pos": "noun",
+      "ipa": "/ˈrʌnɔːf/",
+      "meaning_zh": "径流"
+    },
+    "purification": {
+      "word": "purification",
+      "pos": "noun",
+      "ipa": "/ˌpjʊrɪfɪˈkeɪʃn/",
+      "meaning_zh": "净化"
+    },
+    "contract": {
+      "word": "contract",
+      "pos": "verb",
+      "ipa": "/ˈkɑːntrækt/",
+      "meaning_zh": "订契约，签约"
+    },
+    "reduction": {
+      "word": "reduction",
+      "pos": "noun",
+      "ipa": "/rɪˈdʌkʃn/",
+      "meaning_zh": "减少"
+    },
+    "agent": {
+      "word": "agent",
+      "pos": "noun",
+      "ipa": "/ˈeɪdʒənt/",
+      "meaning_zh": "药剂，代理商"
+    },
+    "deploy": {
+      "word": "deploy",
+      "pos": "verb",
+      "ipa": "/dɪˈplɔɪ/",
+      "meaning_zh": "部署，调度"
+    },
+    "buoyancy": {
+      "word": "buoyancy",
+      "pos": "noun",
+      "ipa": "/ˈbɔɪənsi/",
+      "meaning_zh": "浮力"
+    },
+    "innovative": {
+      "word": "innovative",
+      "pos": "adjective",
+      "ipa": "/ˈɪnəveɪtɪv/",
+      "meaning_zh": "创新的"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "autonomous",
+      "pos": "adjective",
+      "ipa": "/ɔːˈtɑːnəməs/",
+      "meaning_zh": "自主的",
+      "example": "The factory uses autonomous robots to transport goods."
+    },
+    {
+      "word": "dispense",
+      "pos": "verb",
+      "ipa": "/dɪˈspens/",
+      "meaning_zh": "分发，排出",
+      "example": "The machine dispenses clean water instantly."
+    },
+    {
+      "word": "agriculture",
+      "pos": "noun",
+      "ipa": "/ˈæɡrɪkʌltʃər/",
+      "meaning_zh": "农业",
+      "example": "Modern agriculture relies heavily on technology."
+    },
+    {
+      "word": "purification",
+      "pos": "noun",
+      "ipa": "/ˌpjʊrɪfɪˈkeɪʃn/",
+      "meaning_zh": "净化",
+      "example": "Water purification plants ensure safe drinking water."
+    },
+    {
+      "word": "reduction",
+      "pos": "noun",
+      "ipa": "/rɪˈdʌkʃn/",
+      "meaning_zh": "减少",
+      "example": "There was a significant reduction in energy consumption."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "Unlike traditional methods that rely on ..., this innovative device ...",
+    "explanation_zh": "用来对比传统旧方法与现代创新科技的句型，強調新设备独特的运作机制。",
+    "example": "Unlike traditional methods that rely on heavy machinery, this new tool uses simple solar power."
+  },
+  "quiz": [
+    {
+      "question": "What technology do the Caddis drones use to destroy algal blooms?",
+      "options": [
+        "Toxic chemicals",
+        "Ultra Violet (UV) light",
+        "Copper sulphate",
+        "High-pressure steam"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What was one of the main results reported by Cleveland's MetroParks after deploying the drone?",
+      "options": [
+        "An 80% reduction in chemical cleaning agent use",
+        "A complete elimination of all fish in the pond",
+        "A 50% increase in water temperature",
+        "A massive financial loss for the city"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think autonomous drones can completely replace chemical treatments for lakes? Why or why not?",
+      "sample_answer": "I believe drones can greatly reduce the need for chemicals, but completely replacing them might be difficult because certain types of algae, like filamentous algae, still cannot be killed by UV light alone.",
+      "checklist": [
+        "Express a clear opinion",
+        "Mention advantages of drones",
+        "Acknowledge technological limitations"
+      ]
+    },
+    {
+      "question": "What are the main benefits of using renewable energy sources, like solar panels, in environmental cleanup devices?",
+      "sample_answer": "Using solar panels allows devices to operate continuously without needing frequent battery recharges, which saves labor costs and makes long-term remote deployments much more practical.",
+      "checklist": [
+        "Discuss solar or battery power",
+        "Explain cost or operational efficiency",
+        "Relate to remote deployment"
+      ]
+    }
+  ]
+}

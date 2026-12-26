@@ -1,6 +1,16 @@
 {
-  "latest_date": "2026-12-25",
+  "latest_date": "2026-12-26",
   "lessons": [
+    {
+      "date": "2026-12-26",
+      "title": "Floating Drones Clean US Lakes Using UV Light",
+      "category": "Technology",
+      "tiers": {
+        "basic": "data/lessons/2026-12-26/lesson_basic.json",
+        "intermediate": "data/lessons/2026-12-26/lesson_intermediate.json",
+        "advanced": "data/lessons/2026-12-26/lesson_advanced.json"
+      }
+    },
     {
       "date": "2026-12-25",
       "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",

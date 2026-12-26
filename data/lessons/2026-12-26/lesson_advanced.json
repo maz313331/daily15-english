@@ -1,0 +1,261 @@
+{
+  "lesson_id": "2026-12-26_advanced",
+  "date": "2026-12-26",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 205,
+  "source_url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+  "category": "Technology",
+  "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+  "audio_url": "./data/lessons/2026-12-26/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Amid escalating concerns regarding environmental degradation in the American Midwest, an innovative startup has engineered an autonomous floating drone designed to eradicate toxic algal blooms without relying on chemical agents.",
+      "translation_zh": "在人们对美国中西部环境恶化的担忧不断升级之际，一家创新的初创公司设计了一种自主式浮动无人机，旨在无需依赖化学制剂的情况下根除有毒藻华。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Spearheaded by researchers at Caddis Technologies in Ohio, the vessel ingests contaminated water, subjects it to ultraviolet irradiation, and subsequently discharges the purified liquid back into the ecosystem.",
+      "translation_zh": "在俄亥俄州卡迪斯技术公司（Caddis Technologies）研究人员的带领下，该船只吸入受污染的水，对其进行紫外线照射，随后将净化的液体排放回生态系统中。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Operating at a rate of 6,800 litres per hour, this technology offers a sustainable alternative to conventional algaecides that frequently threaten aquatic biodiversity.",
+      "translation_zh": "该技术以每小时6800升的速度运行，为经常威胁水生生物多样性的传统杀藻剂提供了一种可持续的替代方案。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "The proliferation of harmful algal blooms, fundamentally catalyzed by agricultural fertilizer runoff and rising water temperatures, poses profound economic and ecological challenges.",
+      "translation_zh": "有害藻华的大量滋生主要由农业化肥径流和水温上升所催生，带来了深远的经济和生态挑战。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Metropolitan areas and inland communities alike grapple with compromised drinking water sources and substantial financial burdens associated with purification.",
+      "translation_zh": "大都市地区和内陆社区同样面临着受损的饮用水源以及与净化相关的巨额财政负担。",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Furthermore, diminished recreational utility inflicts severe fiscal losses on tourism, real estate, and local commerce.",
+      "translation_zh": "此外，娱乐功能的削减也给旅游业、房地产业和当地商业造成了严重的财政损失。",
+      "start_ms": 35000,
+      "end_ms": 40850
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Recent pilot deployments, such as those conducted by Cleveland MetroParks, have demonstrated remarkable efficacy, yielding an eighty percent reduction in chemical usage while simultaneously collecting vital telemetry data.",
+      "translation_zh": "最近的试点部署（例如克利夫兰大都会公园管理局进行的试点部署）证明了显著的成效，化学品使用量减少了百分之八十，同时还收集了至关重要的遥测数据。",
+      "start_ms": 40850,
+      "end_ms": 47850
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Powered by a combination of battery reserves and photovoltaic panels, these autonomous units exhibit exceptional endurance and scalability.",
+      "translation_zh": "这些自主单元由电池储能和光伏电池板组合供电，表现出卓越的续航能力和可扩展性。",
+      "start_ms": 47850,
+      "end_ms": 54850
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Although disruptive technologies inevitably encounter entrenched industry standards and rigorous regulatory hurdles, visionary enterprises remain steadfast in their mission to revolutionize aquatic conservation.",
+      "translation_zh": "尽管颠覆性技术不可避免地会遇到根深蒂固的行业标准和严格的监管障碍，但富有远见的企业仍然坚守着彻底改变水生生物保护的使命。",
+      "start_ms": 54850,
+      "end_ms": 61850
+    }
+  ],
+  "glossary": {
+    "degradation": {
+      "word": "degradation",
+      "pos": "noun",
+      "ipa": "/ˌdeɡrəˈdeɪʃn/",
+      "meaning_zh": "退化，恶化"
+    },
+    "autonomous": {
+      "word": "autonomous",
+      "pos": "adjective",
+      "ipa": "/ɔːˈtɒnəməs/",
+      "meaning_zh": "自主的，无人驾驶的"
+    },
+    "eradicate": {
+      "word": "eradicate",
+      "pos": "verb",
+      "ipa": "/ɪˈrædɪkeɪt/",
+      "meaning_zh": "根除，消灭"
+    },
+    "ingests": {
+      "word": "ingest",
+      "pos": "verb",
+      "ipa": "/ɪnˈdʒest/",
+      "meaning_zh": "摄取，吞下"
+    },
+    "irradiation": {
+      "word": "irradiation",
+      "pos": "noun",
+      "ipa": "/ɪˌreɪdiˈeɪʃn/",
+      "meaning_zh": "照射，辐射"
+    },
+    "proliferation": {
+      "word": "proliferation",
+      "pos": "noun",
+      "ipa": "/prəˌlɪfəˈreɪʃn/",
+      "meaning_zh": "激增，扩散"
+    },
+    "catalyzed": {
+      "word": "catalyze",
+      "pos": "verb",
+      "ipa": "/ˈkætəlaɪz/",
+      "meaning_zh": "催化，促使"
+    },
+    "grapple": {
+      "word": "grapple",
+      "pos": "verb",
+      "ipa": "/ˈɡræpl/",
+      "meaning_zh": "努力解决，搏斗"
+    },
+    "efficacy": {
+      "word": "efficacy",
+      "pos": "noun",
+      "ipa": "/ˈefɪkəsi/",
+      "meaning_zh": "功效，效力"
+    },
+    "telemetry": {
+      "word": "telemetry",
+      "pos": "noun",
+      "ipa": "/təˈlemətri/",
+      "meaning_zh": "遥测技术"
+    },
+    "photovoltaic": {
+      "word": "photovoltaic",
+      "pos": "adjective",
+      "ipa": "/ˌfəʊtəʊvɒlˈteɪɪk/",
+      "meaning_zh": "光伏的"
+    },
+    "scalability": {
+      "word": "scalability",
+      "pos": "noun",
+      "ipa": "/ˌskeɪləˈbɪləti/",
+      "meaning_zh": "可扩展性"
+    },
+    "entrenched": {
+      "word": "entrenched",
+      "pos": "adjective",
+      "ipa": "/ɪnˈtrentʃt/",
+      "meaning_zh": "确立的，根深蒂固的"
+    },
+    "regulatory": {
+      "word": "regulatory",
+      "pos": "adjective",
+      "ipa": "/ˈreɡjʊlətəri/",
+      "meaning_zh": "监管的"
+    },
+    "conservation": {
+      "word": "conservation",
+      "pos": "noun",
+      "ipa": "/ˌkɒnsəˈveɪʃn/",
+      "meaning_zh": "保护，节约"
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "autonomous",
+      "pos": "adj.",
+      "ipa": "/ɔːˈtɒnəməs/",
+      "meaning_zh": "自主的",
+      "example": "The autonomous vehicle navigated through heavy traffic without human intervention."
+    },
+    {
+      "word": "eradicate",
+      "pos": "v.",
+      "ipa": "/ɪˈrædɪkeɪt/",
+      "meaning_zh": "根除",
+      "example": "Global health organizations work tirelessly to eradicate infectious diseases."
+    },
+    {
+      "word": "proliferation",
+      "pos": "n.",
+      "ipa": "/prəˌlɪfəˈreɪʃn/",
+      "meaning_zh": "激增",
+      "example": "The proliferation of digital devices has transformed modern communication habits."
+    },
+    {
+      "word": "efficacy",
+      "pos": "n.",
+      "ipa": "/ˈefɪkəsi/",
+      "meaning_zh": "功效",
+      "example": "Scientists must test the efficacy of the new medicine through rigorous clinical trials."
+    },
+    {
+      "word": "entrenched",
+      "pos": "adj.",
+      "ipa": "/ɪnˈtrentʃt/",
+      "meaning_zh": "根深蒂固的",
+      "example": "It is often difficult to alter entrenched behaviors within corporate cultures."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "without relying on / without verb-ing",
+    "explanation_zh": "用于表达“在不依赖某事物或不做某事的情况下”达成某种结果，常用于高级学术或新闻写作中以凸显创新手段或效率。",
+    "example": "The startup designed an autonomous drone to eradicate toxic algal blooms without relying on chemical agents."
+  },
+  "quiz": [
+    {
+      "question": "What primary mechanism does the Caddis Technologies drone use to clear algal blooms?",
+      "options": [
+        "Releasing copper sulphate chemicals",
+        "Deploying ultra violet (UV) light",
+        "Filtering water through physical mesh nets",
+        "Injecting biological bacteria"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "According to the text, what is one of the main causes of harmful algal blooms?",
+      "options": [
+        "Agricultural fertilizer runoff and high water temperatures",
+        "Excessive municipal drinking water consumption",
+        "A lack of commercial fishing licenses",
+        "The use of solar panels near waterways"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "In your opinion, what are the primary challenges faced by disruptive environmental technologies when competing with traditional chemical solutions?",
+      "sample_answer": "Disruptive technologies often struggle against established industry standards, existing corporate regulations, and the familiarity that municipalities have with chemical treatments. Gaining third-party validation can also be expensive and time-consuming.",
+      "checklist": [
+        "Mention established market standards",
+        "Discuss regulatory hurdles",
+        "Consider financial and validation barriers"
+      ]
+    },
+    {
+      "question": "How can autonomous drones and artificial intelligence transform modern water resource management?",
+      "sample_answer": "Autonomous drones equipped with AI can communicate in swarms, monitor water quality parameters in real-time, and target specific areas of pollution efficiently, thus minimizing labor costs and environmental damage.",
+      "checklist": [
+        "Address real-time data collection",
+        "Explain swarm technology and AI coordination",
+        "Highlight cost and labor reduction"
+      ]
+    }
+  ]
+}
