@@ -1,0 +1,366 @@
+{
+  "lesson_id": "2026-12-27_intermediate",
+  "date": "2026-12-27",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 158,
+  "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "category": "social",
+  "title": "US storm continues to disrupt holiday travel",
+  "audio_url": "./data/lessons/2026-12-27/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Parts of the United States will finally experience calmer weather heading into the weekend after a severe Christmas storm brought gusty winds, heavy snow, and rain.",
+      "translation_zh": "經過一場帶來強陣風、大雪與降雨的強烈聖誕風暴後，美國部分地區在週末終於將迎來較為平靜的天氣。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "This powerful weather system led to widespread flight cancellations and significant delays across the country.",
+      "translation_zh": "這個強大的氣象系統導致全國各地出現大規模的航班取消與嚴重延誤。",
+      "start_ms": 7000,
+      "end_ms": 12850
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "At one point on Christmas Day, approximately 200,000 customers, primarily located on the East Coast, completely lost electricity.",
+      "translation_zh": "在聖誕節當天的某個時刻，主要位於東海岸的大約 20,000 名客戶完全斷電。",
+      "start_ms": 12850,
+      "end_ms": 19480
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Flight tracking data showed that more than 1,800 flights entering or leaving the US were delayed by Saturday morning.",
+      "translation_zh": "航班追蹤數據顯示，截至週六上午，進出美國的航班有超過 1,800 架次延誤。",
+      "start_ms": 19480,
+      "end_ms": 26480
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Additionally, nearly 700 flights had to be cancelled entirely.",
+      "translation_zh": "此外，將近 700 架次航班被迫全面取消。",
+      "start_ms": 26480,
+      "end_ms": 29600
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "The National Weather Service warned that cold air would continue affecting the Great Lakes and eastern regions in the aftermath of the storms.",
+      "translation_zh": "國家氣象局警告稱，在風暴過後，冷空氣將繼續影響五大湖與東部地區。",
+      "start_ms": 29600,
+      "end_ms": 36600
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Power companies rushed to restore electricity by bringing in extra maintenance crews.",
+      "translation_zh": "電力公司透過調派額外的維修人員，急忙恢復電力供應。",
+      "start_ms": 36600,
+      "end_ms": 41280
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Meanwhile, meteorologists predict that a fast-moving low-pressure system will soon bring heavy rain and strong winds to the East Coast.",
+      "translation_zh": "同時，氣象學家預測，一個移動迅速的低壓系統很快就會為東海岸帶來大雨與強風。",
+      "start_ms": 41280,
+      "end_ms": 48280
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "These ongoing disruptions have severely impacted what was predicted to be the busiest holiday travel season in twenty years.",
+      "translation_zh": "這些持續不斷的混亂嚴重衝擊了被預測為二十年來最繁忙的假期旅遊季。",
+      "start_ms": 48280,
+      "end_ms": 55280
+    }
+  ],
+  "glossary": {
+    "storm": {
+      "word": "storm",
+      "pos": "noun",
+      "ipa": "/stɔːrm/",
+      "meaning_zh": "風暴",
+      "example": "A severe storm caused major damage to the town.",
+      "usage_zh": "常用於指惡劣天氣或強烈氣象變化。",
+      "collocations": [
+        "severe storm",
+        "winter storm",
+        "storm warning"
+      ]
+    },
+    "wind": {
+      "word": "wind",
+      "pos": "noun",
+      "ipa": "/wɪnd/",
+      "meaning_zh": "風",
+      "example": "Strong winds blew down several trees.",
+      "usage_zh": "描述空氣流動或氣候狀況。",
+      "collocations": [
+        "gusty wind",
+        "strong wind",
+        "high wind"
+      ]
+    },
+    "power": {
+      "word": "power",
+      "pos": "noun",
+      "ipa": "/ˈpaʊər/",
+      "meaning_zh": "電力",
+      "example": "The storm knocked out power to thousands of homes.",
+      "usage_zh": "在氣象報導中常指電網與電力供應。",
+      "collocations": [
+        "lose power",
+        "power outage",
+        "power company"
+      ]
+    },
+    "flight": {
+      "word": "flight",
+      "pos": "noun",
+      "ipa": "/flaɪt/",
+      "meaning_zh": "航班",
+      "example": "Many flights were delayed due to bad weather.",
+      "usage_zh": "指航空班次或飛行。",
+      "collocations": [
+        "flight cancellation",
+        "delayed flight",
+        "flight tracker"
+      ]
+    },
+    "track": {
+      "word": "track",
+      "pos": "verb",
+      "ipa": "/træk/",
+      "meaning_zh": "追蹤",
+      "example": "Scientists use radar to track the storm.",
+      "usage_zh": "用於監測動態或路徑。",
+      "collocations": [
+        "track a storm",
+        "track progress",
+        "flight tracker"
+      ]
+    },
+    "affect": {
+      "word": "affect",
+      "pos": "verb",
+      "ipa": "/əˈfɛkt/",
+      "meaning_zh": "影響",
+      "example": "The bad weather will affect travel plans.",
+      "usage_zh": "表達對某事造成改變或衝擊。",
+      "collocations": [
+        "severely affect",
+        "directly affect",
+        "affect travel"
+      ]
+    },
+    "crew": {
+      "word": "crew",
+      "pos": "noun",
+      "ipa": "/kruː/",
+      "meaning_zh": "工作人員、團隊",
+      "example": "Repair crews worked all night to restore power.",
+      "usage_zh": "指共同工作的人員團體。",
+      "collocations": [
+        "repair crew",
+        "extra crew",
+        "maintenance crew"
+      ]
+    },
+    "system": {
+      "word": "system",
+      "pos": "noun",
+      "ipa": "/ˈsɪstəm/",
+      "meaning_zh": "系統、氣象系統",
+      "example": "A low-pressure system is moving across the region.",
+      "usage_zh": "在氣象學中指大型氣壓或風暴系統。",
+      "collocations": [
+        "weather system",
+        "low-pressure system",
+        "storm system"
+      ]
+    },
+    "heavy": {
+      "word": "heavy",
+      "pos": "adjective",
+      "ipa": "/ˈhɛvi/",
+      "meaning_zh": "大量的、猛烈的",
+      "example": "Heavy rain caused flooding in the streets.",
+      "usage_zh": "形容雨勢、雪勢或交通流量大。",
+      "collocations": [
+        "heavy rain",
+        "heavy snow",
+        "heavy traffic"
+      ]
+    },
+    "disrupt": {
+      "word": "disrupt",
+      "pos": "verb",
+      "ipa": "/dɪsˈrʌpt/",
+      "meaning_zh": "打亂、中斷",
+      "example": "The snowstorm disrupted transportation.",
+      "usage_zh": "指打斷正常運作或活動。",
+      "collocations": [
+        "disrupt travel",
+        "severely disrupt",
+        "disrupt operations"
+      ]
+    },
+    "forecast": {
+      "word": "forecast",
+      "pos": "verb",
+      "ipa": "/ˈfɔːrkæst/",
+      "meaning_zh": "預報",
+      "example": "Rain is forecast for tomorrow afternoon.",
+      "usage_zh": "用於預測未來事件或天氣。",
+      "collocations": [
+        "forecast rain",
+        "weather forecast",
+        "widely forecast"
+      ]
+    },
+    "warning": {
+      "word": "warning",
+      "pos": "noun",
+      "ipa": "/ˈwɔːrnɪŋ/",
+      "meaning_zh": "警告",
+      "example": "The government issued a flood warning.",
+      "usage_zh": "提醒注意危險的官方通知。",
+      "collocations": [
+        "flood warning",
+        "weather warning",
+        "issue a warning"
+      ]
+    },
+    "region": {
+      "word": "region",
+      "pos": "noun",
+      "ipa": "/ˈriːdʒən/",
+      "meaning_zh": "地區",
+      "example": "This region experiences cold winters.",
+      "usage_zh": "指特定地理範圍或區域。",
+      "collocations": [
+        "coastal region",
+        "northern region",
+        "mountain region"
+      ]
+    },
+    "severe": {
+      "word": "severe",
+      "pos": "adjective",
+      "ipa": "/sɪˈvɪər/",
+      "meaning_zh": "嚴重的、嚴峻的",
+      "example": "Severe weather is expected this weekend.",
+      "usage_zh": "形容情況嚴重或天氣惡劣。",
+      "collocations": [
+        "severe weather",
+        "severe storm",
+        "severe damage"
+      ]
+    },
+    "delay": {
+      "word": "delay",
+      "pos": "noun",
+      "ipa": "/dɪˈleɪ/",
+      "meaning_zh": "延誤",
+      "example": "Passengers faced long delays at the airport.",
+      "usage_zh": "指行程或事件被推遲。",
+      "collocations": [
+        "flight delay",
+        "cause a delay",
+        "long delay"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "gusty",
+      "pos": "adjective",
+      "ipa": "/ˈɡʌsti/",
+      "meaning_zh": "陣風的、風勢強勁的",
+      "example": "Gusty winds made it difficult to walk outside."
+    },
+    {
+      "word": "outage",
+      "pos": "noun",
+      "ipa": "/ˈaʊtɪdʒ/",
+      "meaning_zh": "停電、中斷",
+      "example": "The power outage lasted for several hours."
+    },
+    {
+      "word": "aftermath",
+      "pos": "noun",
+      "ipa": "/ˈɑːftərmæθ/",
+      "meaning_zh": "結果、餘波",
+      "example": "Cleanup efforts began in the aftermath of the storm."
+    },
+    {
+      "word": "meteorologist",
+      "pos": "noun",
+      "ipa": "/ˌmiːtiəˈrɑːlədʒɪst/",
+      "meaning_zh": "氣象學家",
+      "example": "Meteorologists predicted heavy snowfall for the weekend."
+    },
+    {
+      "word": "precipitation",
+      "pos": "noun",
+      "ipa": "/prɪˌsɪpɪˈteɪʃn/",
+      "meaning_zh": "降水（雨或雪）",
+      "example": "The forecast calls for frozen precipitation tonight."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "as of [time]",
+    "explanation_zh": "用於表示「截至某個時間點為止」的狀況，常搭配統計數據或現狀描述。",
+    "example": "More than 1,800 flights had been delayed as of Saturday morning."
+  },
+  "quiz": [
+    {
+      "question": "What caused the widespread power outages mentioned in the article?",
+      "options": [
+        "A severe Christmas storm with high winds and snow",
+        "A sudden summer heatwave",
+        "Scheduled electrical maintenance",
+        "An earthquake on the East Coast"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Which of the following was expected to be affected by a low-pressure system over the weekend?",
+      "options": [
+        "Only the southern states",
+        "The East Coast and parts of the Northeast",
+        "Only western Canada",
+        "The state of Hawaii"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How do extreme weather events during the holiday season affect modern travel and supply chains?",
+      "sample_answer": "Extreme weather during holidays strains transportation networks, leading to flight delays, road closures, and delivery backlogs that affect millions of travelers and businesses.",
+      "checklist": [
+        "Mentioned holiday travel volume",
+        "Discussed economic or logistical impacts",
+        "Used clear transition words"
+      ]
+    },
+    {
+      "question": "What precautionary measures should travelers take when winter storms are forecast?",
+      "sample_answer": "Travelers should monitor weather forecasts closely, check flight statuses in advance, and prepare emergency supplies in case of delays.",
+      "checklist": [
+        "Suggested monitoring forecasts",
+        "Mentioned checking transportation status",
+        "Advised on emergency readiness"
+      ]
+    }
+  ]
+}

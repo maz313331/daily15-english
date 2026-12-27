@@ -1,0 +1,390 @@
+{
+  "lesson_id": "2026-12-27_basic",
+  "date": "2026-12-27",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 109,
+  "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "category": "social",
+  "title": "US storm continues to disrupt holiday travel",
+  "audio_url": "./data/lessons/2026-12-27/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Parts of the US will see calmer weather soon.",
+      "translation_zh": "美國部分地區的天氣很快就會變好。",
+      "start_ms": 0,
+      "end_ms": 3510
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "A big Christmas storm brought snow, rain, and strong winds.",
+      "translation_zh": "一場巨大的聖誕風暴帶來了雪、雨和強風。",
+      "start_ms": 3510,
+      "end_ms": 7410
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "This bad weather caused many cancelled and delayed flights.",
+      "translation_zh": "這場惡劣的天氣導致許多航班取消和延誤。",
+      "start_ms": 7410,
+      "end_ms": 10920
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "On Christmas Day, about 200,000 homes lost power.",
+      "translation_zh": "在聖誕節當天，大約有 20萬戶家庭斷電。",
+      "start_ms": 10920,
+      "end_ms": 13650
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Most power cuts happened on the East Coast.",
+      "translation_zh": "大多數停電發生在東海岸。",
+      "start_ms": 13650,
+      "end_ms": 16770
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "By Saturday, many power problems moved to Washington state.",
+      "translation_zh": "到了週六，許多電力問題轉移到了華盛頓州。",
+      "start_ms": 16770,
+      "end_ms": 20280
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Flight trackers showed that more than 1,800 flights were delayed.",
+      "translation_zh": "航班追蹤器顯示，超過 1800個航班延誤。",
+      "start_ms": 20280,
+      "end_ms": 23790
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Also, about 685 flights were cancelled by Saturday morning.",
+      "translation_zh": "此外，到週六早上大約有 685個航班被取消。",
+      "start_ms": 23790,
+      "end_ms": 26910
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "The National Weather Service said cold air will stay in the East.",
+      "translation_zh": "國家氣象局表示，冷空氣將繼續留在東部。",
+      "start_ms": 26910,
+      "end_ms": 31590
+    },
+    {
+      "id": 10,
+      "paragraph_index": 3,
+      "text": "Travel plans faced big problems during the busy holiday season.",
+      "translation_zh": "在繁忙的假期期間，旅遊計畫遇到了大問題。",
+      "start_ms": 31590,
+      "end_ms": 35490
+    },
+    {
+      "id": 11,
+      "paragraph_index": 3,
+      "text": "More than 305,000 flights were planned for this week.",
+      "translation_zh": "這週預計有超過 30萬個航班。",
+      "start_ms": 35490,
+      "end_ms": 38610
+    },
+    {
+      "id": 12,
+      "paragraph_index": 3,
+      "text": "Millions of Americans also drove or traveled far from home.",
+      "translation_zh": "數百萬美國人也開車或遠行離開家鄉。",
+      "start_ms": 38610,
+      "end_ms": 42510
+    }
+  ],
+  "glossary": {
+    "storm": {
+      "word": "storm",
+      "pos": "noun",
+      "ipa": "/stɔːrm/",
+      "meaning_zh": "風暴、暴風雨",
+      "example": "A big winter storm brought snow to the city.",
+      "usage_zh": "常用於指惡劣天氣，包含強風與降水。",
+      "collocations": [
+        "winter storm",
+        "severe storm",
+        "storm warning"
+      ]
+    },
+    "disrupt": {
+      "word": "disrupt",
+      "pos": "verb",
+      "ipa": "/dɪsˈrʌpt/",
+      "meaning_zh": "打亂、中斷",
+      "example": "The heavy snow can disrupt travel plans.",
+      "usage_zh": "指打斷正常活動或進行。",
+      "collocations": [
+        "disrupt travel",
+        "disrupt service",
+        "disrupt traffic"
+      ]
+    },
+    "holiday": {
+      "word": "holiday",
+      "pos": "noun",
+      "ipa": "/ˈhɑːlɪdeɪ/",
+      "meaning_zh": "假期、節日",
+      "example": "Many people travel during the Christmas holiday.",
+      "usage_zh": "指休假或公共假期期間。",
+      "collocations": [
+        "holiday season",
+        "holiday travel",
+        "public holiday"
+      ]
+    },
+    "weather": {
+      "word": "weather",
+      "pos": "noun",
+      "ipa": "/ˈwɛðər/",
+      "meaning_zh": "天氣",
+      "example": "The weather is very cold today.",
+      "usage_zh": "描述天空與氣溫的狀態。",
+      "collocations": [
+        "bad weather",
+        "weather forecast",
+        "weather alert"
+      ]
+    },
+    "wind": {
+      "word": "wind",
+      "pos": "noun",
+      "ipa": "/wɪnd/",
+      "meaning_zh": "風",
+      "example": "Strong wind can blow down trees.",
+      "usage_zh": "指空氣的自然流動。",
+      "collocations": [
+        "strong wind",
+        "high winds",
+        "gusty winds"
+      ]
+    },
+    "snow": {
+      "word": "snow",
+      "pos": "noun",
+      "ipa": "/spoʊ/",
+      "meaning_zh": "雪",
+      "example": "The children love playing in the snow.",
+      "usage_zh": "指冬季從天空降下的冰晶。",
+      "collocations": [
+        "heavy snow",
+        "snow storm",
+        "snowfall"
+      ]
+    },
+    "rain": {
+      "word": "rain",
+      "pos": "noun",
+      "ipa": "/reɪn/",
+      "meaning_zh": "雨",
+      "example": "We need an umbrella because of the rain.",
+      "usage_zh": "指水滴從雲層落下。",
+      "collocations": [
+        "heavy rain",
+        "rain shower",
+        "rain storm"
+      ]
+    },
+    "cancel": {
+      "word": "cancel",
+      "pos": "verb",
+      "ipa": "/ˈkænsəl/",
+      "meaning_zh": "取消",
+      "example": "They had to cancel the flight due to snow.",
+      "usage_zh": "決定不再舉行或執行某事。",
+      "collocations": [
+        "cancel flight",
+        "cancel plan",
+        "cancel meeting"
+      ]
+    },
+    "delay": {
+      "word": "delay",
+      "pos": "verb",
+      "ipa": "/dɪˈleɪ/",
+      "meaning_zh": "延誤、延期",
+      "example": "My train was delayed by one hour.",
+      "usage_zh": "讓事情比預定時間晚發生。",
+      "collocations": [
+        "delay flight",
+        "delay travel",
+        "flight delay"
+      ]
+    },
+    "power": {
+      "word": "power",
+      "pos": "noun",
+      "ipa": "/ˈpaʊər/",
+      "meaning_zh": "電力",
+      "example": "The storm cut off power to our home.",
+      "usage_zh": "指家裡用的電能。",
+      "collocations": [
+        "lose power",
+        "power outage",
+        "power company"
+      ]
+    },
+    "tracker": {
+      "word": "tracker",
+      "pos": "noun",
+      "ipa": "/ˈtrækər/",
+      "meaning_zh": "追蹤器",
+      "example": "Use the online tracker to check your flight.",
+      "usage_zh": "用來追蹤物品或狀況的工具或網站。",
+      "collocations": [
+        "flight tracker",
+        "online tracker",
+        "storm tracker"
+      ]
+    },
+    "cold": {
+      "word": "cold",
+      "pos": "adjective",
+      "ipa": "/koʊld/",
+      "meaning_zh": "寒冷的",
+      "example": "Wear a warm coat in the cold weather.",
+      "usage_zh": "形容溫度很低。",
+      "collocations": [
+        "cold air",
+        "cold weather",
+        "cold day"
+      ]
+    },
+    "season": {
+      "word": "season",
+      "pos": "noun",
+      "ipa": "/ˈsiːzən/",
+      "meaning_zh": "季節",
+      "example": "Winter is my favorite season.",
+      "usage_zh": "指一年中的某個特定時期。",
+      "collocations": [
+        "holiday season",
+        "winter season",
+        "busy season"
+      ]
+    },
+    "forecast": {
+      "word": "forecast",
+      "pos": "verb",
+      "ipa": "/ˈfɔːrkæst/",
+      "meaning_zh": "預報",
+      "example": "They forecast rain for tomorrow.",
+      "usage_zh": "預先推測未來的天氣或情況。",
+      "collocations": [
+        "weather forecast",
+        "forecast rain",
+        "forecast snow"
+      ]
+    },
+    "warning": {
+      "word": "warning",
+      "pos": "noun",
+      "ipa": "/ˈwɔːrnɪŋ/",
+      "meaning_zh": "警告",
+      "example": "The city issued a flood warning.",
+      "usage_zh": "告訴人們注意危險的通知。",
+      "collocations": [
+        "flood warning",
+        "storm warning",
+        "weather warning"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "storm",
+      "pos": "noun",
+      "ipa": "/stɔːrm/",
+      "meaning_zh": "風暴",
+      "example": "A big winter storm brought snow to the city."
+    },
+    {
+      "word": "disrupt",
+      "pos": "verb",
+      "ipa": "/dɪsˈrʌpt/",
+      "meaning_zh": "打亂",
+      "example": "The heavy snow can disrupt travel plans."
+    },
+    {
+      "word": "cancel",
+      "pos": "verb",
+      "ipa": "/ˈkænsəl/",
+      "meaning_zh": "取消",
+      "example": "They had to cancel the flight due to snow."
+    },
+    {
+      "word": "delay",
+      "pos": "verb",
+      "ipa": "/dɪˈleɪ/",
+      "meaning_zh": "延誤",
+      "example": "My train was delayed by one hour."
+    },
+    {
+      "word": "power",
+      "pos": "noun",
+      "ipa": "/ˈpaʊər/",
+      "meaning_zh": "電力",
+      "example": "The storm cut off power to our home."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "A [adjective] storm brought [noun], [noun], and [noun].",
+    "explanation_zh": "用來描述一場風暴帶來了哪些不同的天氣現象或災害。",
+    "example": "A big Christmas storm brought snow, rain, and strong winds."
+  },
+  "quiz": [
+    {
+      "question": "What caused many flights to be delayed and cancelled?",
+      "options": [
+        "A Christmas storm",
+        "A warm summer",
+        "A computer problem",
+        "A new rule"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "What happened to about 200,000 customers on Christmas Day?",
+      "options": [
+        "They got free tickets",
+        "They lost power",
+        "They missed their trains",
+        "They moved to Washington"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Have you ever experienced bad weather that delayed your travel plans? What did you do?",
+      "sample_answer": "Yes, I once had my train delayed because of heavy rain. I waited at the station and read a book.",
+      "checklist": [
+        "Use past tense verbs like experienced or waited",
+        "Mention the type of bad weather",
+        "Describe how you felt or what you did"
+      ]
+    },
+    {
+      "question": "Why is it important to check weather forecasts before traveling during holidays?",
+      "sample_answer": "It is important because it helps you change your plans early and stay safe.",
+      "checklist": [
+        "Use adjectives like important or safe",
+        "Give a reason using because",
+        "Connect weather to holiday travel"
+      ]
+    }
+  ]
+}

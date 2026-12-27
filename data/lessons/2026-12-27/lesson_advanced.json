@@ -1,0 +1,342 @@
+{
+  "lesson_id": "2026-12-27_advanced",
+  "date": "2026-12-27",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 153,
+  "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "category": "social",
+  "title": "US Winter Storm Severely Disrupts Holiday Travel and Infrastructure",
+  "audio_url": "./data/lessons/2026-12-27/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "A relentless winter tempest has severely disrupted holiday transit across the United States, casting a shadow over what was projected to be the busiest festive travel season in two decades.",
+      "translation_zh": "一場持續不斷的冬季風暴嚴重打亂了全美的假期交通，為原本預計是二十年來最繁忙的節慶旅遊季蒙上了一層陰影。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "As meteorological conditions gradually moderate approaching the weekend, millions of travelers continue to grapple with extensive flight cancellations and widespread infrastructural paralysis.",
+      "translation_zh": "隨著氣象條件在接近週末時逐漸緩和，數百萬旅客仍需應對大規模的航班取消和廣泛的基礎設施癱瘓。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "Flight tracking data revealed that over 1,800 domestic and international flights suffered significant delays, while approximately 685 services were outright cancelled.",
+      "translation_zh": "航班追蹤數據顯示，超過 1,800 個國內和國際航班遭遇嚴重延誤，同時約有 685 個航班被直接取消。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Concurrently, severe power outages plagued hundreds of thousands of households, primarily concentrated along the densely populated East Coast and stretching as far west as Washington state.",
+      "translation_zh": "與此同時，嚴重的斷電情況困擾著數十萬戶家庭，主要集中在人口稠密的東海岸，並向西延伸至華盛頓州。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 2,
+      "text": "Utility providers mobilized emergency workforces to remediate extensive grid damage, though the National Weather Service warned of impending low-pressure systems threatening further meteorological turbulence.",
+      "translation_zh": "公用事業供應商動員了緊急工作人員來修復廣泛的電網損害，儘管美國國家氣象局警告稱，即將到來的低壓系統正威脅著進一步的氣象動蕩。",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "With coastal flood warnings persisting from California to New Jersey and heavy snowfall blanketing parts of adjacent Canada, regional authorities remain on high alert as the holiday season draws to a close.",
+      "translation_zh": "隨著從加利福尼亞到紐澤西的沿海洪水警報持續存在，且厚重的降雪覆蓋了鄰國加拿大的部分地區，隨著假期接近尾聲，區域當局仍保持高度戒備。",
+      "start_ms": 35000,
+      "end_ms": 42000
+    }
+  ],
+  "glossary": {
+    "tempest": {
+      "word": "tempest",
+      "pos": "noun",
+      "ipa": "/ˈtɛmpɪst/",
+      "meaning_zh": "大風暴，暴風雨",
+      "example": "A sudden maritime tempest forced the fishing fleet to return to port immediately.",
+      "usage_zh": "通常指規模龐大、伴隨強風暴雨的劇烈氣象。",
+      "collocations": [
+        "violent tempest",
+        "winter tempest",
+        "tempestuous weather"
+      ]
+    },
+    "disrupt": {
+      "word": "disrupt",
+      "pos": "verb",
+      "ipa": "/dɪsˈrʌpt/",
+      "meaning_zh": "擾亂，中斷",
+      "example": "The unexpected cyberattack severely disrupted financial transactions across the banking sector.",
+      "usage_zh": "多用於指行程、秩序或運作遭到破壞或打斷。",
+      "collocations": [
+        "disrupt travel",
+        "disrupt services",
+        "severely disrupt"
+      ]
+    },
+    "projected": {
+      "word": "projected",
+      "pos": "adjective",
+      "ipa": "/prəˈdʒɛktɪd/",
+      "meaning_zh": "預計的，估計的",
+      "example": "The company exceeded its projected revenue growth by nearly fifteen percent this quarter.",
+      "usage_zh": "常指基於現有數據對未來情勢的預測。",
+      "collocations": [
+        "projected growth",
+        "projected figures",
+        "projected timeline"
+      ]
+    },
+    "grapple": {
+      "word": "grapple",
+      "pos": "verb",
+      "ipa": "/ˈɡræpəl/",
+      "meaning_zh": "努力克服，緊抓",
+      "example": "Policy makers continue to grapple with the complex ethical implications of artificial intelligence.",
+      "usage_zh": "常與介詞 with 連用，表示艱難地應對或解決難題。",
+      "collocations": [
+        "grapple with issues",
+        "grapple with challenges",
+        "grapple with consequences"
+      ]
+    },
+    "paralysis": {
+      "word": "paralysis",
+      "pos": "noun",
+      "ipa": "/pəˈræləsɪs/",
+      "meaning_zh": "癱瘓，停頓",
+      "example": "The general strike caused total economic paralysis throughout the entire metropolitan area.",
+      "usage_zh": "比喻系統、交通或功能完全無法正常運作。",
+      "collocations": [
+        "complete paralysis",
+        "traffic paralysis",
+        "political paralysis"
+      ]
+    },
+    "concurrently": {
+      "word": "concurrently",
+      "pos": "adverb",
+      "ipa": "/kənˈkʌrəntli/",
+      "meaning_zh": "同時地",
+      "example": "Two major software updates are scheduled to launch concurrently next Tuesday morning.",
+      "usage_zh": "形容多個事件在同一時間段內發生。",
+      "collocations": [
+        "run concurrently",
+        "occur concurrently",
+        "acting concurrently"
+      ]
+    },
+    "plagued": {
+      "word": "plagued",
+      "pos": "adjective",
+      "ipa": "/pleɪɡd/",
+      "meaning_zh": "受折磨的，困擾的",
+      "example": "The historical project was plagued by endless bureaucratic delays and budget cuts.",
+      "usage_zh": "常表示長期或持續遭受某種負面問題侵擾。",
+      "collocations": [
+        "plagued by problems",
+        "plagued by delays",
+        "plagued by failures"
+      ]
+    },
+    "mobilize": {
+      "word": "mobilize",
+      "pos": "verb",
+      "ipa": "/ˈmoʊbəlaɪz/",
+      "meaning_zh": "動員，調動",
+      "example": "The municipal government swiftly mobilized rescue teams in response to the earthquake.",
+      "usage_zh": "指為特定目的（如救災、軍事或專案）集結人員與資源。",
+      "collocations": [
+        "mobilize resources",
+        "mobilize troops",
+        "mobilize support"
+      ]
+    },
+    "remediate": {
+      "word": "remediate",
+      "pos": "verb",
+      "ipa": "/rɪˈmiːdieɪt/",
+      "meaning_zh": "修復，補救",
+      "example": "Engineers worked around the clock to remediate the contaminated groundwater supply.",
+      "usage_zh": "多用於環境治理、漏洞修復或問題糾正。",
+      "collocations": [
+        "remediate damage",
+        "remediate issues",
+        "remediate flaws"
+      ]
+    },
+    "impending": {
+      "word": "impending",
+      "pos": "adjective",
+      "ipa": "/ɪmˈpɛndɪŋ/",
+      "meaning_zh": "即將發生的，迫在眉睫的",
+      "example": "Residents boarded up their windows in preparation for the impending hurricane.",
+      "usage_zh": "形容危機、事件等很快就要發生。",
+      "collocations": [
+        "impending disaster",
+        "impending crisis",
+        "impending storm"
+      ]
+    },
+    "turbulence": {
+      "word": "turbulence",
+      "pos": "noun",
+      "ipa": "/ˈtɜːrbjʊləns/",
+      "meaning_zh": "動蕩，亂流",
+      "example": "The aircraft experienced severe air turbulence while crossing the mountain range.",
+      "usage_zh": "可用於氣象上的亂流，也可用於局勢動蕩不安。",
+      "collocations": [
+        "air turbulence",
+        "economic turbulence",
+        "political turbulence"
+      ]
+    },
+    "persisting": {
+      "word": "persisting",
+      "pos": "adjective",
+      "ipa": "/pərˈsɪstɪŋ/",
+      "meaning_zh": "持續存在的",
+      "example": "Despite medical treatment, her persisting cough required a specialist consultation.",
+      "usage_zh": "形容某種狀態或問題長時間未消退。",
+      "collocations": [
+        "persisting problem",
+        "persisting trend",
+        "persisting symptoms"
+      ]
+    },
+    "blanketing": {
+      "word": "blanketing",
+      "pos": "verb",
+      "ipa": "/ˈblæŋkɪtɪŋ/",
+      "meaning_zh": "覆蓋，掩蓋",
+      "example": "A thick layer of morning fog was blanketing the quiet suburban valley.",
+      "usage_zh": "比喻像毯子一樣全面覆蓋某一區域。",
+      "collocations": [
+        "blanketing the region",
+        "blanketing the city",
+        "blanketing snow"
+      ]
+    },
+    "adjacent": {
+      "word": "adjacent",
+      "pos": "adjective",
+      "ipa": "/əˈdʒeɪsənt/",
+      "meaning_zh": "鄰近的，毗鄰的",
+      "example": "They decided to purchase the adjacent property to expand their backyard.",
+      "usage_zh": "指地理位置相鄰或緊接的物體或區域。",
+      "collocations": [
+        "adjacent properties",
+        "adjacent rooms",
+        "adjacent areas"
+      ]
+    },
+    "relentless": {
+      "word": "relentless",
+      "pos": "adjective",
+      "ipa": "/rɪˈlɛntləs/",
+      "meaning_zh": "不屈不撓的，持續強烈的",
+      "example": "The relentless summer heatwave pushed energy grids to their absolute limits.",
+      "usage_zh": "形容惡劣情況或努力沒有減弱的趨勢。",
+      "collocations": [
+        "relentless rain",
+        "relentless pressure",
+        "relentless pursuit"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "relentless",
+      "pos": "adj.",
+      "ipa": "/rɪˈlɛntləs/",
+      "meaning_zh": "持續強烈的，不間斷的",
+      "example": "The relentless storm caused widespread devastation."
+    },
+    {
+      "word": "disrupt",
+      "pos": "v.",
+      "ipa": "/dɪsˈrʌpt/",
+      "meaning_zh": "擾亂，中斷",
+      "example": "Bad weather can easily disrupt travel plans."
+    },
+    {
+      "word": "grapple",
+      "pos": "v.",
+      "ipa": "/ˈɡræpəl/",
+      "meaning_zh": "努力克服，應付",
+      "example": "Authorities must grapple with severe power outages."
+    },
+    {
+      "word": "mobilize",
+      "pos": "v.",
+      "ipa": "/ˈmoʊbəlaɪz/",
+      "meaning_zh": "動員，調動",
+      "example": "Utility companies mobilized extra crews for repairs."
+    },
+    {
+      "word": "impending",
+      "pos": "adj.",
+      "ipa": "/ɪmˈpɛndɪŋ/",
+      "meaning_zh": "即將發生的",
+      "example": "Residents prepared for the impending severe weather system."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "As [subject] [verb] [complement], [main clause]",
+    "explanation_zh": "用以表達兩個動作或狀態同時發生或進展，具有較高的文學色彩與流暢度。",
+    "example": "As meteorological conditions gradually moderate approaching the weekend, millions of travelers continue to grapple with extensive flight cancellations."
+  },
+  "quiz": [
+    {
+      "question": "What primary meteorological event caused the travel disruptions described in the article?",
+      "options": [
+        "A severe winter storm",
+        "A massive summer heatwave",
+        "A sudden earthquake",
+        "A prolonged drought"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "According to flight tracking data mentioned in the text, approximately how many flights were outright cancelled?",
+      "options": [
+        "Around 1,800",
+        "Around 685",
+        "Around 305,000",
+        "Around 121 million"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How can governments and transportation infrastructure better prepare for extreme weather events during peak holiday seasons?",
+      "sample_answer": "Governments can invest in more resilient power grids, mandate better emergency contingency planning for commercial airlines, and upgrade forecasting technologies to provide earlier warnings.",
+      "checklist": [
+        "Discusses infrastructure resilience",
+        "Addresses airline contingency planning",
+        "Mentions technological forecasting improvements"
+      ]
+    },
+    {
+      "question": "In what ways do climate anomalies impact global travel patterns and economic stability over the long term?",
+      "sample_answer": "Climate anomalies cause frequent logistical bottlenecks, inflate insurance and operational costs for transport providers, and force systemic redesigns of supply chains and tourism planning.",
+      "checklist": [
+        "Examines logistical bottlenecks",
+        "Considers financial and insurance implications",
+        "Explores systemic supply chain adaptations"
+      ]
+    }
+  ]
+}
