@@ -133,6 +133,36 @@ class GeminiGenerationTests(unittest.TestCase):
         )
         pipeline.validate_lesson(lesson)
 
+    def test_build_lesson_keeps_translations_aligned_when_english_has_abbreviations(self):
+        draft = sample_draft()
+        draft.paragraph_index[0] = [
+            "Dr. Smith works at the U.S. space agency.",
+            "The agency studies climate change.",
+        ]
+        draft.paragraph_translation_zh[0] = [
+            "史密斯博士在美國太空總署工作。",
+            "該機構研究氣候變遷。",
+        ]
+
+        lesson = pipeline.build_lesson(
+            "2026-12-21",
+            "basic",
+            {"url": "https://example.com/article", "category": "technology"},
+            draft,
+        )
+
+        self.assertEqual(
+            [
+                (sentence["text"], sentence["translation_zh"])
+                for sentence in lesson["sentences"][:2]
+            ],
+            [
+                ("Dr. Smith works at the U.S. space agency.", "史密斯博士在美國太空總署工作。"),
+                ("The agency studies climate change.", "該機構研究氣候變遷。"),
+            ],
+        )
+        pipeline.validate_lesson(lesson)
+
     def test_build_lesson_preserves_glossary_usage_metadata(self):
         draft = sample_draft()
         draft.glossary["term0"].example = "The term appears in this example."

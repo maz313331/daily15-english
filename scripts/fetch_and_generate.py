@@ -397,21 +397,6 @@ async def generate_audio(text: str, destination: Path) -> bool:
     return False
 
 
-def split_complete_sentences(items: list[str]) -> list[str]:
-    text = " ".join(item.strip() for item in items if item.strip())
-    sentences = [
-        sentence.strip()
-        for sentence in re.split(r"(?:(?<=[.!?])\s+|(?<=[。！？])\s*)", text)
-        if sentence.strip()
-    ]
-    if len(sentences) <= 1:
-        words = text.split()
-        if len(words) >= 8:
-            sentence = " ".join(words)
-            sentences = [sentence]
-    return sentences
-
-
 def build_lesson(date: str, tier: str, candidate: dict, draft: LessonDraft) -> dict:
     sentences = []
     sentence_id = 1
@@ -422,15 +407,18 @@ def build_lesson(date: str, tier: str, candidate: dict, draft: LessonDraft) -> d
             if paragraph_index < len(draft.paragraph_translation_zh)
             else []
         )
-        english_sentences = split_complete_sentences(paragraph)
-        translated_sentences = split_complete_sentences(translated_paragraph)
-        for sentence_index, text in enumerate(english_sentences):
+        for sentence_index, text in enumerate(paragraph):
+            text = text.strip()
             duration_ms = max(700, min(7000, word_count(text) * 390))
             sentences.append({
                 "id": sentence_id,
                 "paragraph_index": paragraph_index,
                 "text": text,
-                "translation_zh": translated_sentences[sentence_index] if sentence_index < len(translated_sentences) else "",
+                "translation_zh": (
+                    translated_paragraph[sentence_index].strip()
+                    if sentence_index < len(translated_paragraph)
+                    else ""
+                ),
                 "start_ms": cumulative_ms,
                 "end_ms": cumulative_ms + duration_ms,
             })
