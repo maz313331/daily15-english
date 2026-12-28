@@ -1,0 +1,366 @@
+{
+  "lesson_id": "2026-12-28_basic",
+  "date": "2026-12-28",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 94,
+  "source_url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+  "category": "health",
+  "title": "Parents Urged to Swap Screens for Balls and Bats",
+  "audio_url": "./data/lessons/2026-12-28/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Parents are being encouraged to swap screens for balls and bats.",
+      "translation_zh": "家長被鼓勵用球和球拍來取代螢幕時間。",
+      "start_ms": 0,
+      "end_ms": 4290
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Experts warn that children are missing out on simple movement skills.",
+      "translation_zh": "專家警告說，孩子們正在錯失簡單的動作技能。",
+      "start_ms": 4290,
+      "end_ms": 8580
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "This issue could affect their long-term health and education.",
+      "translation_zh": "這個問題可能會影響他們的長期健康和教育。",
+      "start_ms": 8580,
+      "end_ms": 12090
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Research shows that many young children have poor or delayed motor skills.",
+      "translation_zh": "研究表明，許多幼兒的動作技能較差或發展遲緩。",
+      "start_ms": 12090,
+      "end_ms": 16770
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "This includes difficulties with catching, throwing, and kicking.",
+      "translation_zh": "這包括在接球、投球和踢球方面的困難。",
+      "start_ms": 16770,
+      "end_ms": 19890
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Experts say that modern childhood changes like screen time are the main reasons.",
+      "translation_zh": "專家表示，像螢幕時間這樣的現代童年變化是主要原因。",
+      "start_ms": 19890,
+      "end_ms": 24960
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "A new programme called Skip-Cymru helps teachers and parents train children.",
+      "translation_zh": "一個名為 Skip-Cymru 的新計畫幫助老師和家長訓練孩子。",
+      "start_ms": 24960,
+      "end_ms": 29250
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "They use simple games with balloons, balls, and rolled-up socks.",
+      "translation_zh": "他們使用氣球、球和捲起來的襪子進行簡單的遊戲。",
+      "start_ms": 29250,
+      "end_ms": 33150
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "This helps children build core strength and stay healthy.",
+      "translation_zh": "這有助於孩子建立核心肌群力量並保持健康。",
+      "start_ms": 33150,
+      "end_ms": 36660
+    }
+  ],
+  "glossary": {
+    "encourage": {
+      "word": "encourage",
+      "pos": "verb",
+      "ipa": "/ɪnˈkʌrɪdʒ/",
+      "meaning_zh": "鼓勵",
+      "example": "Parents are encouraged to play outside with their kids.",
+      "usage_zh": "通常用於被動語態，表示建議或鼓勵某人做某事。",
+      "collocations": [
+        "encourage children",
+        "encourage reading",
+        "strongly encourage"
+      ]
+    },
+    "swap": {
+      "word": "swap",
+      "pos": "verb",
+      "ipa": "/swɒp/",
+      "meaning_zh": "交換",
+      "example": "It is a good idea to swap screens for outdoor games.",
+      "usage_zh": "指用一樣東西去換另一樣東西。",
+      "collocations": [
+        "swap places",
+        "swap ideas",
+        "swap screen time"
+      ]
+    },
+    "concern": {
+      "word": "concern",
+      "pos": "noun",
+      "ipa": "/kənˈsɜːn/",
+      "meaning_zh": "擔憂",
+      "example": "There is a growing concern about children's health.",
+      "usage_zh": "指對某事的憂慮或關心。",
+      "collocations": [
+        "major concern",
+        "raise concern",
+        "express concern"
+      ]
+    },
+    "skill": {
+      "word": "skill",
+      "pos": "noun",
+      "ipa": "/skɪl/",
+      "meaning_zh": "技能",
+      "example": "Catching a ball is an important motor skill.",
+      "usage_zh": "指透過學習或練習獲得的能力。",
+      "collocations": [
+        "motor skills",
+        "basic skills",
+        "learn a skill"
+      ]
+    },
+    "research": {
+      "word": "research",
+      "pos": "noun",
+      "ipa": "/rɪˈsɜːtʃ/",
+      "meaning_zh": "研究",
+      "example": "Recent research shows that physical activity is vital.",
+      "usage_zh": "指對某個主題進行系統性的調查與研究。",
+      "collocations": [
+        "do research",
+        "scientific research",
+        "research shows"
+      ]
+    },
+    "support": {
+      "word": "support",
+      "pos": "noun",
+      "ipa": "/səˈpɔːt/",
+      "meaning_zh": "支持",
+      "example": "The government gives support to local schools.",
+      "usage_zh": "指提供幫助、贊助或鼓勵。",
+      "collocations": [
+        "give support",
+        "need support",
+        "strong support"
+      ]
+    },
+    "develop": {
+      "word": "develop",
+      "pos": "verb",
+      "ipa": "/dɪˈveləp/",
+      "meaning_zh": "發展",
+      "example": "Children need space to develop strong muscles.",
+      "usage_zh": "指逐漸成長、進步或使之變得更完善。",
+      "collocations": [
+        "develop skills",
+        "develop a program",
+        "develop confidence"
+      ]
+    },
+    "movement": {
+      "word": "movement",
+      "pos": "noun",
+      "ipa": "/ˈmuːvmənt/",
+      "meaning_zh": "動作；運動",
+      "example": "Simple movement games help children grow strong.",
+      "usage_zh": "指身體各部位的移動或動作。",
+      "collocations": [
+        "movement skills",
+        "body movement",
+        "physical movement"
+      ]
+    },
+    "opportunity": {
+      "word": "opportunity",
+      "pos": "noun",
+      "ipa": "/ˌɒpəˈtjuːnəti/",
+      "meaning_zh": "機會",
+      "example": "Children need more opportunities to play outside.",
+      "usage_zh": "指適合做某事的好時機或機會。",
+      "collocations": [
+        "have an opportunity",
+        "miss an opportunity",
+        "equal opportunity"
+      ]
+    },
+    "programme": {
+      "word": "programme",
+      "pos": "noun",
+      "ipa": "/ˈprəʊɡræm/",
+      "meaning_zh": "計畫；節目",
+      "example": "The school started a new health programme.",
+      "usage_zh": "指為達成特定目的而規劃的活動或計畫。",
+      "collocations": [
+        "training programme",
+        "run a programme",
+        "health programme"
+      ]
+    },
+    "confidence": {
+      "word": "confidence",
+      "pos": "noun",
+      "ipa": "/ˈkɒnfɪdəns/",
+      "meaning_zh": "信心",
+      "example": "Playing sports builds children's confidence.",
+      "usage_zh": "指對自己能力或事情成功的信念。",
+      "collocations": [
+        "build confidence",
+        "lack confidence",
+        "gain confidence"
+      ]
+    },
+    "concentrate": {
+      "word": "concentrate",
+      "pos": "verb",
+      "ipa": "/ˈkɒnsəntreɪt/",
+      "meaning_zh": "專心",
+      "example": "Good core strength helps students concentrate in class.",
+      "usage_zh": "指把注意力集中在某件事情上。",
+      "collocations": [
+        "concentrate on",
+        "unable to concentrate",
+        "help concentrate"
+      ]
+    },
+    "active": {
+      "word": "active",
+      "pos": "adjective",
+      "ipa": "/ˈæktɪv/",
+      "meaning_zh": "活躍的",
+      "example": "It is important to stay active during winter.",
+      "usage_zh": "指經常活動的、有活力的。",
+      "collocations": [
+        "stay active",
+        "physically active",
+        "active lifestyle"
+      ]
+    },
+    "prevent": {
+      "word": "prevent",
+      "pos": "verb",
+      "ipa": "/prɪˈvent/",
+      "meaning_zh": "預防",
+      "example": "Simple exercises help prevent health problems.",
+      "usage_zh": "指預先阻止某事發生。",
+      "collocations": [
+        "prevent disease",
+        "prevent problems",
+        "help prevent"
+      ]
+    },
+    "benefit": {
+      "word": "benefit",
+      "pos": "noun",
+      "ipa": "/ˈbenɪfɪt/",
+      "meaning_zh": "好處",
+      "example": "Outdoor play has many benefits for children.",
+      "usage_zh": "指某事物帶來的好處或優勢。",
+      "collocations": [
+        "health benefits",
+        "gain benefits",
+        "major benefit"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "swap",
+      "pos": "verb",
+      "ipa": "/swɒp/",
+      "meaning_zh": "交換",
+      "example": "Parents should swap screens for outdoor games."
+    },
+    {
+      "word": "skill",
+      "pos": "noun",
+      "ipa": "/skɪl/",
+      "meaning_zh": "技能",
+      "example": "Catching a ball is an important motor skill."
+    },
+    {
+      "word": "research",
+      "pos": "noun",
+      "ipa": "/rɪˈsɜːtʃ/",
+      "meaning_zh": "研究",
+      "example": "Recent research shows that exercise is vital."
+    },
+    {
+      "word": "confidence",
+      "pos": "noun",
+      "ipa": "/ˈkɒnfɪdəns/",
+      "meaning_zh": "信心",
+      "example": "Simple games build children's confidence."
+    },
+    {
+      "word": "active",
+      "pos": "adjective",
+      "ipa": "/ˈæktɪv/",
+      "meaning_zh": "活躍的",
+      "example": "Children need to stay active every day."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "encourage someone to do something",
+    "explanation_zh": "用來表示「鼓勵某人做某事」，在被動語態中常寫作 be encouraged to do something。",
+    "example": "Parents are being encouraged to swap screens for outdoor games."
+  },
+  "quiz": [
+    {
+      "question": "What are many three-year-olds struggling with according to the research?",
+      "options": [
+        "Reading long books",
+        "Poor or delayed motor skills",
+        "Using computers too much",
+        "Speaking foreign languages"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What is the main goal of the Skip-Cymru programme?",
+      "options": [
+        "To teach children how to use new tablets",
+        "To help children develop basic movement skills through games",
+        "To organize professional sports competitions",
+        "To test children in mathematics"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think children today spend too much time on screens instead of playing outside? Why?",
+      "sample_answer": "Yes, I think many children spend too much time on phones and computers because digital games are very easy to access and fun. However, playing outside is important for their health and motor skills.",
+      "checklist": [
+        "Express a clear opinion",
+        "Give reasons related to screen time",
+        "Mention outdoor play"
+      ]
+    },
+    {
+      "question": "How can parents help their young children stay active at home without spending a lot of money?",
+      "sample_answer": "Parents can use everyday objects like rolled-up socks or balloons to play simple catching and throwing games in the living room.",
+      "checklist": [
+        "Suggest practical ideas",
+        "Mention household objects",
+        "Keep the ideas low-cost"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "lesson_id": "2026-12-28_advanced",
+  "date": "2026-12-28",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 161,
+  "source_url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+  "category": "health",
+  "title": "Parents Urged to Prioritize Physical Play Over Screens Amid Rising Motor Skills Crisis",
+  "audio_url": "./data/lessons/2026-12-28/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Health authorities have urgently appealed to parents to substitute digital screens for traditional toys like balls and bats, citing mounting apprehension that contemporary children are forfeiting fundamental motor skills.",
+      "translation_zh": "健康權威機構強烈呼籲父母用球和球棒等傳統玩具代替數位螢幕，並指出人們日益擔心當代兒童正在失去基本的運動技能。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Alarming research indicates that an astonishing eighty-eight percent of three-year-olds exhibit pronounced deficiencies in physical coordination, jeopardizing their long-term health and academic trajectories.",
+      "translation_zh": "令人警惕的研究表明，高達百分之八十八的三歲兒童表現出明顯的身體協調缺陷，這威脅到他們的長期健康和學業發展軌跡。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "Academic experts attribute this alarming deterioration to profound societal shifts, characterized by sedentary lifestyles and diminished outdoor play.",
+      "translation_zh": "學術專家將這種令人擔憂的惡化歸咎於深刻的社會轉變，其特點是久坐不動的生活方式和減少的戶外玩耍機會。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "To counter this worrying trend, researchers have pioneered innovative interventions, such as the Skip-Cymru initiative, which equips educators and families with practical strategies to foster physical literacy through engaging games.",
+      "translation_zh": "為了解決這種令人擔憂的趨勢，研究人員開創了創新的乾預措施，例如 Skip-Cymru 計劃，該計劃為教育工作者和家庭提供實用策略，透過引人入勝的遊戲培養體育素養。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Preliminary trials have demonstrated remarkable efficacy, with delayed motor development rates plummeting significantly following structured movement programs.",
+      "translation_zh": "初步試驗證明瞭顯著的成效，在實施結構化運動計畫後，動作發展遲緩的比率顯著下降。",
+      "start_ms": 28000,
+      "end_ms": 34630
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "Beyond physical robustness, educators emphasize the intrinsic link between core stability and cognitive concentration in the classroom.",
+      "translation_zh": "除了身體健壯之外，教育工作者還強調了核心穩定性與課堂認知注意力之間的內在聯繫。",
+      "start_ms": 34630,
+      "end_ms": 41260
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Consequently, advocates are relentlessly petitioning governmental bodies to integrate comprehensive motor skills training into national curricula, ensuring that the younger generation establishes resilient foundations for lifelong well-being.",
+      "translation_zh": "因此，倡導者正不懈地請願政府機構將全面的運動技能訓練納入國家課程，確保年輕一代為終身福祉奠定堅實的基礎。",
+      "start_ms": 41260,
+      "end_ms": 48260
+    }
+  ],
+  "glossary": {
+    "substitute": {
+      "word": "substitute",
+      "pos": "verb",
+      "ipa": "/ˈsʌbstɪtuːt/",
+      "meaning_zh": "代替，替代",
+      "example": "Parents should substitute outdoor activities for excessive screen time.",
+      "usage_zh": "通常與介系詞 for 連用，表示用某物代替另一物。",
+      "collocations": [
+        "substitute A for B",
+        "substitute a player",
+        "effective substitute"
+      ]
+    },
+    "apprehension": {
+      "word": "apprehension",
+      "pos": "noun",
+      "ipa": "/ˌæprɪˈhɛnʃən/",
+      "meaning_zh": "擔憂，恐懼",
+      "example": "There is growing apprehension regarding children's declining physical fitness.",
+      "usage_zh": "多用於正式文書中，表達對未來不確定情況的焦慮。",
+      "collocations": [
+        "grow with apprehension",
+        "feel apprehension",
+        "public apprehension"
+      ]
+    },
+    "contemporary": {
+      "word": "contemporary",
+      "pos": "adjective",
+      "ipa": "/kənˈtɛmpərəri/",
+      "meaning_zh": "當代的，現代的",
+      "example": "Contemporary children often spend too much time indoors.",
+      "usage_zh": "形容屬於現今這個時代的人事物。",
+      "collocations": [
+        "contemporary society",
+        "contemporary art",
+        "contemporary issues"
+      ]
+    },
+    "forfeit": {
+      "word": "forfeit",
+      "pos": "verb",
+      "ipa": "/ˈfɔːfɪt/",
+      "meaning_zh": "喪失，放棄",
+      "example": "Children must not forfeit their right to play outside.",
+      "usage_zh": "指因某種行為或情況而失去原本擁有的權利或機會。",
+      "collocations": [
+        "forfeit a right",
+        "forfeit an opportunity",
+        "forfeit the game"
+      ]
+    },
+    "trajectory": {
+      "word": "trajectory",
+      "pos": "noun",
+      "ipa": "/trəˈdʒɛktəri/",
+      "meaning_zh": "軌跡，發展方向",
+      "example": "Early education alters a child's academic trajectory.",
+      "usage_zh": "比喻事物發展的路線或走向。",
+      "collocations": [
+        "academic trajectory",
+        "career trajectory",
+        "change trajectory"
+      ]
+    },
+    "sedentary": {
+      "word": "sedentary",
+      "pos": "adjective",
+      "ipa": "/ˈsɛdntəri/",
+      "meaning_zh": "久坐的，缺乏運動的",
+      "example": "A sedentary lifestyle contributes to numerous health issues.",
+      "usage_zh": "形容長時間坐著且活動量極少的生活方式。",
+      "collocations": [
+        "sedentary lifestyle",
+        "sedentary job",
+        "sedentary habits"
+      ]
+    },
+    "diminished": {
+      "word": "diminished",
+      "pos": "adjective",
+      "ipa": "/dɪˈmɪnɪʃt/",
+      "meaning_zh": "減少的，減弱的",
+      "example": "The children suffered from diminished opportunities for social interaction.",
+      "usage_zh": "用來形容數量、價值或重要性降低的狀態。",
+      "collocations": [
+        "diminished capacity",
+        "diminished role",
+        "diminished resources"
+      ]
+    },
+    "pioneer": {
+      "word": "pioneer",
+      "pos": "verb",
+      "ipa": "/ˌpaɪəˈnɪər/",
+      "meaning_zh": "開創，當先鋒",
+      "example": "The university pioneered a new teaching method for motor skills.",
+      "usage_zh": "指在某個領域率先進行探索或開發。",
+      "collocations": [
+        "pioneer a method",
+        "pioneer research",
+        "pioneer new techniques"
+      ]
+    },
+    "efficacy": {
+      "word": "efficacy",
+      "pos": "noun",
+      "ipa": "/ˈɛfɪkəsi/",
+      "meaning_zh": "效力，功效",
+      "example": "Scientists tested the efficacy of the new educational program.",
+      "usage_zh": "通常指計劃、藥物或方法產生預期效果的能力。",
+      "collocations": [
+        "prove efficacy",
+        "test efficacy",
+        "high efficacy"
+      ]
+    },
+    "plummet": {
+      "word": "plummet",
+      "pos": "verb",
+      "ipa": "/ˈplʌmɪt/",
+      "meaning_zh": "暴跌，急遽下降",
+      "example": "Delayed motor skill rates began to plummet after the intervention.",
+      "usage_zh": "形容數額或水準以極快的速度下跌。",
+      "collocations": [
+        "plummet sharply",
+        "plummet in numbers",
+        "prices plummet"
+      ]
+    },
+    "robustness": {
+      "word": "robustness",
+      "pos": "noun",
+      "ipa": "/rəʊˈbʌstnəs/",
+      "meaning_zh": "強健，穩健",
+      "example": "Physical robustness is crucial for healthy childhood development.",
+      "usage_zh": "指系統、身體或結構強壯且健康耐用的特性。",
+      "collocations": [
+        "physical robustness",
+        "system robustness",
+        "ensure robustness"
+      ]
+    },
+    "intrinsic": {
+      "word": "intrinsic",
+      "pos": "adjective",
+      "ipa": "/ɪnˈtrɪnzɪk/",
+      "meaning_zh": "內在的，固有的",
+      "example": "There is an intrinsic connection between movement and learning.",
+      "usage_zh": "指某事物本身所固有的本質特徵。",
+      "collocations": [
+        "intrinsic value",
+        "intrinsic motivation",
+        "intrinsic link"
+      ]
+    },
+    "petition": {
+      "word": "petition",
+      "pos": "verb",
+      "ipa": "/pəˈtɪʃən/",
+      "meaning_zh": "請願，正式懇請",
+      "example": "Parents petitioned the government for better school sports facilities.",
+      "usage_zh": "透過正式文件向權威機構提出請求或抗議。",
+      "collocations": [
+        "petition the government",
+        "petition for change",
+        "sign a petition"
+      ]
+    },
+    "curricula": {
+      "word": "curricula",
+      "pos": "noun",
+      "ipa": "/kəˈrɪkjʊlə/",
+      "meaning_zh": "課程（curriculum的複數形式）",
+      "example": "Schools should update their curricula to include more physical education.",
+      "usage_zh": "指學校或教育機構開設的所有課程總稱。",
+      "collocations": [
+        "school curricula",
+        "national curricula",
+        "revise curricula"
+      ]
+    },
+    "resilient": {
+      "word": "resilient",
+      "pos": "adjective",
+      "ipa": "/rɪˈzɪliənt/",
+      "meaning_zh": "有彈性的，適應力強的",
+      "example": "Children need resilient foundations to overcome modern challenges.",
+      "usage_zh": "形容人或系統在遭受打擊後能夠快速恢復的能力。",
+      "collocations": [
+        "resilient economy",
+        "resilient children",
+        "build resilient systems"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "substitute",
+      "pos": "verb",
+      "ipa": "/ˈsʌbstɪtuːt/",
+      "meaning_zh": "代替",
+      "example": "Parents should substitute outdoor games for digital screens."
+    },
+    {
+      "word": "apprehension",
+      "pos": "noun",
+      "ipa": "/ˌæprɪˈhɛnʃən/",
+      "meaning_zh": "擔憂",
+      "example": "There is growing apprehension over children's health."
+    },
+    {
+      "word": "sedentary",
+      "pos": "adjective",
+      "ipa": "/ˈsɛdntəri/",
+      "meaning_zh": "久坐的",
+      "example": "A sedentary lifestyle harms physical development."
+    },
+    {
+      "word": "efficacy",
+      "pos": "noun",
+      "ipa": "/ˈɛfɪkəsi/",
+      "meaning_zh": "效力",
+      "example": "The program proved its efficacy in trials."
+    },
+    {
+      "word": "resilient",
+      "pos": "adjective",
+      "ipa": "/rɪˈzɪliənt/",
+      "meaning_zh": "富彈性的",
+      "example": "Children need resilient foundations for growth."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "substitute A for B",
+    "explanation_zh": "表示「用 A 來代替 B」，在強調改變習慣或資源配置時非常實用。",
+    "example": "Health authorities urge parents to substitute physical play for screen time."
+  },
+  "quiz": [
+    {
+      "question": "What is the primary concern highlighted by researchers regarding modern children?",
+      "options": [
+        "Children are spending too much money on toys.",
+        "Children are forfeiting fundamental motor skills due to screen time.",
+        "Schools are canceling all academic subjects.",
+        "Parents refuse to send children to school."
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "According to educators, what is the link between core stability and the classroom?",
+      "options": [
+        "It affects cognitive concentration and learning ability.",
+        "It has no impact on academic performance.",
+        "It only helps with art classes.",
+        "It causes children to sleep during lessons."
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How can modern families successfully reduce screen time in favor of physical activities?",
+      "sample_answer": "Families can set strict daily limits on digital devices and actively plan outdoor games or sports together to make physical movement a fun, shared daily habit.",
+      "checklist": [
+        "Propose a practical limit on devices",
+        "Suggest family-oriented physical activities",
+        "Mention making movement enjoyable"
+      ]
+    },
+    {
+      "question": "Should schools be legally required to expand daily motor skills training?",
+      "sample_answer": "Yes, because early physical development directly influences academic focus and lifelong health, making it an essential responsibility for educational institutions.",
+      "checklist": [
+        "Evaluate the link between physical development and learning",
+        "Address the responsibility of schools",
+        "Support the argument with clear reasoning"
+      ]
+    }
+  ]
+}

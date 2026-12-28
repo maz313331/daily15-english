@@ -1,6 +1,16 @@
 {
-  "latest_date": "2026-12-27",
+  "latest_date": "2026-12-28",
   "lessons": [
+    {
+      "date": "2026-12-28",
+      "title": "Parents Urged to Swap Screens for Balls and Bats",
+      "category": "health",
+      "tiers": {
+        "basic": "data/lessons/2026-12-28/lesson_basic.json",
+        "intermediate": "data/lessons/2026-12-28/lesson_intermediate.json",
+        "advanced": "data/lessons/2026-12-28/lesson_advanced.json"
+      }
+    },
     {
       "date": "2026-12-27",
       "title": "US storm continues to disrupt holiday travel",

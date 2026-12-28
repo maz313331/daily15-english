@@ -1,0 +1,390 @@
+{
+  "lesson_id": "2026-12-28_intermediate",
+  "date": "2026-12-28",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 193,
+  "source_url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+  "category": "health",
+  "title": "Parents Urged to Swap Screens for Balls and Bats to Combat Childrens Movement Skills Crisis",
+  "audio_url": "./data/lessons/2026-12-28/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Parents are being encouraged to swap digital screens for traditional toys like balls, bats, and balloons.",
+      "translation_zh": "家长们被鼓励用球、球棒和气球等传统玩具来替代电子屏幕。",
+      "start_ms": 0,
+      "end_ms": 6240
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Experts warn that children are missing out on essential movement skills, which could threaten their long-term health and academic success.",
+      "translation_zh": "专家警告说，孩子们正在失去基本的动作技能，这可能会威胁到他们的长期健康和学业成功。",
+      "start_ms": 6240,
+      "end_ms": 13240
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Recent research suggests that a staggering number of young children suffer from delayed motor skills.",
+      "translation_zh": "最新研究表明，有惊人数量的幼儿患有动作技能发育迟缓。",
+      "start_ms": 13240,
+      "end_ms": 19090
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "According to studies by the University of Wales Trinity Saint David, up to 88% of three-year-olds have poor coordination.",
+      "translation_zh": "根据威尔士三一圣大卫大学的研究，高达88%的三岁幼儿存在协调能力差的问题。",
+      "start_ms": 19090,
+      "end_ms": 26090
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "This includes fundamental difficulties with catching, throwing, and kicking.",
+      "translation_zh": "这包括在接球、投掷和踢球方面的根本困难。",
+      "start_ms": 26090,
+      "end_ms": 29600
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Researchers emphasize that these physical abilities are closely connected to brain development and classroom readiness.",
+      "translation_zh": "研究人员强调，这些身体能力与大脑发育和课堂准备状态密切相关。",
+      "start_ms": 29600,
+      "end_ms": 35450
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "The decline in movement skills is largely driven by modern lifestyles, including excessive screen time and reduced outdoor play.",
+      "translation_zh": "动作技能的下降主要是由现代生活方式驱动的，包括过度的屏幕时间和减少的户外玩耍。",
+      "start_ms": 35450,
+      "end_ms": 42450
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "To combat this issue, specialists have developed innovative programmes like Skip-Cymru.",
+      "translation_zh": "为了解决这个问题，专家们开发了诸如Skip-Cymru之类的创新项目。",
+      "start_ms": 42450,
+      "end_ms": 46740
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "This initiative trains teachers and parents to incorporate simple physical games into daily routines using everyday household objects.",
+      "translation_zh": "该计划培训教师和家长使用日常家居用品将简单的体育游戏融入日常生活。",
+      "start_ms": 46740,
+      "end_ms": 53740
+    },
+    {
+      "id": 10,
+      "paragraph_index": 3,
+      "text": "Early interventions have shown remarkable results in clinical trials.",
+      "translation_zh": "早期干预在临床试验中显示出了显著的结果。",
+      "start_ms": 53740,
+      "end_ms": 57250
+    },
+    {
+      "id": 11,
+      "paragraph_index": 3,
+      "text": "In one study, the proportion of children with delayed motor development dropped dramatically from 88% to 33% after a ten-week training period.",
+      "translation_zh": "在一项研究中，经过为期十周的培训期，存在动作发育迟缓的儿童比例从88%急剧下降至33%。|",
+      "start_ms": 57250,
+      "end_ms": 64250
+    },
+    {
+      "id": 12,
+      "paragraph_index": 3,
+      "text": "Experts believe that helping children build physical confidence early in life will encourage them to remain active and focused as they grow older.",
+      "translation_zh": "专家相信，帮助儿童在生命早期建立身体自信，将鼓励他们在长大后保持活跃和专注。",
+      "start_ms": 64250,
+      "end_ms": 71250
+    }
+  ],
+  "glossary": {
+    "encourage": {
+      "word": "encourage",
+      "pos": "verb",
+      "ipa": "/ɪnˈkʌrɪdʒ/",
+      "meaning_zh": "鼓励",
+      "example": "Parents are encouraged to limit their children's screen time.",
+      "usage_zh": "通常用于被动语态，表示受到激励去做某事。",
+      "collocations": [
+        "encourage participation",
+        "encourage learning",
+        "strongly encourage"
+      ]
+    },
+    "essential": {
+      "word": "essential",
+      "pos": "adjective",
+      "ipa": "/ɪˈsenʃl/",
+      "meaning_zh": "必不可少的",
+      "example": "Good motor skills are essential for a child's overall development.",
+      "usage_zh": "用来形容对某事极为重要或不可或缺的事物。",
+      "collocations": [
+        "essential skill",
+        "essential part",
+        "absolutely essential"
+      ]
+    },
+    "threaten": {
+      "word": "threaten",
+      "pos": "verb",
+      "ipa": "/ˈθretn/",
+      "meaning_zh": "威胁",
+      "example": "Poor health habits can threaten a person's future well-being.",
+      "usage_zh": "用于表达某种情况对人或物构成潜在危险。",
+      "collocations": [
+        "threaten success",
+        "threaten stability",
+        "directly threaten"
+      ]
+    },
+    "staggering": {
+      "word": "staggering",
+      "pos": "adjective",
+      "ipa": "/ˈstæɡərɪŋ/",
+      "meaning_zh": "令人震惊的",
+      "example": "The report revealed a staggering lack of physical activity among youths.",
+      "usage_zh": "用来形容数量或程度大得让人吃惊。",
+      "collocations": [
+        "staggering amount",
+        "staggering cost",
+        "staggering statistic"
+      ]
+    },
+    "coordination": {
+      "word": "coordination",
+      "pos": "noun",
+      "ipa": "/koʊˌɔːrdnˈeɪʃn/",
+      "meaning_zh": "协调性",
+      "example": "Ball games help young children improve their hand-eye coordination.",
+      "usage_zh": "指身体各部分配合运动的能力。",
+      "collocations": [
+        "poor coordination",
+        "improve coordination",
+        "motor coordination"
+      ]
+    },
+    "fundamental": {
+      "word": "fundamental",
+      "pos": "adjective",
+      "ipa": "/ˌfʌndəˈmentl/",
+      "meaning_zh": "基础的",
+      "example": "Running and jumping are fundamental movement skills.",
+      "usage_zh": "形容处于基础地位或十分重要的事物。",
+      "collocations": [
+        "fundamental principle",
+        "fundamental change",
+        "fundamental skill"
+      ]
+    },
+    "emphasize": {
+      "word": "emphasize",
+      "pos": "verb",
+      "ipa": "/ˈemfəsaɪz/",
+      "meaning_zh": "强调",
+      "example": "The researchers emphasize the importance of early childhood education.",
+      "usage_zh": "用于突出某观点或重要性。",
+      "collocations": [
+        "emphasize the importance",
+        "strongly emphasize",
+        "emphasize that"
+      ]
+    },
+    "decline": {
+      "word": "decline",
+      "pos": "noun",
+      "ipa": "/dɪˈklaɪn/",
+      "meaning_zh": "下降",
+      "example": "There has been a steady decline in outdoor play over the last decade.",
+      "usage_zh": "常与介词in连用，表示数量或质量的减少。",
+      "collocations": [
+        "steady decline",
+        "decline in",
+        "sharp decline"
+      ]
+    },
+    "excessive": {
+      "word": "excessive",
+      "pos": "adjective",
+      "ipa": "/ɪkˈsesɪv/",
+      "meaning_zh": "过度的",
+      "example": "Excessive screen time can negatively affect children's sleep.",
+      "usage_zh": "形容超出正常或合理范围的程度。",
+      "collocations": [
+        "excessive use",
+        "excessive amount",
+        "excessive consumption"
+      ]
+    },
+    "innovative": {
+      "word": "innovative",
+      "pos": "adjective",
+      "ipa": "/ˈɪnəveɪtɪv/",
+      "meaning_zh": "创新的",
+      "example": "The school introduced an innovative programme to teach mathematics.",
+      "usage_zh": "用来形容方法或想法具有新意和创造力。",
+      "collocations": [
+        "innovative approach",
+        "innovative design",
+        "highly innovative"
+      ]
+    },
+    "incorporate": {
+      "word": "incorporate",
+      "pos": "verb",
+      "ipa": "/ɪnˈkɔːrpəreɪt/",
+      "meaning_zh": "合并",
+      "example": "Teachers try to incorporate fun games into their lessons.",
+      "usage_zh": "指将某物纳为整体的一部分。",
+      "collocations": [
+        "incorporate into",
+        "incorporate design",
+        "incorporate elements"
+      ]
+    },
+    "remarkable": {
+      "word": "remarkable",
+      "pos": "adjective",
+      "ipa": "/rɪˈmɑːrkəbl/",
+      "meaning_zh": "卓越的",
+      "example": "The project achieved remarkable results in just a few months.",
+      "usage_zh": "用来形容引人注目或非常出色的事物。",
+      "collocations": [
+        "remarkable achievement",
+        "remarkable progress",
+        "truly remarkable"
+      ]
+    },
+    "proportion": {
+      "word": "proportion",
+      "pos": "noun",
+      "ipa": "/prəˈpɔːrʃn/",
+      "meaning_zh": "比例",
+      "example": "A large proportion of students prefer studying in groups.",
+      "usage_zh": "用于指总体中的一部分或比例。",
+      "collocations": [
+        "large proportion",
+        "high proportion",
+        "proportion of"
+      ]
+    },
+    "dramatically": {
+      "word": "dramatically",
+      "pos": "adverb",
+      "ipa": "/drəˈmætɪkli/",
+      "meaning_zh": "戏剧性地",
+      "example": "Childhood obesity rates have increased dramatically over the years.",
+      "usage_zh": "用于修饰变化剧烈或突然的情况。",
+      "collocations": [
+        "change dramatically",
+        "increase dramatically",
+        "drop dramatically"
+      ]
+    },
+    "confidence": {
+      "word": "confidence",
+      "pos": "noun",
+      "ipa": "/ˈkɑːnfɪdəns/",
+      "meaning_zh": "信心",
+      "example": "Sports build confidence and social skills in young children.",
+      "usage_zh": "指对自己能力或未来的信念。",
+      "collocations": [
+        "build confidence",
+        "gain confidence",
+        "lack confidence"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "movement",
+      "pos": "noun",
+      "ipa": "/ˈmuːvmənt/",
+      "meaning_zh": "动作",
+      "example": "Basic movement skills are vital for children."
+    },
+    {
+      "word": "academic",
+      "pos": "adjective",
+      "ipa": "/ˌækəˈdemɪk/",
+      "meaning_zh": "学业的",
+      "example": "Good health supports academic success."
+    },
+    {
+      "word": "lifestyle",
+      "pos": "noun",
+      "ipa": "/ˈlaɪfstaɪl/",
+      "meaning_zh": "生活方式",
+      "example": "A sedentary lifestyle can cause health issues."
+    },
+    {
+      "word": "routine",
+      "pos": "noun",
+      "ipa": "/ruːˈtiːn/",
+      "meaning_zh": "例行程序",
+      "example": "Exercise should be part of your daily routine."
+    },
+    {
+      "word": "intervention",
+      "pos": "noun",
+      "ipa": "/ˌɪntərˈvenʃn/",
+      "meaning_zh": "干预",
+      "example": "Early intervention helps students overcome learning difficulties."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "Instead of A, parents are encouraged to do B / swap A for B",
+    "explanation_zh": "用于表达用有益的活动或物品（B）来替代消极或不良的习惯（A）。",
+    "example": "Parents are being encouraged to swap screens for balls and bats."
+  },
+  "quiz": [
+    {
+      "question": "What percentage of three-year-olds in some studies had poor motor skills?",
+      "options": [
+        "33%",
+        "50%",
+        "70%",
+        "88%"
+      ],
+      "answer_index": 3
+    },
+    {
+      "question": "According to the text, what is a primary cause of the decline in children's motor skills?",
+      "options": [
+        "Excessive screen time and less outdoor play",
+        "Expensive school equipment",
+        "Lack of textbooks",
+        "Too many organized sports"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How has technology changed the way children play today compared to previous generations?",
+      "sample_answer": "Technology has made children more sedentary because they spend hours playing video games indoors instead of playing sports outside.",
+      "checklist": [
+        "Compare past and present play habits",
+        "Mention technology's impact",
+        "Use target vocabulary like excessive or lifestyle"
+      ]
+    },
+    {
+      "question": "What simple steps can parents take at home to improve their children's physical coordination?",
+      "sample_answer": "Parents can use everyday objects like rolled-up socks or balloons to play simple catching and throwing games in the living room.",
+      "checklist": [
+        "Suggest practical home activities",
+        "Mention everyday objects",
+        "Explain the benefit for coordination"
+      ]
+    }
+  ]
+}
