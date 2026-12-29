@@ -1,0 +1,367 @@
+{
+  "lesson_id": "2026-12-29_basic",
+  "date": "2026-12-29",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 138,
+  "source_url": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+  "category": "environment",
+  "title": "Do Rhesus Macaques Hold the Secret to Living with Humans?",
+  "audio_url": "./data/lessons/2026-12-29/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Most primate populations in the world are getting smaller.",
+      "translation_zh": "世界上大多數的靈長類動物數量正在減少。",
+      "start_ms": 0,
+      "end_ms": 3510
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "However, rhesus macaques are doing very well living near humans.",
+      "translation_zh": "然而，恆河猴在人類附近生活得非常好。",
+      "start_ms": 3510,
+      "end_ms": 7410
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "This gives us clues about how some animals can survive and succeed in our modern world.",
+      "translation_zh": "這為我們提供了一些線索，說明某些動物如何在我們現代世界中生存並取得成功。",
+      "start_ms": 7410,
+      "end_ms": 13650
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "At an old Buddhist place in Kathmandu, hundreds of these monkeys live.",
+      "translation_zh": "在加德滿都的一個古老佛教場所，住著數百隻這種猴子。",
+      "start_ms": 13650,
+      "end_ms": 18330
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "They look out from behind holy buildings, eat rice gifts, and play on flags.",
+      "translation_zh": "它們從神聖建築的後面探出頭來，吃著米飯供品，並在旗幟上玩耍。",
+      "start_ms": 18330,
+      "end_ms": 23790
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Because there are so many monkeys here, tourists often call it Monkey Temple.",
+      "translation_zh": "因為這裡有太多猴子，遊客經常把它叫做猴廟。",
+      "start_ms": 23790,
+      "end_ms": 28860
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Rhesus macaques live in many places outside of Nepal too.",
+      "translation_zh": "恆河猴在尼泊爾以外的許多地方也生活著。",
+      "start_ms": 28860,
+      "end_ms": 32760
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "No other monkey, except humans, lives in so many different areas.",
+      "translation_zh": "除了人類之外，沒有其他猴子能在這麼多不同的地區生活。",
+      "start_ms": 32760,
+      "end_ms": 37050
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "They can live in hot forests, cold mountains, dry deserts, and wet swamps.",
+      "translation_zh": "它們可以生活在炎熱的森林、寒冷的山脈、乾燥的沙漠和潮濕的沼澤中。",
+      "start_ms": 37050,
+      "end_ms": 42120
+    },
+    {
+      "id": 10,
+      "paragraph_index": 2,
+      "text": "Some even live in big cities, walking on power lines like circus artists.",
+      "translation_zh": "有些甚至住在的大城市裡，像馬戲團藝術家一樣在電線上行走。",
+      "start_ms": 42120,
+      "end_ms": 47190
+    },
+    {
+      "id": 11,
+      "paragraph_index": 2,
+      "text": "People often forget how amazing it is that these monkeys do so well in a human world.",
+      "translation_zh": "人們經常忘記，這些猴子在人類改變的世界中表現得如此出色是多麼令人驚奇。",
+      "start_ms": 47190,
+      "end_ms": 53820
+    }
+  ],
+  "glossary": {
+    "primate": {
+      "word": "primate",
+      "pos": "noun",
+      "ipa": "/ˈpraɪ.meɪt/",
+      "meaning_zh": "靈長類動物",
+      "example": "Humans, apes, and monkeys are all types of primate.",
+      "usage_zh": "指人類、猿和猴子等高級哺乳動物，常在生物學或生態學報導中出現。",
+      "collocations": [
+        "primate population",
+        "primate species"
+      ]
+    },
+    "decline": {
+      "word": "decline",
+      "pos": "verb",
+      "ipa": "/dɪˈklaɪn/",
+      "meaning_zh": "減少，下降",
+      "example": "The number of wild tigers is in decline.",
+      "usage_zh": "可用作動詞或名詞，表示數量或品質的降低。",
+      "collocations": [
+        "in decline",
+        "population decline"
+      ]
+    },
+    "adapt": {
+      "word": "adapt",
+      "pos": "verb",
+      "ipa": "/əˈdæpt/",
+      "meaning_zh": "適應",
+      "example": "Animals must adapt to changes in their environment to survive.",
+      "usage_zh": "強調為了生存而改變自己以符合新的環境或狀況。",
+      "collocations": [
+        "adapt to",
+        "successfully adapt"
+      ]
+    },
+    "trait": {
+      "word": "trait",
+      "pos": "noun",
+      "ipa": "/treɪt/",
+      "meaning_zh": "特徵，特性",
+      "example": "Curiosity is a common trait in young children.",
+      "usage_zh": "指人或動物身上獨特的性格、外表或行為特徵。",
+      "collocations": [
+        "personality trait",
+        "behavioral trait"
+      ]
+    },
+    "succeed": {
+      "word": "succeed",
+      "pos": "verb",
+      "ipa": "/səkˈsiːd/",
+      "meaning_zh": "成功",
+      "example": "Hard work helps students succeed in school.",
+      "usage_zh": "表示達到預期的目標或獲得良好的結果。",
+      "collocations": [
+        "succeed in",
+        "help someone succeed"
+      ]
+    },
+    "ancient": {
+      "word": "ancient",
+      "pos": "adjective",
+      "ipa": "/ˈeɪn.ʃənt/",
+      "meaning_zh": "古老的，古代的",
+      "example": "They visited an ancient temple in the city.",
+      "usage_zh": "用來形容存在了非常久遠時間的事物。",
+      "collocations": [
+        "ancient temple",
+        "ancient history"
+      ]
+    },
+    "complex": {
+      "word": "complex",
+      "pos": "noun",
+      "ipa": "/ˈkɒm.pleks/",
+      "meaning_zh": "建築群，綜合大樓",
+      "example": "The sports complex has a large swimming pool.",
+      "usage_zh": "當名詞時，指一組相關聯的建築物或設施。",
+      "collocations": [
+        "building complex",
+        "temple complex"
+      ]
+    },
+    "notorious": {
+      "word": "notorious",
+      "pos": "adjective",
+      "ipa": "/nəʊˈtɔː.ri.əs/",
+      "meaning_zh": "惡名昭彰的，聲名狼藉的",
+      "example": "The area is notorious for heavy traffic.",
+      "usage_zh": "通常指因為不好的事情而廣為人知。",
+      "collocations": [
+        "notorious for",
+        "become notorious"
+      ]
+    },
+    "ubiquity": {
+      "word": "ubiquity",
+      "pos": "noun",
+      "ipa": "/juːˈbɪk.wə.ti/",
+      "meaning_zh": "普遍存在，無處不在",
+      "example": "The ubiquity of smartphones has changed modern life.",
+      "usage_zh": "用來形容某事物到處都能見到、非常普遍的狀態。",
+      "collocations": [
+        "ubiquity of",
+        "global ubiquity"
+      ]
+    },
+    "geography": {
+      "word": "geography",
+      "pos": "noun",
+      "ipa": "/dʒiˈɒɡ.rə.fi/",
+      "meaning_zh": "地理，分佈範圍",
+      "example": "The bird has a wide geography across the continent.",
+      "usage_zh": "在此處指生物生存的分佈區域或地理範圍。",
+      "collocations": [
+        "wide geography",
+        "study geography"
+      ]
+    },
+    "habitat": {
+      "word": "habitat",
+      "pos": "noun",
+      "ipa": "/ˈhæb.ɪ.tæt/",
+      "meaning_zh": "棲息地",
+      "example": "Deforestation destroys the natural habitat of many animals.",
+      "usage_zh": "指動物或植物自然生長與生活的環境。",
+      "collocations": [
+        "natural habitat",
+        "loss of habitat"
+      ]
+    },
+    "metropolis": {
+      "word": "metropolis",
+      "pos": "noun",
+      "ipa": "/məˈtrɒp.ə.lɪs/",
+      "meaning_zh": "大都市，大城市",
+      "example": "Tokyo is a busy metropolis with millions of people.",
+      "usage_zh": "用來形容規模宏大、人口稠密的經濟或文化中心城市。",
+      "collocations": [
+        "bustling metropolis",
+        "modern metropolis"
+      ]
+    },
+    "fixture": {
+      "word": "fixture",
+      "pos": "noun",
+      "ipa": "/ˈfɪks.tʃər/",
+      "meaning_zh": "固定成員，常客",
+      "example": "He has become a permanent fixture at the local cafe.",
+      "usage_zh": "比喻某人或某物在某個地方待得很久、已經成為不可或缺的一部分。",
+      "collocations": [
+        "permanent fixture",
+        "familiar fixture"
+      ]
+    },
+    "appreciate": {
+      "word": "appreciate",
+      "pos": "verb",
+      "ipa": "/əˈpriː.ʃi.eɪt/",
+      "meaning_zh": "賞識，感激，理解",
+      "example": "We appreciate the help our neighbors gave us.",
+      "usage_zh": "表示理解某事物的價值或對某事心存感激。",
+      "collocations": [
+        "fully appreciate",
+        "appreciate art"
+      ]
+    },
+    "remake": {
+      "word": "remake",
+      "pos": "verb",
+      "ipa": "/riːˈmeɪk/",
+      "meaning_zh": "重製，改造",
+      "example": "Humans continue to remake the landscape for buildings.",
+      "usage_zh": "指改變某事物的原貌或重新製作。",
+      "collocations": [
+        "remake the world",
+        "remake a film"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "primate",
+      "pos": "noun",
+      "ipa": "/ˈpraɪ.meɪt/",
+      "meaning_zh": "靈長類動物",
+      "example": "Humans, apes, and monkeys are all primates."
+    },
+    {
+      "word": "decline",
+      "pos": "verb",
+      "ipa": "/dɪˈklaɪn/",
+      "meaning_zh": "下降，減少",
+      "example": "Many animal populations are in decline today."
+    },
+    {
+      "word": "adapt",
+      "pos": "verb",
+      "ipa": "/əˈdæpt/",
+      "meaning_zh": "適應",
+      "example": "These monkeys quickly adapt to living near humans."
+    },
+    {
+      "word": "ancient",
+      "pos": "adjective",
+      "ipa": "/ˈeɪn.ʃənt/",
+      "meaning_zh": "古老的",
+      "example": "They visited an ancient temple in Nepal."
+    },
+    {
+      "word": "habitat",
+      "pos": "noun",
+      "ipa": "/ˈhæb.ɪ.tæt/",
+      "meaning_zh": "棲息地",
+      "example": "The animals live in different types of natural habitat."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "so ... that ...",
+    "explanation_zh": "用來表示「如此……以致於……」，用來加強程度並說明產生的結果。",
+    "example": "The primates are so notorious that tourists call it Monkey Temple."
+  },
+  "quiz": [
+    {
+      "question": "What is happening to most primate populations in the world?",
+      "options": [
+        "They are growing very fast.",
+        "They are staying the same.",
+        "They are in decline.",
+        "They are moving to cold mountains."
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Why do tourists often call Swayambhunath 'Monkey Temple'?",
+      "options": [
+        "Because there are hundreds of rhesus macaques living there.",
+        "Because people keep pet monkeys inside the temple.",
+        "Because the temple was built by monkeys.",
+        "Because no other animals live there."
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Why do you think rhesus macaques can live in cities while many other animals cannot?",
+      "sample_answer": "I think rhesus macaques can live in cities because they are very smart and can eat different kinds of food found near humans.",
+      "checklist": [
+        "Mentioned animal intelligence",
+        "Talked about food sources",
+        "Used simple A2-B1 English sentences"
+      ]
+    },
+    {
+      "question": "Is it good or bad when wild animals live close to human cities? Why?",
+      "sample_answer": "It can be both good and bad. It is good because animals can survive, but it is bad because they might steal food or cause trouble for people.",
+      "checklist": [
+        "Gave both positive and negative points",
+        "Explained the reasoning clearly",
+        "Used clear and natural language"
+      ]
+    }
+  ]
+}

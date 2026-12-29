@@ -1,0 +1,382 @@
+{
+  "lesson_id": "2026-12-29_intermediate",
+  "date": "2026-12-29",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 213,
+  "source_url": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+  "category": "environment",
+  "title": "The Secrets of the Rhesus Macaque: Thriving in a Human World",
+  "audio_url": "./data/lessons/2026-12-29/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "While most primate populations around the globe are currently in decline, rhesus macaques have successfully adapted to life alongside humans.",
+      "translation_zh": "儘管全球大部分的靈長類動物數量目前都在下降，但恆河猴卻成功適應了與人類共存的生活。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "This remarkable resilience provides valuable insight into the traits that allow certain species to succeed in changing environments.",
+      "translation_zh": "這種非凡的適應力讓我們得以深入了解，有哪些特質能讓特定物種在變遷的環境中生存下來。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "At Swayambhunath, an ancient Buddhist complex perched on a hill west of Kathmandu, hundreds of rhesus macaques make their home.",
+      "translation_zh": "在位於加德滿都以西山丘上的一座古老佛教建築群斯瓦揚布納特，數百隻恆河猴把這裡當成了家。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "These clever monkeys peer out from behind sacred stupas, feast on temple offerings, and swing from colorful prayer flags.",
+      "translation_zh": "這些聰明的猴子從神聖的佛塔後方探出頭來，享用寺廟的供品，並在五顏六色的經幡間盪來盪去。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "In fact, the primates are so notorious for their presence that tourists frequently refer to the location simply as the Monkey Temple.",
+      "translation_zh": "事實上，這些靈長類動物因其無處不在而惡名昭彰，以至於遊客經常直接將這個地方稱為「猴廟」。",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "However, the ubiquity of the rhesus macaque extends far beyond the borders of Nepal.",
+      "translation_zh": "然而，恆河猴的普遍性遠遠超出了尼泊爾的邊界。",
+      "start_ms": 35000,
+      "end_ms": 40460
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Except for humans, no other primate boasts such a sweeping and extensive geographic distribution.",
+      "translation_zh": "除了人類之外，沒有其他靈長類動物擁有如此廣泛且全面的地理分佈。",
+      "start_ms": 40460,
+      "end_ms": 45920
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "These adaptable creatures can be found across a remarkable variety of habitats in Asia, ranging from dense tropical forests to ice-capped mountain ranges reaching heights of over 4,000 meters.",
+      "translation_zh": "這些適應力強的生物可以在亞洲各種非凡的棲息地中被發現，從濃密的熱帶雨林到海拔超過四千公尺、覆蓋著冰雪的山脈。",
+      "start_ms": 45920,
+      "end_ms": 52920
+    },
+    {
+      "id": 9,
+      "paragraph_index": 3,
+      "text": "They also inhabit semi-deserts, humid swamps, and even some of the continent's largest metropolises.",
+      "translation_zh": "牠們也棲息於半沙漠、潮濕的沼澤，甚至是該大陸上一些最大的大都市。",
+      "start_ms": 52920,
+      "end_ms": 58380
+    },
+    {
+      "id": 10,
+      "paragraph_index": 3,
+      "text": "In urban areas, they cleverly navigate the city by walking along power lines like skilled acrobats.",
+      "translation_zh": "在城市地區，牠們像熟練的雜技演員一樣，巧妙地沿著電線在城市中穿梭。",
+      "start_ms": 58380,
+      "end_ms": 64620
+    },
+    {
+      "id": 11,
+      "paragraph_index": 3,
+      "text": "Because they have become such a familiar fixture of the environment, people often fail to fully appreciate their extraordinary success in a world heavily altered by human activity.",
+      "translation_zh": "因為牠們已經成為環境中如此熟悉的一部分，人們常常忽略了去欣賞牠們在被人類大幅改造的世界中所取得的非凡成功。",
+      "start_ms": 64620,
+      "end_ms": 71620
+    }
+  ],
+  "glossary": {
+    "primate": {
+      "word": "primate",
+      "pos": "noun",
+      "ipa": "/ˈpraɪmeɪt/",
+      "meaning_zh": "靈長類動物",
+      "example": "Humans, apes, and monkeys are all classified as primates.",
+      "usage_zh": "通常用於生物學或生態學語境中，指包含人類、猿類和猴類等高等哺乳動物。",
+      "collocations": [
+        "primate population",
+        "primate species",
+        "primate research"
+      ]
+    },
+    "decline": {
+      "word": "decline",
+      "pos": "noun",
+      "ipa": "/dɪˈklaɪn/",
+      "meaning_zh": "下降、衰退",
+      "example": "The factory witnessed a steady decline in production over the last year.",
+      "usage_zh": "可用作名詞或動詞，指數量減少、情況惡化或走下坡路。",
+      "collocations": [
+        "in decline",
+        "sharp decline",
+        "economic decline"
+      ]
+    },
+    "resilience": {
+      "word": "resilience",
+      "pos": "noun",
+      "ipa": "/rɪˈzɪliəns/",
+      "meaning_zh": "恢復力、韌性",
+      "example": "The community showed great resilience in rebuilding after the natural disaster.",
+      "usage_zh": "指在面對壓力、逆境或創傷時能夠迅速恢復或適應的能力。",
+      "collocations": [
+        "build resilience",
+        "mental resilience",
+        "show resilience"
+      ]
+    },
+    "perch": {
+      "word": "perch",
+      "pos": "verb",
+      "ipa": "/pɜːtʃ/",
+      "meaning_zh": "棲息、坐落於高處",
+      "example": "A small bird was perched on the wooden fence.",
+      "usage_zh": "常用於描述動物停在某處，或建築物位於高處的姿態。",
+      "collocations": [
+        "perch on",
+        "perched high above",
+        "perch precariously"
+      ]
+    },
+    "notorious": {
+      "word": "notorious",
+      "pos": "adjective",
+      "ipa": "/nəʊˈtɔːriəs/",
+      "meaning_zh": "惡名昭彰的、聲名狼藉的",
+      "example": "The city is notorious for its heavy traffic during rush hours.",
+      "usage_zh": "通常指因某種壞事或負面特質而廣為人知。",
+      "collocations": [
+        "notorious for",
+        "become notorious",
+        "notorious criminal"
+      ]
+    },
+    "ubiquity": {
+      "word": "ubiquity",
+      "pos": "noun",
+      "ipa": "/juːˈbɪkwɪti/",
+      "meaning_zh": "無處不在、普遍存在",
+      "example": "The ubiquity of smartphones has changed how people communicate.",
+      "usage_zh": "用來形容某事物在各處都看得到，非常普遍。",
+      "collocations": [
+        "global ubiquity",
+        "digital ubiquity",
+        "the ubiquity of"
+      ]
+    },
+    "distribution": {
+      "word": "distribution",
+      "pos": "noun",
+      "ipa": "/ˌdɪstrɪˈbjuːʃn/",
+      "meaning_zh": "分佈、散布",
+      "example": "Scientists studied the geographic distribution of the rare plant species.",
+      "usage_zh": "指某物在空間、地區或群體中的散布情況或分配方式。",
+      "collocations": [
+        "geographic distribution",
+        "wide distribution",
+        "uneven distribution"
+      ]
+    },
+    "habitat": {
+      "word": "habitat",
+      "pos": "noun",
+      "ipa": "/ˈhæbɪtæt/",
+      "meaning_zh": "棲息地",
+      "example": "Deforestation destroys the natural habitat of many wild animals.",
+      "usage_zh": "指動植物自然生長或生活的環境。",
+      "collocations": [
+        "natural habitat",
+        "loss of habitat",
+        "destroy habitat"
+      ]
+    },
+    "metropolis": {
+      "word": "metropolis",
+      "pos": "noun",
+      "ipa": "/məˈtrɒpəlɪs/",
+      "meaning_zh": "大都市、大城市",
+      "example": "Tokyo is a bustling metropolis that never truly sleeps.",
+      "usage_zh": "指一個國家或地區的經濟、政治與文化中心的大城市。",
+      "collocations": [
+        "bustling metropolis",
+        "global metropolis",
+        "modern metropolis"
+      ]
+    },
+    "navigate": {
+      "word": "navigate",
+      "pos": "verb",
+      "ipa": "/ˈnævɪɡeɪt/",
+      "meaning_zh": "導航、穿行、應付",
+      "example": "Sailors used the stars to navigate across the ocean.",
+      "usage_zh": "既可指實體路徑的尋路與穿行，也可比喻應付複雜的情況。",
+      "collocations": [
+        "navigate through",
+        "navigate the city",
+        "successfully navigate"
+      ]
+    },
+    "fixture": {
+      "word": "fixture",
+      "pos": "noun",
+      "ipa": "/ˈfɪkstʃə(r)/",
+      "meaning_zh": "固定設施、常客、長期穩定存在的人事物",
+      "example": "He has been a familiar fixture at the local café for ten years.",
+      "usage_zh": "比喻某人或某事物在某個地方已經存在很久且不可或缺。",
+      "collocations": [
+        "permanent fixture",
+        "familiar fixture",
+        "become a fixture"
+      ]
+    },
+    "alter": {
+      "word": "alter",
+      "pos": "verb",
+      "ipa": "/ˈɔːltə(r)/",
+      "meaning_zh": "改變、修改",
+      "example": "Climate change continues to alter weather patterns around the world.",
+      "usage_zh": "指使事物發生部分變化，但通常不變成完全不同的東西。",
+      "collocations": [
+        "alter significantly",
+        "alter the landscape",
+        "alter course"
+      ]
+    },
+    "insight": {
+      "word": "insight",
+      "pos": "noun",
+      "ipa": "/ˈɪnsaɪt/",
+      "meaning_zh": "見識、深入了解",
+      "example": "The documentary offers deep insight into animal behavior.",
+      "usage_zh": "對複雜情況或問題有深刻、清晰的理解。",
+      "collocations": [
+        "valuable insight",
+        "gain insight",
+        "offer insight into"
+      ]
+    },
+    "adapt": {
+      "word": "adapt",
+      "pos": "verb",
+      "ipa": "/əˈdæpt/",
+      "meaning_zh": "適應、改編",
+      "example": "Animals must adapt to survive in harsh winter conditions.",
+      "usage_zh": "指為了應付新環境或新情況而做出調整。",
+      "collocations": [
+        "adapt to",
+        "quickly adapt",
+        "adapt successfully"
+      ]
+    },
+    "survive": {
+      "word": "survive",
+      "pos": "verb",
+      "ipa": "/səˈvaɪv/",
+      "meaning_zh": "存活、倖存",
+      "example": "Few plants can survive in such a dry desert climate.",
+      "usage_zh": "在困難、危險或災難情況下保持生命或繼續存在。",
+      "collocations": [
+        "survive in",
+        "survive an accident",
+        "struggle to survive"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "resilience",
+      "pos": "noun",
+      "ipa": "/rɪˈzɪliəns/",
+      "meaning_zh": "恢復力、韌性",
+      "example": "The city's resilience was tested by the earthquake."
+    },
+    {
+      "word": "ubiquity",
+      "pos": "noun",
+      "ipa": "/juːˈbɪkwɪti/",
+      "meaning_zh": "普遍存在",
+      "example": "The ubiquity of social media affects teenagers deeply."
+    },
+    {
+      "word": "habitat",
+      "pos": "noun",
+      "ipa": "/ˈhæbɪtæt/",
+      "meaning_zh": "棲息地",
+      "example": "Protecting natural habitats is crucial for endangered animals."
+    },
+    {
+      "word": "metropolis",
+      "pos": "noun",
+      "ipa": "/məˈtrɒpəlɪs/",
+      "meaning_zh": "大都市",
+      "example": "Millions of people live in this sprawling metropolis."
+    },
+    {
+      "word": "alter",
+      "pos": "verb",
+      "ipa": "/ˈɔːltə(r)/",
+      "meaning_zh": "改變、更改",
+      "example": "Human activities heavily alter the global ecosystem."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "Except for [noun], no other [noun] boasts [feature]...",
+    "explanation_zh": "此句型用來強調某個主體在特定群體中的獨特性與唯一性，具有強烈的對比與讚嘆語氣。",
+    "example": "Except for blue whales, no other animal boasts such a massive size."
+  },
+  "quiz": [
+    {
+      "question": "What is one reason why Swayambhunath is frequently referred to as the Monkey Temple?",
+      "options": [
+        "It was built entirely by monkeys.",
+        "Hundreds of rhesus macaques live there and interact with visitors.",
+        "No humans are allowed to enter the temple grounds.",
+        "It is located in the middle of a dense jungle."
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "According to the article, how do rhesus macaques behave in urban metropolises?",
+      "options": [
+        "They hide inside buildings all day long.",
+        "They use power lines to move around the city like acrobats.",
+        "They build nests on the roofs of skyscrapers.",
+        "They rely entirely on public feeding stations."
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Why do you think some animal species successfully adapt to human-altered environments while others struggle?",
+      "sample_answer": "I believe adaptable species like rhesus macaques are generalists that can eat various foods and live in diverse conditions, whereas specialist animals have strict dietary and habitat requirements.",
+      "checklist": [
+        "Use comparison words",
+        "Give specific examples",
+        "Express personal opinions clearly"
+      ]
+    },
+    {
+      "question": "How should humans manage the growing interaction with wildlife in urban areas?",
+      "sample_answer": "Cities should implement policies to prevent people from feeding wild animals, which helps maintain natural behaviors and reduces potential conflicts.",
+      "checklist": [
+        "Discuss urban management",
+        "Propose practical solutions",
+        "Maintain appropriate tone"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "lesson_id": "2026-12-29_advanced",
+  "date": "2026-12-29",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 149,
+  "source_url": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+  "category": "environment",
+  "title": "The Resilient Rhesus Macaque: Thriving in the Anthropocene",
+  "audio_url": "./data/lessons/2026-12-29/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "While the vast majority of the world's primate populations face severe decline, rhesus macaques have demonstrated an extraordinary capacity to adapt to human-dominated environments.",
+      "translation_zh": "儘管世界上絕大多數靈長類動物族群正面臨嚴重的數量下降，恆河猴卻展現出非凡的適應能力，能夠適應人類主導的環境。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "At Swayambhunath, an ancient Buddhist complex perched atop a hill west of Kathmandu, hundreds of these old world monkeys peer from behind stupas, consume temple offerings, and navigate urban landscapes with impunity.",
+      "translation_zh": "在加德滿都以西一座山丘上的古老佛教建築群斯瓦揚布納特寺，數百隻這種舊大陸猴子從佛塔後方探出頭來，享用寺廟的供品，並在都市景觀中橫行無阻。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "The ubiquitous presence of Macaca mulatta extends far beyond Nepal, establishing a geographic range surpassed only by human beings.",
+      "translation_zh": "小獼猴（Macaca mulatta）無處不在的存在遠遠超越了尼泊爾，建立了一個僅次於人類的廣闊地理分佈範圍。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "These resilient primates occupy an astonishing array of habitats across Asia, ranging from dense tropical rainforests and arid semi-deserts to freezing mountain ranges exceeding 4,000 meters in altitude.",
+      "translation_zh": "這些韌性十足的靈長類動物佔據了亞洲各地驚人的棲息地，從茂密的熱帶雨林和乾旱的半沙漠，到海拔超過 4,000 米的冰雪山脈。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 2,
+      "text": "Furthermore, they have successfully infiltrated some of the continent's most sprawling metropolises, traversing overhead power lines with the poise of tightrope walkers.",
+      "translation_zh": "此外，牠們成功滲透進了該大陸一些最龐大的大都市，以走鋼索者的姿態泰然自若地穿梭於高架電線上。",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "Despite being deeply embedded in local environments, people frequently overlook the profound evolutionary significance of their triumph in a world fundamentally altered by anthropogenic forces.",
+      "translation_zh": "儘管牠們已深深融入當地環境，人們卻經常忽略牠們在一個被人類活動根本改變的世界中取得巨大成功的深遠演化意義。",
+      "start_ms": 35000,
+      "end_ms": 42000
+    }
+  ],
+  "glossary": {
+    "primate": {
+      "word": "primate",
+      "pos": "noun",
+      "ipa": "/ˈpraɪ.meɪt/",
+      "meaning_zh": "靈長類動物",
+      "example": "Primates share a common ancestor with humans.",
+      "usage_zh": "通常用於生物學與人類學語境，指猴子、猿類及人類等。",
+      "collocations": [
+        "primate species",
+        "primate population",
+        "non-human primate"
+      ]
+    },
+    "decline": {
+      "word": "decline",
+      "pos": "noun",
+      "ipa": "/dɪˈklaɪn/",
+      "meaning_zh": "衰退，下降",
+      "example": "The rapid decline of biodiversity is a global concern.",
+      "usage_zh": "可用作動詞或名詞，指數量、水準或價值的持續下降。",
+      "collocations": [
+        "in decline",
+        "steep decline",
+        "economic decline"
+      ]
+    },
+    "adapt": {
+      "word": "adapt",
+      "pos": "verb",
+      "ipa": "/əˈdæpt/",
+      "meaning_zh": "適應",
+      "example": "Animals must adapt to changing climates to survive.",
+      "usage_zh": "常與介詞 to 連用，表示調整自身以符合新環境或條件。",
+      "collocations": [
+        "adapt to",
+        "adapt quickly",
+        "successfully adapt"
+      ]
+    },
+    "perched": {
+      "word": "perched",
+      "pos": "adjective",
+      "ipa": "/pɜːtʃt/",
+      "meaning_zh": "棲息的，坐落於高處的",
+      "example": "The castle is perched precariously on a rocky cliff.",
+      "usage_zh": "常用於形容建築物或動物高高地停留在某處邊緣。",
+      "collocations": [
+        "perched on a hill",
+        "perched high above",
+        "perched precariously"
+      ]
+    },
+    "ubiquity": {
+      "word": "ubiquity",
+      "pos": "noun",
+      "ipa": "/juːˈbɪkwɪti/",
+      "meaning_zh": "無處不在，普遍存在",
+      "example": "The ubiquity of smartphones has transformed modern communication.",
+      "usage_zh": "用於正式文體，形容某事物隨處可見的狀態。",
+      "collocations": [
+        "global ubiquity",
+        "digital ubiquity",
+        "ubiquity of technology"
+      ]
+    },
+    "sweeping": {
+      "word": "sweeping",
+      "pos": "adjective",
+      "ipa": "/ˈswiːpɪŋ/",
+      "meaning_zh": "廣泛的，全面的",
+      "example": "The government announced sweeping reforms in education.",
+      "usage_zh": "常修飾影響範圍廣大的改革、變革或地理範圍。",
+      "collocations": [
+        "sweeping changes",
+        "sweeping reforms",
+        "sweeping generalization"
+      ]
+    },
+    "habitat": {
+      "word": "habitat",
+      "pos": "noun",
+      "ipa": "/ˈhæbɪtæt/",
+      "meaning_zh": "棲息地",
+      "example": "Deforestation destroys the natural habitat of many endangered species.",
+      "usage_zh": "指動植物自然生長與生活的環境。",
+      "collocations": [
+        "natural habitat",
+        "loss of habitat",
+        "habitat destruction"
+      ]
+    },
+    "arid": {
+      "word": "arid",
+      "pos": "adjective",
+      "ipa": "/ˈær.ɪd/",
+      "meaning_zh": "乾旱的，荒蕪的",
+      "example": "Cacti are well-suited for survival in arid regions.",
+      "usage_zh": "形容降雨量極少、極為乾燥的氣候或地區。",
+      "collocations": [
+        "arid region",
+        "arid climate",
+        "arid landscape"
+      ]
+    },
+    "metropolis": {
+      "word": "metropolis",
+      "pos": "noun",
+      "ipa": "/məˈtrɒp.əl.ɪs/",
+      "meaning_zh": "大都市，大城市",
+      "example": "Tokyo is a bustling metropolis known for its technological innovation.",
+      "usage_zh": "指人口稠密、經濟文化高度發達的大城市。",
+      "collocations": [
+        "bustling metropolis",
+        "global metropolis",
+        "sprawling metropolis"
+      ]
+    },
+    "traverse": {
+      "word": "traverse",
+      "pos": "verb",
+      "ipa": "/trəˈvɜːs/",
+      "meaning_zh": "橫越，穿過",
+      "example": "Explorers had to traverse treacherous terrain to reach the peak.",
+      "usage_zh": "正式用語，指跨越、走過某個區域。",
+      "collocations": [
+        "traverse a landscape",
+        "traverse the globe",
+        "safely traverse"
+      ]
+    },
+    "poise": {
+      "word": "poise",
+      "pos": "noun",
+      "ipa": "/pɔɪz/",
+      "meaning_zh": "沉著，平衡",
+      "example": "She maintained her poise despite the difficult questions.",
+      "usage_zh": "既可指身體動作的平衡，也可指心理上的從容不迫。",
+      "collocations": [
+        "maintain poise",
+        "grace and poise",
+        "lose poise"
+      ]
+    },
+    "embed": {
+      "word": "embed",
+      "pos": "verb",
+      "ipa": "/ɪmˈbed/",
+      "meaning_zh": "嵌入，深植",
+      "example": "The core values are deeply embedded in the company culture.",
+      "usage_zh": "常以被動語態出現，指某事物緊密結合或深植於內部。",
+      "collocations": [
+        "deeply embedded",
+        "embed in society",
+        "embedded journalist"
+      ]
+    },
+    "significance": {
+      "word": "significance",
+      "pos": "noun",
+      "ipa": "/sɪɡˈnɪf.ɪ.kəns/",
+      "meaning_zh": "重要性，意義",
+      "example": "Scientists are still discovering the historical significance of the site.",
+      "usage_zh": "指事物所代表的價值或重大影響。",
+      "collocations": [
+        "cultural significance",
+        "historical significance",
+        "profound significance"
+      ]
+    },
+    "anthropogenic": {
+      "word": "anthropogenic",
+      "pos": "adjective",
+      "ipa": "/ˌæn.θrə.pəˈdʒen.ɪk/",
+      "meaning_zh": "人為的",
+      "example": "Climate change is largely driven by anthropogenic carbon emissions.",
+      "usage_zh": "學術與環境科學常用詞，專指由人類活動引起的環境變遷。",
+      "collocations": [
+        "anthropogenic emissions",
+        "anthropogenic climate change",
+        "anthropogenic impact"
+      ]
+    },
+    "alter": {
+      "word": "alter",
+      "pos": "verb",
+      "ipa": "/ˈɔːl.tər/",
+      "meaning_zh": "改變，修改",
+      "example": "New evidence forced detectives to alter their hypothesis.",
+      "usage_zh": "指使事物發生部分變化，但不改變其根本本質。",
+      "collocations": [
+        "alter course",
+        "alter dramatically",
+        "genetically alter"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "capacity",
+      "pos": "noun",
+      "ipa": "/kəˈpæs.ə.ti/",
+      "meaning_zh": "能力，容量",
+      "example": "Humans have a unique capacity for abstract thought."
+    },
+    {
+      "word": "impunity",
+      "pos": "noun",
+      "ipa": "/ɪmˈpjuː.nə.ti/",
+      "meaning_zh": "免受懲罰，免責",
+      "example": "Corrupt officials operated with total impunity for years."
+    },
+    {
+      "word": "astonishing",
+      "pos": "adjective",
+      "ipa": "/əˈstɒn.ɪ.ʃɪŋ/",
+      "meaning_zh": "令人驚訝的",
+      "example": "The athlete made an astonishing recovery from injury."
+    },
+    {
+      "word": "sprawling",
+      "pos": "adjective",
+      "ipa": "/ˈsprɔː.lɪŋ/",
+      "meaning_zh": "蔓延的，龐大的",
+      "example": "The city is a sprawling urban jungle."
+    },
+    {
+      "word": "fundamental",
+      "pos": "adjective",
+      "ipa": "/ˌfʌn.dəˈmen.təl/",
+      "meaning_zh": "根本的，基礎的",
+      "example": "Trust is a fundamental element of any healthy relationship."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "While [clause], [main clause]",
+    "explanation_zh": "用於句首引出對立或對比的背景情況，隨後的主句點出核心事實，能有效提升句子的複雜度與論述感。",
+    "example": "While the vast majority of the world's primate populations face severe decline, rhesus macaques have demonstrated an extraordinary capacity to adapt."
+  },
+  "quiz": [
+    {
+      "question": "According to the article, which aspect of rhesus macaques makes them stand out among primates?",
+      "options": [
+        "Their reliance exclusively on dense tropical rainforests",
+        "Their exceptional geographical range and adaptability to human environments",
+        "Their inability to survive in cold mountain ranges",
+        "Their strictly solitary lifestyle in deep wilderness"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What does the term 'anthropogenic' in the glossary context primarily refer to?",
+      "options": [
+        "Caused or produced by human activities",
+        "Originating from ancient natural disasters",
+        "Related exclusively to primate biology",
+        "Spontaneous ecological mutations"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "In what ways do urbanized wildlife species like rhesus macaques challenge our traditional definition of 'nature' versus 'city'?",
+      "sample_answer": "Animals thriving in metropolises blur the boundary between pristine wilderness and human civilization, showing that nature can evolve right alongside concrete infrastructure.",
+      "checklist": [
+        "Addresses the boundary between wild and urban",
+        "Mentions animal adaptability",
+        "Uses advanced B2+/C1 vocabulary"
+      ]
+    },
+    {
+      "question": "Do you think human expansion poses a long-term threat or an unexpected opportunity for highly adaptable animal species?",
+      "sample_answer": "While generalist species might find new niches in urban landscapes, widespread habitat fragmentation ultimately threatens overall biodiversity and ecosystem stability.",
+      "checklist": [
+        "Evaluates both threats and opportunities",
+        "Considers long-term ecological consequences",
+        "Maintains a coherent, well-structured argument"
+      ]
+    }
+  ]
+}
