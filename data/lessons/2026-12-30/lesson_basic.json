@@ -1,0 +1,399 @@
+{
+  "lesson_id": "2026-12-30_basic",
+  "date": "2026-12-30",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 250,
+  "source_url": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+  "category": "technology",
+  "title": "GTA VI: From Criminal Action to Birdwatching",
+  "audio_url": "./data/lessons/2026-12-30/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Many people expected the new video game Grand Theft Auto VI, or GTA VI, to be only about dangerous crimes.",
+      "translation_zh": "許多人原本預期新型電玩遊戲《俠盜獵車手6》（GTA VI）只會與危險犯罪有關。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Players usually steal fast cars, rob banks, and escape from the police.",
+      "translation_zh": "玩家通常在遊戲中偷竊跑車、搶劫銀行並逃離警察的追捕。",
+      "start_ms": 7000,
+      "end_ms": 11680
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "The writer Harriet Mogie also thought she would spend her time doing antisocial actions in this virtual world.",
+      "translation_zh": "作者哈里特·莫吉（Harriet Mogie）原本也以為自己會在虛擬世界中從事反社會行為。",
+      "start_ms": 11680,
+      "end_ms": 18680
+    },
+    {
+      "id": 4,
+      "paragraph_index": 0,
+      "text": "However, after playing the game for 70 hours, she discovered a completely different way to enjoy it.",
+      "translation_zh": "然而，在遊玩了70個小時之後，她發現了一種完全不同的享受方式。",
+      "start_ms": 18680,
+      "end_ms": 24920
+    },
+    {
+      "id": 5,
+      "paragraph_index": 0,
+      "text": "Instead of breaking the law, she spent most of her time observing wildlife and looking for rare birds.",
+      "translation_zh": "她沒有違法犯紀，而是把大部分時間花在觀察野生動物和尋找稀有鳥類上。",
+      "start_ms": 24920,
+      "end_ms": 31920
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "GTA VI features an amazingly detailed environment with 255 different animal species and 60 bird species.",
+      "translation_zh": "《俠盜獵車手6》擁有令人驚嘆的細緻環境，收錄了255種不同的動物與60種鳥類。",
+      "start_ms": 31920,
+      "end_ms": 37380
+    },
+    {
+      "id": 7,
+      "paragraph_index": 1,
+      "text": "Players can use virtual binoculars to find birds, kayak near dolphins, or explore the local zoo.",
+      "translation_zh": "玩家可以使用虛擬望遠鏡尋找鳥類、在海豚旁划皮艇，或是探索當地的動物園。",
+      "start_ms": 37380,
+      "end_ms": 43620
+    },
+    {
+      "id": 8,
+      "paragraph_index": 1,
+      "text": "The game even shows how industrial pollution affects nature, such as creating dirty water and harming fish.",
+      "translation_zh": "這款遊戲甚至展示了工業污染如何影響自然，例如造成水源污染及傷害魚類。",
+      "start_ms": 43620,
+      "end_ms": 50250
+    },
+    {
+      "id": 9,
+      "paragraph_index": 1,
+      "text": "Because the wildlife details are so accurate, birdwatching experts praise the game for its realism.",
+      "translation_zh": "由於野生動物的細節非常精準，賞鳥專家稱讚這款遊戲具有極高的真實感。",
+      "start_ms": 50250,
+      "end_ms": 56100
+    },
+    {
+      "id": 10,
+      "paragraph_index": 1,
+      "text": "Many bird lovers are even buying video game consoles for the first time just to watch these digital animals.",
+      "translation_zh": "許多鳥類愛好者甚至第一次購買遊戲主機，只為了觀賞這些數位動物。",
+      "start_ms": 56100,
+      "end_ms": 63100
+    },
+    {
+      "id": 11,
+      "paragraph_index": 2,
+      "text": "This surprising experience has changed how the writer plays the game and lives her real life.",
+      "translation_zh": "這個令人意外的體驗改變了作者玩遊戲以及現實生活的方式。",
+      "start_ms": 63100,
+      "end_ms": 69340
+    },
+    {
+      "id": 12,
+      "paragraph_index": 2,
+      "text": "Inside the virtual city, she now drives carefully, stops at red traffic lights, and avoids getting into trouble.",
+      "translation_zh": "在虛擬城市中，她現在會小心駕駛、在紅燈前停下，並避免捲入麻煩。",
+      "start_ms": 69340,
+      "end_ms": 76340
+    },
+    {
+      "id": 13,
+      "paragraph_index": 2,
+      "text": "She even buys petrol and snacks for her character while enjoying the peaceful scenery.",
+      "translation_zh": "她甚至會在欣賞寧靜風景的同時，為自己的角色購買汽油與零食。",
+      "start_ms": 76340,
+      "end_ms": 81800
+    },
+    {
+      "id": 14,
+      "paragraph_index": 2,
+      "text": "In real life, she now pays more attention to local birds and takes off her headphones to hear nature.",
+      "translation_zh": "在現實生活中，她現在更加關注當地的鳥類，並摘下耳機聆聽大自然聲音。",
+      "start_ms": 81800,
+      "end_ms": 88800
+    },
+    {
+      "id": 15,
+      "paragraph_index": 2,
+      "text": "She expected action and excitement, but the game unexpectedly taught her to appreciate the real world around her.",
+      "translation_zh": "她原本期待的是刺激的動作場面，但這款遊戲意想之外地教會她更加珍惜身邊的真實世界。",
+      "start_ms": 88800,
+      "end_ms": 95800
+    }
+  ],
+  "glossary": {
+    "expect": {
+      "word": "expect",
+      "pos": "verb",
+      "ipa": "/ɪkˈspekt/",
+      "meaning_zh": "預料；預期",
+      "example": "We expect the new video game to arrive soon.",
+      "usage_zh": "用於表達對未來事件的預估或期待。",
+      "collocations": [
+        "expect something",
+        "expect to do"
+      ]
+    },
+    "virtual": {
+      "word": "virtual",
+      "pos": "adjective",
+      "ipa": "/ˈvɜːtʃuəl/",
+      "meaning_zh": "虛擬的",
+      "example": "The game provides a rich virtual world for players.",
+      "usage_zh": "描述透過電腦模擬出的環境或體驗。",
+      "collocations": [
+        "virtual world",
+        "virtual reality"
+      ]
+    },
+    "observe": {
+      "word": "observe",
+      "pos": "verb",
+      "ipa": "/əbˈzɜːv/",
+      "meaning_zh": "觀察；注意到",
+      "example": "She spent hours trying to observe local birds.",
+      "usage_zh": "表示仔細觀看或研究事物。",
+      "collocations": [
+        "observe nature",
+        "observe wildlife"
+      ]
+    },
+    "feature": {
+      "word": "feature",
+      "pos": "verb",
+      "ipa": "/ˈfiːtʃə(r)/",
+      "meaning_zh": "以…為特色；包含",
+      "example": "The game features hundreds of animal species.",
+      "usage_zh": "常用於說明產品或作品具備的重要特徵或內容。",
+      "collocations": [
+        "feature prominent details",
+        "feature a variety of"
+      ]
+    },
+    "species": {
+      "word": "species",
+      "pos": "noun",
+      "ipa": "/ˈspiːʃiːz/",
+      "meaning_zh": "物種",
+      "example": "There are many rare species in the forest.",
+      "usage_zh": "生物學分類單位，單複數同型。",
+      "collocations": [
+        "endangered species",
+        "animal species"
+      ]
+    },
+    "binoculars": {
+      "word": "binoculars",
+      "pos": "noun",
+      "ipa": "/bɪˈnɒkjələz/",
+      "meaning_zh": "雙筒望遠鏡",
+      "example": "He used his binoculars to watch the flying birds.",
+      "usage_zh": "通常以複數形式出現，指手持雙筒望遠鏡。",
+      "collocations": [
+        "pair of binoculars",
+        "look through binoculars"
+      ]
+    },
+    "pollution": {
+      "word": "pollution",
+      "pos": "noun",
+      "ipa": "/pəˈluːʃn/",
+      "meaning_zh": "污染",
+      "example": "Industrial pollution can damage local rivers.",
+      "usage_zh": "指環境遭受有害物質破壞的狀態。",
+      "collocations": [
+        "water pollution",
+        "environmental pollution"
+      ]
+    },
+    "accurate": {
+      "word": "accurate",
+      "pos": "adjective",
+      "ipa": "/ˈækjərət/",
+      "meaning_zh": "精確的；準確的",
+      "example": "The bird models in the game are very accurate.",
+      "usage_zh": "常用於形容資訊、數據或模型高度真實無誤。",
+      "collocations": [
+        "accurate information",
+        "highly accurate"
+      ]
+    },
+    "console": {
+      "word": "console",
+      "pos": "noun",
+      "ipa": "/ˈkɒnsəʊl/",
+      "meaning_zh": "遊戲主機",
+      "example": "She bought a new console to play video games.",
+      "usage_zh": "特指專門用於執行電玩遊戲的硬體設備。",
+      "collocations": [
+        "gaming console",
+        "video game console"
+      ]
+    },
+    "experience": {
+      "word": "experience",
+      "pos": "noun",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "meaning_zh": "體驗；經驗",
+      "example": "Playing this game was a surprising experience.",
+      "usage_zh": "可作可數名詞指具體經歷，或不可數名詞指累積的經驗。",
+      "collocations": [
+        "surprising experience",
+        "learning experience"
+      ]
+    },
+    "scenery": {
+      "word": "scenery",
+      "pos": "noun",
+      "ipa": "/ˈsiːnəri/",
+      "meaning_zh": "風景；景色",
+      "example": "They stopped their car to enjoy the beautiful scenery.",
+      "usage_zh": "不可數名詞，指大自然的整體景觀。",
+      "collocations": [
+        "beautiful scenery",
+        "natural scenery"
+      ]
+    },
+    "headphones": {
+      "word": "headphones",
+      "pos": "noun",
+      "ipa": "/ˈhedfəʊnz/",
+      "meaning_zh": "耳機",
+      "example": "She took off her headphones to listen to nature.",
+      "usage_zh": "常以複數形式使用，指配戴在頭上聽音樂的裝置。",
+      "collocations": [
+        "wear headphones",
+        "take off headphones"
+      ]
+    },
+    "appreciate": {
+      "word": "appreciate",
+      "pos": "verb",
+      "ipa": "/əˈpriːʃieɪt/",
+      "meaning_zh": "欣賞；珍惜",
+      "example": "The player learned to appreciate the natural environment.",
+      "usage_zh": "表示體會到事物的價值並加以珍視或享受。",
+      "collocations": [
+        "appreciate nature",
+        "appreciate beauty"
+      ]
+    },
+    "wildlife": {
+      "word": "wildlife",
+      "pos": "noun",
+      "ipa": "/ˈwaɪldlaɪf/",
+      "meaning_zh": "野生動植物",
+      "example": "GTA VI includes a large amount of wildlife.",
+      "usage_zh": "不可數名詞，指自然環境中的野生生物。",
+      "collocations": [
+        "local wildlife",
+        "protect wildlife"
+      ]
+    },
+    "environment": {
+      "word": "environment",
+      "pos": "noun",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "meaning_zh": "環境",
+      "example": "We should protect our natural environment.",
+      "usage_zh": "指人或生物所處的自然或社會周圍條件。",
+      "collocations": [
+        "natural environment",
+        "protect the environment"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "observe",
+      "pos": "verb",
+      "ipa": "/əbˈzɜːv/",
+      "meaning_zh": "觀察；注意到",
+      "example": "She loves to observe birds in the morning."
+    },
+    {
+      "word": "accurate",
+      "pos": "adjective",
+      "ipa": "/ˈækjərət/",
+      "meaning_zh": "精確的；準確的",
+      "example": "The weather forecast was very accurate."
+    },
+    {
+      "word": "console",
+      "pos": "noun",
+      "ipa": "/ˈkɒnsəʊl/",
+      "meaning_zh": "遊戲主機",
+      "example": "He plays games on his console every weekend."
+    },
+    {
+      "word": "appreciate",
+      "pos": "verb",
+      "ipa": "/əˈpriːʃieɪt/",
+      "meaning_zh": "欣賞；珍惜",
+      "example": "I really appreciate your help with my homework."
+    },
+    {
+      "word": "species",
+      "pos": "noun",
+      "ipa": "/ˈspiːʃiːz/",
+      "meaning_zh": "物種",
+      "example": "Scientists found a new species of frog in the jungle."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "Instead of + [verb-ing], [subject] + [verb]",
+    "explanation_zh": "此句型用於表示「沒有做某事，而是做了另一件事」，強調行為上的轉變或替代選擇。",
+    "example": "Instead of breaking the law, she spent most of her time observing wildlife."
+  },
+  "quiz": [
+    {
+      "question": "Why did many bird lovers buy video game consoles recently?",
+      "options": [
+        "To steal fast cars and rob banks",
+        "To go birdwatching inside the game",
+        "To learn how to pollute rivers",
+        "To play high-speed racing games"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How did playing GTA VI affect the writer's real life?",
+      "options": [
+        "She stopped taking daily walks completely.",
+        "She started committing crimes in her city.",
+        "She paid more attention to real nature and bird sounds.",
+        "She bought 60 real birds as pets."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think video games can help people learn about nature and wildlife? Why or why not?",
+      "sample_answer": "Yes, I think video games can help people learn about nature. When games create realistic animals and ecosystems, players become curious about real wildlife. For example, playing GTA VI made the author notice real birds around her.",
+      "checklist": [
+        "State your opinion clearly (yes/no).",
+        "Give a reason supporting your answer.",
+        "Mention an example from the text or personal experience."
+      ]
+    },
+    {
+      "question": "What kind of virtual world would you like to explore in a video game?",
+      "sample_answer": "I would like to explore a virtual ocean. I want to dive deep into the sea to watch colorful corals, whales, and rare fish without needing real diving gear.",
+      "checklist": [
+        "Describe the type of virtual environment.",
+        "Explain what activities you want to do there.",
+        "Use simple and clear sentences."
+      ]
+    }
+  ]
+}

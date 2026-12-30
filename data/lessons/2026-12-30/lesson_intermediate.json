@@ -1,0 +1,390 @@
+{
+  "lesson_id": "2026-12-30_intermediate",
+  "date": "2026-12-30",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 233,
+  "source_url": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+  "category": "technology",
+  "title": "Unexpected Birdwatching in GTA VI",
+  "audio_url": "./data/lessons/2026-12-30/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Most players expected Grand Theft Auto VI to be filled with thrilling heists, reckless driving, and endless virtual crimes.",
+      "translation_zh": "大多數玩家原本預期《俠盜獵車手 6》會充滿驚險的搶劫、危險的飆車以及無休止的虛擬犯罪。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "However, after spending around seventy hours in the fictional world, writer Harriet Mogie found herself pursuing a completely different hobby: birdwatching.",
+      "translation_zh": "然而，在虛擬世界中度過了約七十個小時後，作家哈莉特·莫吉發現自己竟然投入了一項完全不同的嗜好：賞鳥。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Instead of planning dangerous robberies, she spent significant time holding virtual binoculars, observing coastal dolphins, and tracking rare species across the map.",
+      "translation_zh": "她沒有策劃危險的搶案，而是花了大量時間拿著虛擬望遠鏡、觀察沿海的海豚，並在地圖各處追蹤稀有物種。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "The game features approximately 255 animal species, including sixty distinct types of birds that have earned praise from wildlife experts.",
+      "translation_zh": "該遊戲擁有約 255 種動物，其中包括六十種截然不同的鳥類，並獲得了野生動物專家的讚賞。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "In fact, videos of avid birdwatchers buying gaming consoles just to study these digital creatures have recently gone viral on social media.",
+      "translation_zh": "事實上，熱心的賞鳥人士純粹為了研究這些數位生物而購買遊戲機的影片，最近在社群媒體上瘋傳。",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "Mogie and her partner were equally captivated, spending their evenings peacefully exploring Vice City's zoo and looking for hidden creatures along telephone wires.",
+      "translation_zh": "莫吉和她的伴侶同樣深深著迷，她們平靜地度過夜晚，探索罪惡城的動物園，並在電線上尋找隱藏的生物。",
+      "start_ms": 35000,
+      "end_ms": 42000
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "This fascination with nature has noticeably altered the way Mogie behaves inside the game.",
+      "translation_zh": "對大自然的著迷顯著改變了莫吉在遊戲中的行為方式。",
+      "start_ms": 42000,
+      "end_ms": 47460
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Rather than committing violent offenses, she now stops at red lights, assists stranded civilians, and pulls over safely to admire local fauna.",
+      "translation_zh": "她不再犯下暴力罪行，而是會停在紅燈前、協助受困的平民，並安全地靠邊停車以欣賞當地的動物群。",
+      "start_ms": 47460,
+      "end_ms": 54460
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "The game also simulates complex ecological systems, demonstrating how pollution and toxic waste damage riverbanks and mutate local wildlife.",
+      "translation_zh": "該遊戲還模擬了複雜的生態系統，展示了污染與有毒廢物如何破壞河岸並導致當地野生動物產生變異。",
+      "start_ms": 54460,
+      "end_ms": 61460
+    },
+    {
+      "id": 10,
+      "paragraph_index": 3,
+      "text": "Surprisingly, this virtual experience has transformed her relationship with the outdoors in real life.",
+      "translation_zh": "令人驚訝的是，這種虛擬體驗改變了她在現實生活中與戶外大自然的關係。",
+      "start_ms": 61460,
+      "end_ms": 66920
+    },
+    {
+      "id": 11,
+      "paragraph_index": 3,
+      "text": "She now takes out her headphones during her morning commute to identify actual bird calls in her neighborhood.",
+      "translation_zh": "她現在會在早晨通勤時摘下耳機，以便辨識鄰里中真實的鳥鳴聲。",
+      "start_ms": 66920,
+      "end_ms": 73920
+    },
+    {
+      "id": 12,
+      "paragraph_index": 3,
+      "text": "While players anticipated cinematic chaos and adrenaline, the game unexpectedly fostered a genuine appreciation for the natural world around them.",
+      "translation_zh": "儘管玩家期待的是宛如電影般的混亂與腎上腺素飆升，這款遊戲卻出乎意料地培養了對周遭自然世界的真摯欣賞。",
+      "start_ms": 73920,
+      "end_ms": 80920
+    }
+  ],
+  "glossary": {
+    "heist": {
+      "word": "heist",
+      "pos": "n.",
+      "ipa": "/haɪst/",
+      "meaning_zh": "搶劫；劫案",
+      "example": "The thieves spent six months planning the bank heist.",
+      "usage_zh": "常用於指精心策劃的大規模搶劫或盜竊行動。",
+      "collocations": [
+        "bank heist",
+        "plan a heist",
+        "pull off a heist"
+      ]
+    },
+    "binoculars": {
+      "word": "binoculars",
+      "pos": "n.",
+      "ipa": "/bɪˈnɒkjələz/",
+      "meaning_zh": "雙筒望遠鏡",
+      "example": "She used binoculars to spot birds perched high in the canopy.",
+      "usage_zh": "恆為複數名詞，量詞通常搭配 a pair of。",
+      "collocations": [
+        "a pair of binoculars",
+        "through binoculars",
+        "powerful binoculars"
+      ]
+    },
+    "avid": {
+      "word": "avid",
+      "pos": "adj.",
+      "ipa": "/ˈævɪd/",
+      "meaning_zh": "熱衷的；渴望的",
+      "example": "He is an avid reader who finishes two novels every week.",
+      "usage_zh": "常置於名詞前，修飾對某項嗜好極為投入的人。",
+      "collocations": [
+        "avid reader",
+        "avid collector",
+        "avid fan"
+      ]
+    },
+    "console": {
+      "word": "console",
+      "pos": "n.",
+      "ipa": "/ˈkɒnsəʊl/",
+      "meaning_zh": "遊戲主機；控制台",
+      "example": "A new generation of video game consoles was released last year.",
+      "usage_zh": "在科技與娛樂語境中，多指專用電子遊戲主機。",
+      "collocations": [
+        "gaming console",
+        "home console",
+        "handheld console"
+      ]
+    },
+    "captivate": {
+      "word": "captivate",
+      "pos": "v.",
+      "ipa": "/ˈkæptɪveɪt/",
+      "meaning_zh": "使著迷；吸引",
+      "example": "The scenic beauty of the island captivated all the tourists.",
+      "usage_zh": "常用於被動語態，表示被某人或事物深深吸引。",
+      "collocations": [
+        "be captivated by",
+        "captivate audiences",
+        "captivate the imagination"
+      ]
+    },
+    "fascination": {
+      "word": "fascination",
+      "pos": "n.",
+      "ipa": "/ˌfæsɪˈneɪʃn/",
+      "meaning_zh": "著迷；入迷",
+      "example": "Her fascination with astronomy began when she received a small telescope.",
+      "usage_zh": "常與介系詞 with 連用，表示對特定領域的濃厚興趣。",
+      "collocations": [
+        "fascination with",
+        "have a fascination",
+        "endless fascination"
+      ]
+    },
+    "alter": {
+      "word": "alter",
+      "pos": "v.",
+      "ipa": "/ˈɔːltə(r)/",
+      "meaning_zh": "改變；修改",
+      "example": "The unexpected rainstorm altered our travel schedule completely.",
+      "usage_zh": "通常指局部或性質上的變化，語氣較 change 正式。",
+      "collocations": [
+        "alter plans",
+        "alter behavior",
+        "alter drastically"
+      ]
+    },
+    "offense": {
+      "word": "offense",
+      "pos": "n.",
+      "ipa": "/əˈfens/",
+      "meaning_zh": "違法行為；罪行",
+      "example": "Driving without a license is a serious traffic offense.",
+      "usage_zh": "在法律語境中指違規或犯罪行為，常與 commit 搭配。",
+      "collocations": [
+        "commit an offense",
+        "criminal offense",
+        "minor offense"
+      ]
+    },
+    "stranded": {
+      "word": "stranded",
+      "pos": "adj.",
+      "ipa": "/ˈstrændɪd/",
+      "meaning_zh": "滯留的；受困的",
+      "example": "Thousands of passengers were left stranded after the flights were cancelled.",
+      "usage_zh": "形容人因交通中斷或意外事故而無法離開某地。",
+      "collocations": [
+        "leave someone stranded",
+        "stranded passengers",
+        "stranded vehicle"
+      ]
+    },
+    "fauna": {
+      "word": "fauna",
+      "pos": "n.",
+      "ipa": "/ˈfɔːnə/",
+      "meaning_zh": "動物群",
+      "example": "Scientists traveled to the rainforest to study its unique flora and fauna.",
+      "usage_zh": "指某特定地區或時期的所有動物，常與 flora（植物群）並稱。",
+      "collocations": [
+        "flora and fauna",
+        "local fauna",
+        "native fauna"
+      ]
+    },
+    "simulate": {
+      "word": "simulate",
+      "pos": "v.",
+      "ipa": "/ˈsɪmjuleɪt/",
+      "meaning_zh": "模擬；模仿",
+      "example": "The software uses realistic physics to simulate flight conditions.",
+      "usage_zh": "指透過電腦程式、模型或實驗來重現真實情境。",
+      "collocations": [
+        "simulate conditions",
+        "simulate real life",
+        "simulate the effects"
+      ]
+    },
+    "mutate": {
+      "word": "mutate",
+      "pos": "v.",
+      "ipa": "/mjuːˈteɪt/",
+      "meaning_zh": "突變；變異",
+      "example": "The virus mutated into a more contagious variant over the winter.",
+      "usage_zh": "生物學用語，指基因或生物形態發生遺傳結構的改變。",
+      "collocations": [
+        "mutate into",
+        "rapidly mutate",
+        "genetically mutate"
+      ]
+    },
+    "commute": {
+      "word": "commute",
+      "pos": "n.",
+      "ipa": "/kəˈmjuːt/",
+      "meaning_zh": "通勤；通勤路程",
+      "example": "He listens to educational podcasts during his daily train commute.",
+      "usage_zh": "既可作名詞表示上下班路程，亦可作動詞表示通勤。",
+      "collocations": [
+        "morning commute",
+        "daily commute",
+        "long commute"
+      ]
+    },
+    "adrenaline": {
+      "word": "adrenaline",
+      "pos": "n.",
+      "ipa": "/əˈdrenəlɪn/",
+      "meaning_zh": "腎上腺素",
+      "example": "Skydiving gave her a sudden rush of adrenaline.",
+      "usage_zh": "指人體在興奮、緊張或恐懼時分泌的荷爾蒙，象徵刺激感。",
+      "collocations": [
+        "adrenaline rush",
+        "pump adrenaline",
+        "boost of adrenaline"
+      ]
+    },
+    "foster": {
+      "word": "foster",
+      "pos": "v.",
+      "ipa": "/ˈfɒstə(r)/",
+      "meaning_zh": "培養；促進",
+      "example": "The community workshop aims to foster a love for nature among children.",
+      "usage_zh": "指鼓勵或促成某種情感、態度或關係的成長發展。",
+      "collocations": [
+        "foster interest",
+        "foster a sense of",
+        "foster cooperation"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "heist",
+      "pos": "n.",
+      "ipa": "/haɪst/",
+      "meaning_zh": "搶劫；劫案",
+      "example": "The detectives solved the diamond heist within twenty-four hours."
+    },
+    {
+      "word": "avid",
+      "pos": "adj.",
+      "ipa": "/ˈævɪd/",
+      "meaning_zh": "熱衷的；渴望的",
+      "example": "She is an avid birdwatcher who travels globally to see rare species."
+    },
+    {
+      "word": "alter",
+      "pos": "v.",
+      "ipa": "/ˈɔːltə(r)/",
+      "meaning_zh": "改變；更改",
+      "example": "The new policy will alter the way employees interact with clients."
+    },
+    {
+      "word": "simulate",
+      "pos": "v.",
+      "ipa": "/ˈsɪmjuleɪt/",
+      "meaning_zh": "模擬；模仿",
+      "example": "Modern video games accurately simulate weather patterns and lighting."
+    },
+    {
+      "word": "foster",
+      "pos": "v.",
+      "ipa": "/ˈfɒstə(r)/",
+      "meaning_zh": "培養；促進",
+      "example": "Interactive activities help foster curiosity in young students."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "Instead of + [verb-ing], [subject] + [main clause]",
+    "explanation_zh": "此句型用介系詞片語「Instead of + V-ing」（而不是……）置於句首，用來強調主詞放棄或未選擇某項常規行動，轉而採取主要子句中的另一種行為。",
+    "example": "Instead of planning dangerous robberies, she spent significant time observing coastal dolphins."
+  },
+  "quiz": [
+    {
+      "question": "Why did Harriet Mogie change her playing style in GTA VI?",
+      "options": [
+        "She wanted to avoid difficult police missions.",
+        "She became deeply interested in observing the game's wildlife.",
+        "Her console broke down and could not handle high-speed chases.",
+        "She was forced to finish environmental tasks before committing crimes."
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How did playing the game influence Harriet Mogie's real-life habits?",
+      "options": [
+        "She stopped playing console games altogether.",
+        "She decided to volunteer at Vice City's wildlife center.",
+        "She began paying closer attention to real birds during her daily commute.",
+        "She traded her headphones for high-speed sports cars."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Have you ever noticed detailed environmental elements in video games that changed how you explored the virtual world?",
+      "sample_answer": "Yes, while playing open-world adventure games like Red Dead Redemption 2, I found myself ignoring the main quests just to explore dense forests and fish in clear rivers. The realistic weather cycles and animal behaviors made the virtual environment feel alive, which encouraged me to slow down and wander peacefully instead of rushing toward action.",
+      "checklist": [
+        "Mention a specific game or genre",
+        "Describe the environmental details observed",
+        "Explain how it changed your gameplay style"
+      ]
+    },
+    {
+      "question": "Do you think video games can be an effective tool for raising awareness about wildlife and ecological issues? Why or why not?",
+      "sample_answer": "I believe video games can be very effective because they provide active, immersive experiences rather than passive learning. When players interact with dynamic ecosystems and witness firsthand the consequences of pollution or habitat destruction, they develop an emotional connection that often inspires greater curiosity about nature in the real world.",
+      "checklist": [
+        "State a clear opinion",
+        "Explain the benefits of interactivity in gaming",
+        "Connect virtual mechanics to real-world environmental awareness"
+      ]
+    }
+  ]
+}

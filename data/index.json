@@ -1,6 +1,16 @@
 {
-  "latest_date": "2026-12-29",
+  "latest_date": "2026-12-30",
   "lessons": [
+    {
+      "date": "2026-12-30",
+      "title": "GTA VI: From Criminal Action to Birdwatching",
+      "category": "technology",
+      "tiers": {
+        "basic": "data/lessons/2026-12-30/lesson_basic.json",
+        "intermediate": "data/lessons/2026-12-30/lesson_intermediate.json",
+        "advanced": "data/lessons/2026-12-30/lesson_advanced.json"
+      }
+    },
     {
       "date": "2026-12-29",
       "title": "Do Rhesus Macaques Hold the Secret to Living with Humans?",
