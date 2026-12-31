@@ -1,6 +1,16 @@
 {
-  "latest_date": "2026-12-30",
+  "latest_date": "2026-12-31",
   "lessons": [
+    {
+      "date": "2026-12-31",
+      "title": "Gucci Owner Apologizes After Insulting Rich Customers",
+      "category": "work",
+      "tiers": {
+        "basic": "data/lessons/2026-12-31/lesson_basic.json",
+        "intermediate": "data/lessons/2026-12-31/lesson_intermediate.json",
+        "advanced": "data/lessons/2026-12-31/lesson_advanced.json"
+      }
+    },
     {
       "date": "2026-12-30",
       "title": "GTA VI: From Criminal Action to Birdwatching",

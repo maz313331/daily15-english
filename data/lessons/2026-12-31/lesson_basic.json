@@ -1,0 +1,405 @@
+{
+  "lesson_id": "2026-12-31_basic",
+  "date": "2026-12-31",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 216,
+  "source_url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+  "category": "work",
+  "title": "Gucci Owner Apologizes After Insulting Rich Customers",
+  "audio_url": "./data/lessons/2026-12-31/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Luca de Meo is the boss of Kering, the company that owns the luxury brand Gucci.",
+      "translation_zh": "盧卡·德·梅奧（Luca de Meo）是擁有奢華品牌 Gucci 的開雲集團（Kering）老闆。",
+      "start_ms": 0,
+      "end_ms": 6240
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Recently, a video from a private meeting was shared on social media.",
+      "translation_zh": "最近，一段來自內部會議的影片在社群媒體上流傳。",
+      "start_ms": 6240,
+      "end_ms": 10920
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "In the video, de Meo called rich customers \"crazy\" and said the company milked them \"like cows.\"",
+      "translation_zh": "在影片中，德·梅奧稱富有客戶「瘋狂」，並表示公司像「榨乳牛」一樣搾取他們。",
+      "start_ms": 10920,
+      "end_ms": 17550
+    },
+    {
+      "id": 4,
+      "paragraph_index": 0,
+      "text": "He also suggested that these big spenders had a psychological problem.",
+      "translation_zh": "他還暗示這些大客戶有心理問題。",
+      "start_ms": 17550,
+      "end_ms": 21840
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "After the video leaked, de Meo issued a public apology.",
+      "translation_zh": "在影片外流後，德·梅奧發表了公開道歉。",
+      "start_ms": 21840,
+      "end_ms": 25740
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "He stated that his words were wrong and that he was truly sorry.",
+      "translation_zh": "他表示自己的言論是錯誤的，並感到非常抱歉。",
+      "start_ms": 25740,
+      "end_ms": 30810
+    },
+    {
+      "id": 7,
+      "paragraph_index": 1,
+      "text": "He explained that he meant to criticize his own company for taking loyal clients for granted.",
+      "translation_zh": "他解釋說，他本意是批評自己的公司把忠實客戶視為理所當然。",
+      "start_ms": 30810,
+      "end_ms": 37050
+    },
+    {
+      "id": 8,
+      "paragraph_index": 1,
+      "text": "Despite his apology, Kering's share price dropped by four percent before recovering slightly.",
+      "translation_zh": "儘管他公開道歉，開雲集團的股價仍下跌了 4%，隨後小幅回升。",
+      "start_ms": 37050,
+      "end_ms": 42120
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Fashion experts say that an apology may not be enough to fix the damage.",
+      "translation_zh": "時尚專家表示，僅憑道歉可能不足以彌補傷害。",
+      "start_ms": 42120,
+      "end_ms": 47580
+    },
+    {
+      "id": 10,
+      "paragraph_index": 2,
+      "text": "Priya Raj, a fashion buyer, explained that rich clients might feel embarrassed and angry.",
+      "translation_zh": "時尚買手普里亞·拉傑（Priya Raj）解釋說，富有客戶可能會感到尷尬和憤怒。",
+      "start_ms": 47580,
+      "end_ms": 53040
+    },
+    {
+      "id": 11,
+      "paragraph_index": 2,
+      "text": "She noted that these top spenders want real respect, not just fake friendships.",
+      "translation_zh": "她指出，這些頂級消費者想要的是真正的尊重，而不是虛假的友誼。",
+      "start_ms": 53040,
+      "end_ms": 58110
+    },
+    {
+      "id": 12,
+      "paragraph_index": 2,
+      "text": "Furthermore, rival luxury brands are ready to attract these unhappy customers away from Gucci.",
+      "translation_zh": "此外，競爭對手奢華品牌已準備好將這些不滿的客戶從 Gucci 吸引走。",
+      "start_ms": 58110,
+      "end_ms": 63570
+    },
+    {
+      "id": 13,
+      "paragraph_index": 3,
+      "text": "This incident happened during a difficult period for the luxury market.",
+      "translation_zh": "這起事件發生在精品市場面臨困境的時期。",
+      "start_ms": 63570,
+      "end_ms": 67860
+    },
+    {
+      "id": 14,
+      "paragraph_index": 3,
+      "text": "Sales have been falling in Europe and China because people are spending less money.",
+      "translation_zh": "由於人們減少消費，歐洲和中國的銷售額持續下滑。",
+      "start_ms": 67860,
+      "end_ms": 73320
+    },
+    {
+      "id": 15,
+      "paragraph_index": 3,
+      "text": "Also, another Gucci executive recently apologized after saying the company \"ripped off\" customers by raising handbag prices.",
+      "translation_zh": "此外，另一位 Gucci 高層最近也因表示公司透過提高手袋價格來「敲詐」顧客而道歉。",
+      "start_ms": 73320,
+      "end_ms": 79950
+    },
+    {
+      "id": 16,
+      "paragraph_index": 3,
+      "text": "These mistakes have created more problems for the famous fashion house.",
+      "translation_zh": "這些失誤為這家知名時尚品牌帶來了更多問題。",
+      "start_ms": 79950,
+      "end_ms": 84240
+    }
+  ],
+  "glossary": {
+    "apologize": {
+      "word": "apologize",
+      "pos": "verb",
+      "ipa": "/əˈpɒl.ə.dʒaɪz/",
+      "meaning_zh": "道歉",
+      "example": "He decided to apologize to his team for making the mistake.",
+      "usage_zh": "常用於向某人表達歉意，接 for 表明道歉的原因。",
+      "collocations": [
+        "apologize to someone",
+        "sincerely apologize"
+      ]
+    },
+    "luxury": {
+      "word": "luxury",
+      "pos": "noun",
+      "ipa": "/ˈlʌk.ʃər.i/",
+      "meaning_zh": "奢侈品；奢華",
+      "example": "The company sells luxury fashion items to high-spending clients.",
+      "usage_zh": "可用作名詞或修飾其他名詞，形容昂貴且高檔的事物。",
+      "collocations": [
+        "luxury brand",
+        "luxury goods"
+      ]
+    },
+    "customer": {
+      "word": "customer",
+      "pos": "noun",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "meaning_zh": "顧客，客戶",
+      "example": "Every retail business tries to satisfy its main customers.",
+      "usage_zh": "指購買商品或服務的人。",
+      "collocations": [
+        "loyal customer",
+        "customer service"
+      ]
+    },
+    "private": {
+      "word": "private",
+      "pos": "adjective",
+      "ipa": "/ˈpraɪ.vət/",
+      "meaning_zh": "私人的，不公開的",
+      "example": "The discussion took place during a private meeting.",
+      "usage_zh": "形容不對非相關大眾公開的活動、場所或資訊。",
+      "collocations": [
+        "private meeting",
+        "private life"
+      ]
+    },
+    "suggest": {
+      "word": "suggest",
+      "pos": "verb",
+      "ipa": "/səˈdʒest/",
+      "meaning_zh": "暗示；提議",
+      "example": "The report suggested that sales would improve next year.",
+      "usage_zh": "表示提出看法或暗指某種可能性，後常接 that 子句。",
+      "collocations": [
+        "strongly suggest",
+        "suggest that"
+      ]
+    },
+    "leak": {
+      "word": "leak",
+      "pos": "verb",
+      "ipa": "/liːk/",
+      "meaning_zh": "洩漏，外流",
+      "example": "The secret video leaked to the press yesterday.",
+      "usage_zh": "常用於描述未經授權或意外流出的資訊或影片。",
+      "collocations": [
+        "leak information",
+        "leak online"
+      ]
+    },
+    "criticize": {
+      "word": "criticize",
+      "pos": "verb",
+      "ipa": "/ˈkrɪt.ɪ.saɪz/",
+      "meaning_zh": "批評，指責",
+      "example": "The manager criticized the decision made by the committee.",
+      "usage_zh": "常用於表達對某人、某事或某行為的不滿或審查。",
+      "collocations": [
+        "sharply criticize",
+        "criticize someone for"
+      ]
+    },
+    "loyal": {
+      "word": "loyal",
+      "pos": "adjective",
+      "ipa": "/ˈlɔɪ.əl/",
+      "meaning_zh": "忠誠的，忠實的",
+      "example": "She has been a loyal supporter of the brand for years.",
+      "usage_zh": "形容對品牌、朋友或組織長期維持支持或信任。",
+      "collocations": [
+        "loyal customer",
+        "stay loyal"
+      ]
+    },
+    "damage": {
+      "word": "damage",
+      "pos": "noun",
+      "ipa": "/ˈdæm.ɪdʒ/",
+      "meaning_zh": "損害，破壞",
+      "example": "The rude remarks caused serious damage to their reputation.",
+      "usage_zh": "常用於表示對形象、聲譽或實體物造成的傷害。",
+      "collocations": [
+        "cause damage",
+        "repair the damage"
+      ]
+    },
+    "embarrassed": {
+      "word": "embarrassed",
+      "pos": "adjective",
+      "ipa": "/ɪmˈbær.əst/",
+      "meaning_zh": "感到難堪的，尷尬的",
+      "example": "He felt embarrassed after realizing his mistake in public.",
+      "usage_zh": "形容人因為窘境、失言或犯錯而感到難為情。",
+      "collocations": [
+        "feel embarrassed",
+        "deeply embarrassed"
+      ]
+    },
+    "rival": {
+      "word": "rival",
+      "pos": "noun",
+      "ipa": "/ˈraɪ.vəl/",
+      "meaning_zh": "競爭對手",
+      "example": "Their main rival in the market launched a new campaign.",
+      "usage_zh": "指在同一個商業市場或競賽中相互競爭的人或公司。",
+      "collocations": [
+        "rival company",
+        "main rival"
+      ]
+    },
+    "incident": {
+      "word": "incident",
+      "pos": "noun",
+      "ipa": "/ˈɪn.sɪ.dənt/",
+      "meaning_zh": "事件，事故",
+      "example": "The whole incident was recorded on video.",
+      "usage_zh": "指發生的特定事情，常指令人尷尬或引起爭議的事件。",
+      "collocations": [
+        "unfortunate incident",
+        "recent incident"
+      ]
+    },
+    "executive": {
+      "word": "executive",
+      "pos": "noun",
+      "ipa": "/ɪɡˈzek.jə.tɪv/",
+      "meaning_zh": "主管，高層管理人員",
+      "example": "The senior executive delivered a speech at the conference.",
+      "usage_zh": "指在企業組織中負責決策的高階管理人士。",
+      "collocations": [
+        "chief executive",
+        "company executive"
+      ]
+    },
+    "market": {
+      "word": "market",
+      "pos": "noun",
+      "ipa": "/ˈmɑː.kɪt/",
+      "meaning_zh": "市場",
+      "example": "Demand for high-end fashion is changing in the global market.",
+      "usage_zh": "指特定商品或服務的買賣領域與商業環境。",
+      "collocations": [
+        "luxury market",
+        "global market"
+      ]
+    },
+    "respect": {
+      "word": "respect",
+      "pos": "noun",
+      "ipa": "/rɪˈspekt/",
+      "meaning_zh": "尊重，敬意",
+      "example": "Customers deserve honesty and genuine respect from brands.",
+      "usage_zh": "指對他人的價值或感受給予重視與禮貌。",
+      "collocations": [
+        "mutual respect",
+        "show respect"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "apologize",
+      "pos": "verb",
+      "ipa": "/əˈpɒl.ə.dʒaɪz/",
+      "meaning_zh": "道歉",
+      "example": "He decided to apologize to his team for making the mistake."
+    },
+    {
+      "word": "luxury",
+      "pos": "noun",
+      "ipa": "/ˈlʌk.ʃər.i/",
+      "meaning_zh": "奢侈品",
+      "example": "The company sells luxury fashion items to high-spending clients."
+    },
+    {
+      "word": "criticize",
+      "pos": "verb",
+      "ipa": "/ˈkrɪt.ɪ.saɪz/",
+      "meaning_zh": "批評",
+      "example": "The manager criticized the decision made by the committee."
+    },
+    {
+      "word": "rival",
+      "pos": "noun",
+      "ipa": "/ˈraɪ.vəl/",
+      "meaning_zh": "競爭對手",
+      "example": "Their main rival in the market launched a new campaign."
+    },
+    {
+      "word": "executive",
+      "pos": "noun",
+      "ipa": "/ɪɡˈzek.jə.tɪv/",
+      "meaning_zh": "主管，高層",
+      "example": "The senior executive delivered a speech at the conference."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "take ... for granted",
+    "explanation_zh": "「把……視為理所當然」，指因為習慣了某人或某事物的好意或存在，而不再加以珍惜或感謝。",
+    "example": "The CEO admitted that the company had taken its loyal customers for granted."
+  },
+  "quiz": [
+    {
+      "question": "Why did the boss of Kering apologize to the public?",
+      "options": [
+        "A) He increased handbag prices too quickly.",
+        "B) He made insulting remarks about wealthy customers.",
+        "C) He announced that Gucci was closing its business.",
+        "D) He blamed customers for lowering product quality."
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "According to fashion experts, how might rich clients react to these comments?",
+      "options": [
+        "A) They will buy more items to help the company.",
+        "B) They will ignore the news and stay loyal forever.",
+        "C) They may feel embarrassed and choose rival brands instead.",
+        "D) They will ask for lower prices on all Gucci products."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How should luxury brands treat their loyal customers when mistakes occur?",
+      "sample_answer": "Luxury brands should immediately offer sincere apologies and show genuine respect to their clients. Rather than giving empty excuses, they need to improve their customer care over time to rebuild trust.",
+      "checklist": [
+        "Mention the importance of a sincere apology",
+        "Explain how brands can rebuild trust over time"
+      ]
+    },
+    {
+      "question": "In your opinion, why are wealthy buyers sensitive to being called 'crazy' or 'milked like cows'?",
+      "sample_answer": "High-spending buyers expect exclusive service and respect when paying high prices. Calling them crazy or comparing them to animals makes them feel exploited rather than valued.",
+      "checklist": [
+        "Address customer feelings about being respected",
+        "Mention the connection between high prices and expectations"
+      ]
+    }
+  ]
+}

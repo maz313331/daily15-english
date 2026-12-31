@@ -1,0 +1,358 @@
+{
+  "lesson_id": "2026-12-31_intermediate",
+  "date": "2026-12-31",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 160,
+  "source_url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+  "category": "work",
+  "title": "Gucci Owner Boss Apologises for Milking Big Spenders",
+  "audio_url": "./data/lessons/2026-12-31/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "The chief executive of Kering, the luxury group that owns Gucci, has issued a formal apology after video footage emerged showing him making controversial remarks about high-spending customers.",
+      "translation_zh": "擁有 Gucci 的奢侈品集團開雲集團執行長在流出影片顯示他對高消費客戶發表爭議言論後，已正式道歉。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Luca de Meo was recorded during an internal meeting claiming that loyal, high-paying clients could be milked like cows.",
+      "translation_zh": "路卡·德梅奧在內部會議中被錄下聲言，忠誠的高消費客戶可以像乳牛一樣被榨取。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "In a public statement released on Wednesday, de Meo admitted that his comments went too far during a difficult period for the company.",
+      "translation_zh": "在週三發布的公開聲明中，德梅奧坦承在公司艱難時期，他的言論確實太過火了。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "He acknowledged that the brand had frequently taken its most dedicated buyers for granted instead of offering adequate appreciation.",
+      "translation_zh": "他承認該品牌經常將最忠實的買家視為理所當然，而沒有給予足夠的感謝。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Although company shares dropped initially, they later recovered some of their value.",
+      "translation_zh": "儘管公司股價最初下跌，但隨後收復了一些失地。",
+      "start_ms": 28000,
+      "end_ms": 32680
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "Industry experts warn that the apology may not be enough to repair the damage done to customer relationships.",
+      "translation_zh": "行業專家警告說，這份道歉可能不足以修復對客戶關係造成的損害。",
+      "start_ms": 32680,
+      "end_ms": 39680
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Critics point out that wealthy buyers expect a genuine connection rather than feeling treated merely as a source of revenue.",
+      "translation_zh": "評論人士指出，富裕的買家期望建立真誠的聯繫，而不是感覺自己僅被視為收入來源。",
+      "start_ms": 39680,
+      "end_ms": 46680
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "As luxury brands face declining demand in key markets like China, keeping elite shoppers loyal has become more challenging than ever.",
+      "translation_zh": "隨著奢侈品品牌在中國等關鍵市場面臨需求下降，保持菁英消費者的忠誠度變得比以往任何時候都更具挑戰性。",
+      "start_ms": 46680,
+      "end_ms": 53680
+    }
+  ],
+  "glossary": {
+    "apologise": {
+      "word": "apologise",
+      "pos": "verb",
+      "ipa": "/əˈpɒlədʒaɪz/",
+      "meaning_zh": "道歉",
+      "example": "He decided to apologise for his rude behavior.",
+      "usage_zh": "通常與介詞 to 或 for 連用，表達歉意。",
+      "collocations": [
+        "apologise to someone",
+        "apologise for something",
+        "publicly apologise"
+      ]
+    },
+    "remark": {
+      "word": "remark",
+      "pos": "noun",
+      "ipa": "/rɪˈmɑːk/",
+      "meaning_zh": "言論、評論",
+      "example": "Her careless remark offended several people in the room.",
+      "usage_zh": "指口頭或書面發表的意見或評論。",
+      "collocations": [
+        "make a remark",
+        "derogatory remark",
+        "controversial remark"
+      ]
+    },
+    "footage": {
+      "word": "footage",
+      "pos": "noun",
+      "ipa": "/ˈfʊtɪdʒ/",
+      "meaning_zh": "片段、影片畫段",
+      "example": "Security footage showed the suspect entering the building.",
+      "usage_zh": "常用於新聞或監控中指電視或電影的片段。",
+      "collocations": [
+        "video footage",
+        "archive footage",
+        "footage emerges"
+      ]
+    },
+    "internal": {
+      "word": "internal",
+      "pos": "adjective",
+      "ipa": "/ɪnˈtɜːnl/",
+      "meaning_zh": "內部地",
+      "example": "The company conducted an internal investigation.",
+      "usage_zh": "用來形容機構、公司或身體內部的狀態。",
+      "collocations": [
+        "internal meeting",
+        "internal memo",
+        "internal affairs"
+      ]
+    },
+    "claim": {
+      "word": "claim",
+      "pos": "verb",
+      "ipa": "/kleɪm/",
+      "meaning_zh": "聲稱、主張",
+      "example": "He claimed that he was innocent.",
+      "usage_zh": "用於表達某人認為某事為真實，但可能缺乏確鑿證據。",
+      "collocations": [
+        "claim responsibility",
+        "falsely claim",
+        "claim that"
+      ]
+    },
+    "loyal": {
+      "word": "loyal",
+      "pos": "adjective",
+      "ipa": "/ˈlɔɪəl/",
+      "meaning_zh": "忠實的、忠誠的",
+      "example": "She has remained loyal to the company for over twenty years.",
+      "usage_zh": "形容對朋友、品牌或國家堅定不移的支持。",
+      "collocations": [
+        "loyal customer",
+        "loyal supporter",
+        "fiercely loyal"
+      ]
+    },
+    "statement": {
+      "word": "statement",
+      "pos": "noun",
+      "ipa": "/ˈsteɪtmənt/",
+      "meaning_zh": "聲明、陳述",
+      "example": "The police issued a statement regarding the incident.",
+      "usage_zh": "指正式表達的意見或官方公告。",
+      "collocations": [
+        "issue a statement",
+        "make a statement",
+        "public statement"
+      ]
+    },
+    "admit": {
+      "word": "admit",
+      "pos": "verb",
+      "ipa": "/ədˈmɪt/",
+      "meaning_zh": "承認",
+      "example": "He had to admit that he made a mistake.",
+      "usage_zh": "坦白承認某個事實或過錯。",
+      "collocations": [
+        "admit defeat",
+        "admit guilt",
+        "freely admit"
+      ]
+    },
+    "acknowledge": {
+      "word": "acknowledge",
+      "pos": "verb",
+      "ipa": "/əkˈnɒlɪdʒ/",
+      "meaning_zh": "承認、致意",
+      "example": "She refused to acknowledge his presence.",
+      "usage_zh": "承認某種情況的存在或接受事實。",
+      "collocations": [
+        "acknowledge a mistake",
+        "gratefully acknowledge",
+        "widely acknowledge"
+      ]
+    },
+    "appreciate": {
+      "word": "appreciate",
+      "pos": "verb",
+      "ipa": "/əˈpriːʃieɪt/",
+      "meaning_zh": "欣賞、感激",
+      "example": "I really appreciate your help with this project.",
+      "usage_zh": "表達感謝或體會事物的價值。",
+      "collocations": [
+        "deeply appreciate",
+        "fully appreciate",
+        "appreciate the gesture"
+      ]
+    },
+    "recover": {
+      "word": "recover",
+      "pos": "verb",
+      "ipa": "/rɪˈkʌvə(r)/",
+      "meaning_zh": "恢復、復甦",
+      "example": "The economy is starting to recover slowly.",
+      "usage_zh": "指從疾病、損失或低迷狀態中恢復過來。",
+      "collocations": [
+        "recover losses",
+        "recover quickly",
+        "fully recover"
+      ]
+    },
+    "repair": {
+      "word": "repair",
+      "pos": "verb",
+      "ipa": "/rɪˈpeə(r)/",
+      "meaning_zh": "修理、修復",
+      "example": "It is difficult to repair broken trust.",
+      "usage_zh": "可用於實體物品的維修，也可用於抽象關係的修復。",
+      "collocations": [
+        "repair damage",
+        "repair relations",
+        "repair a bridge"
+      ]
+    },
+    "genuine": {
+      "word": "genuine",
+      "pos": "adjective",
+      "ipa": "/ˈdʒenjuɪn/",
+      "meaning_zh": "真誠的、真正的",
+      "example": "His apology felt completely genuine.",
+      "usage_zh": "形容人或事物真實、非虛偽的。",
+      "collocations": [
+        "genuine interest",
+        "genuine leather",
+        "genuine concern"
+      ]
+    },
+    "revenue": {
+      "word": "revenue",
+      "pos": "noun",
+      "ipa": "/ˈrevənuː/",
+      "meaning_zh": "收入、收益",
+      "example": "The company reported higher advertising revenue this quarter.",
+      "usage_zh": "指企業或政府的總收入來源。",
+      "collocations": [
+        "generate revenue",
+        "tax revenue",
+        "sales revenue"
+      ]
+    },
+    "challenging": {
+      "word": "challenging",
+      "pos": "adjective",
+      "ipa": "/ˈtʃælɪndʒɪŋ/",
+      "meaning_zh": "具挑戰性的",
+      "example": "Finding a reliable supplier is proving to be challenging.",
+      "usage_zh": "形容有難度但能激發能力的任務或情況。",
+      "collocations": [
+        "challenging task",
+        "highly challenging",
+        "challenging environment"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "controversial",
+      "pos": "adjective",
+      "ipa": "/ˌkɒntrəˈvɜːʃl/",
+      "meaning_zh": "有爭議的",
+      "example": "The politician made a controversial statement during the interview."
+    },
+    {
+      "word": "dedicate",
+      "pos": "verb",
+      "ipa": "/ˈdedɪkeɪt/",
+      "meaning_zh": "奉獻、致力於",
+      "example": "She dedicated her entire career to medical research."
+    },
+    {
+      "word": "decline",
+      "pos": "noun",
+      "ipa": "/dɪˈklaɪn/",
+      "meaning_zh": "下降、衰退",
+      "example": "The region has experienced a sharp decline in tourism."
+    },
+    {
+      "word": "elite",
+      "pos": "adjective",
+      "ipa": "/eɪˈliːt/",
+      "meaning_zh": "菁英的",
+      "example": "The hotel caters to an elite group of international travelers."
+    },
+    {
+      "word": "frequent",
+      "pos": "adjective",
+      "ipa": "/ˈfriːkwənt/",
+      "meaning_zh": "頻繁的",
+      "example": "Heavy rain is a frequent occurrence in this part of the country."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "rather than + V-ing",
+    "explanation_zh": "用來表示「而不是……」，常放在句尾或句中，用以對比兩種不同的行為或狀態。",
+    "example": "He decided to talk to her directly rather than sending an angry email."
+  },
+  "quiz": [
+    {
+      "question": "What did Kering's boss Luca de Meo compare high-spending clients to?",
+      "options": [
+        "Golden geese",
+        "Milked cows",
+        "Royal families",
+        "Valued friends"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "According to industry experts, what do wealthy luxury clients ultimately expect?",
+      "options": [
+        "A genuine connection",
+        "Cheaper handbags",
+        "Free restaurant coupons",
+        "Public insults"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Do you think a public apology is enough to win back offended luxury customers?",
+      "sample_answer": "I believe an apology is a necessary first step, but it is definitely not enough. Luxury brands sell prestige and emotional connection, so they must prove their sincerity through consistent, high-end service over a long period.",
+      "checklist": [
+        "States a clear opinion",
+        "Explains the role of prestige in luxury",
+        "Mentions the importance of long-term consistency"
+      ]
+    },
+    {
+      "question": "How should high-end brands balance profitability with customer relationships?",
+      "sample_answer": "Brands need to remember that high prices come with high expectations. While profit is important, treating loyal buyers with genuine respect and exclusive care ensures they stay instead of moving to a competitor.",
+      "checklist": [
+        "Addresses profitability",
+        "Emphasizes mutual respect",
+        "Considers competitor threat"
+      ]
+    }
+  ]
+}

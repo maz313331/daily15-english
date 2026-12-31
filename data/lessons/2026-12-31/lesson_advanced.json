@@ -1,0 +1,342 @@
+{
+  "lesson_id": "2026-12-31_advanced",
+  "date": "2026-12-31",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 177,
+  "source_url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+  "category": "work",
+  "title": "Kering Chief Apologises After Equating Elite Luxury Consumers to Livestock",
+  "audio_url": "./data/lessons/2026-12-31/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "Luca de Meo, the chief executive of luxury conglomerate Kering, has issued a formal apology following the leak of internal footage wherein he offensively characterized elite clientele as psychologically unstable individuals who could be metaphorically milked akin to livestock.",
+      "translation_zh": "奢侈品集团开云集团（Kering）的首席执行官卢卡·德梅奥（Luca de Meo）在一段内部视频流出后发表了正式道歉。视频中，他用极具攻击性的言辞将高端客户形容为心理不稳定的群体，并声称可以像挤奶一样剥削他们。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "The leaked recording, originating from a private strategy meeting held at Gucci earlier in December, immediately precipitated a four percent decline in Kering's market valuation before a subsequent partial recovery.",
+      "translation_zh": "这段录像源自12月初在古驰（Gucci）举行的一次内部战略会议，随即导致开云集团的市值下跌了百分之四，随后才略有回升。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "In his penitent public statement, de Meo conceded that his rhetoric crossed acceptable boundaries during a particularly tumultuous juncture for the storied fashion house.",
+      "translation_zh": "在其忏悔性质的公开声明中，德梅奥承认，在这个这家历史悠久的时尚品牌经历动荡的时刻，他的言论越过了可接受的界限。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "He admitted that the enterprise had chronically underestimated its most devoted patrons, failing to reciprocate their steadfast loyalty with commensurate service and appreciation.",
+      "translation_zh": "他坦言，企业长期以来一直轻视其最忠实的主顾，未能以对等的服务和感激来回报他们的坚定忠诚。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 2,
+      "text": "Industry analysts and luxury commentators suggest that the fallout from these derogatory remarks will inflict enduring reputational damage, particularly given that affluent consumers demand a veneer of genuine relationship rather than blatant commercial extraction.",
+      "translation_zh": "行业分析师与奢侈品评论员指出，这些贬损言论所引发的后续影响将造成持久的声誉损害，尤其是考虑到富裕消费者要求维持一层真诚关系的外表，而不是赤裸裸的商业榨取。",
+      "start_ms": 28000,
+      "end_ms": 35000
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "This controversy compounds mounting commercial pressures for Kering, which has persistently grappled with sagging revenues across its marquee brands amid a broader contraction in global luxury consumption.",
+      "translation_zh": "这一争议令开云集团本已沉重的商业压力雪上加霜。在宏观奢侈品消费普遍收缩的背景下，该公司一直在苦苦应对其核心品牌营收下滑的困境。",
+      "start_ms": 35000,
+      "end_ms": 42000
+    }
+  ],
+  "glossary": {
+    "conglomerate": {
+      "word": "conglomerate",
+      "pos": "noun",
+      "ipa": "/kənˈɡlɒmərət/",
+      "meaning_zh": "企业集团，跨国联合企业",
+      "example": "The media conglomerate owns several major television networks and publishing houses.",
+      "usage_zh": "指由多家不同企业合并组成的大型集团公司。",
+      "collocations": [
+        "media conglomerate",
+        "multinational conglomerate",
+        "industrial conglomerate"
+      ]
+    },
+    "clientele": {
+      "word": "clientele",
+      "pos": "noun",
+      "ipa": "/ˌkliːɒnˈtel/",
+      "meaning_zh": "（总称）顾客，客户群",
+      "example": "The restaurant caters to an upscale clientele with discerning tastes.",
+      "usage_zh": "通常指某个商店、公司或专业人士的全部客户或顾客群体。",
+      "collocations": [
+        "upscale clientele",
+        "loyal clientele",
+        "exclusive clientele"
+      ]
+    },
+    "precipitate": {
+      "word": "precipitate",
+      "pos": "verb",
+      "ipa": "/prɪˈsɪpɪteɪt/",
+      "meaning_zh": "促使，加速，使突如其来地发生",
+      "example": "The sudden currency devaluation precipitated a severe economic crisis.",
+      "usage_zh": "多用于正式语境，指促使某事（通常是不好的事）过早或突然发生。",
+      "collocations": [
+        "precipitate a crisis",
+        "precipitate a decline",
+        "precipitate a fall"
+      ]
+    },
+    "valuation": {
+      "word": "valuation",
+      "pos": "noun",
+      "ipa": "/ˌvæljuˈeɪʃn/",
+      "meaning_zh": "估价，估值",
+      "example": "Tech startups often seek high valuations before their initial public offerings.",
+      "usage_zh": "指对资产、公司或财产价值的评估或估算价格。",
+      "collocations": [
+        "market valuation",
+        "company valuation",
+        "property valuation"
+      ]
+    },
+    "penitent": {
+      "word": "penitent",
+      "pos": "adjective",
+      "ipa": "/ˈpenɪtənt/",
+      "meaning_zh": "悔过的，忏悔的",
+      "example": "He stood before the board in a penitent mood, asking for another chance.",
+      "usage_zh": "形容因自己做错事而感到懊悔和内疚的心理状态。",
+      "collocations": [
+        "penitent expression",
+        "penitent sinner",
+        "feel penitent"
+      ]
+    },
+    "concede": {
+      "word": "concede",
+      "pos": "verb",
+      "ipa": "/kənˈsiːd/",
+      "meaning_zh": "（不情愿地）承认，认输",
+      "example": "The manager finally conceded that the quarterly targets were overly ambitious.",
+      "usage_zh": "指勉强承认某事属实或承认失败。",
+      "collocations": [
+        "concede defeat",
+        "concede a point",
+        "concede that"
+      ]
+    },
+    "tumultuous": {
+      "word": "tumultuous",
+      "pos": "adjective",
+      "ipa": "/tjuːˈmʌltʃuəs/",
+      "meaning_zh": "混乱的，骚动的，动荡的",
+      "example": "The company navigated a tumultuous period following the sudden resignation of its CEO.",
+      "usage_zh": "形容充满动乱、混乱、骚动或情绪激动的时期或局势。",
+      "collocations": [
+        "tumultuous period",
+        "tumultuous times",
+        "tumultuous event"
+      ]
+    },
+    "reciprocate": {
+      "word": "reciprocate",
+      "pos": "verb",
+      "ipa": "/rɪˈsɪprəkeɪt/",
+      "meaning_zh": "回报，报答，互惠",
+      "example": "She felt compelled to reciprocate the extraordinary hospitality shown by her hosts.",
+      "usage_zh": "指用同样的行为、感情或回应来回报他人。",
+      "collocations": [
+        "reciprocate feelings",
+        "reciprocate kindness",
+        "reciprocate support"
+      ]
+    },
+    "commensurate": {
+      "word": "commensurate",
+      "pos": "adjective",
+      "ipa": "/kəˈmenʃərət/",
+      "meaning_zh": "相称的，同等的",
+      "example": "Salary will be commensurate with experience and qualifications.",
+      "usage_zh": "常与介词 with 连用，表示在大小、重要性或程度上与某事物相称。",
+      "collocations": [
+        "commensurate with",
+        "commensurate salary",
+        "commensurate reward"
+      ]
+    },
+    "derogatory": {
+      "word": "derogatory",
+      "pos": "adjective",
+      "ipa": "/dɪˈrɒɡətri/",
+      "meaning_zh": "贬义的，诋毁的",
+      "example": "Employees should refrain from making derogatory remarks about colleagues.",
+      "usage_zh": "指带有贬低、侮辱或损害他人声誉性质的言论。",
+      "collocations": [
+        "derogatory remarks",
+        "derogatory comments",
+        "derogatory terms"
+      ]
+    },
+    "inflict": {
+      "word": "inflict",
+      "pos": "verb",
+      "ipa": "/ɪnˈflɪkt/",
+      "meaning_zh": "使遭受（痛苦、损害等），施加",
+      "example": "The new trade tariffs will inflict heavy losses on the manufacturing sector.",
+      "usage_zh": "指让人或事物承受痛苦、打击或负面影响。",
+      "collocations": [
+        "inflict damage",
+        "inflict pain",
+        "inflict losses"
+      ]
+    },
+    "veneer": {
+      "word": "veneer",
+      "pos": "noun",
+      "ipa": "/vəˈnɪə(r)/",
+      "meaning_zh": "虚饰，虚假的表象，薄层",
+      "example": "Beneath his polite veneer lay a ruthless and aggressive negotiator.",
+      "usage_zh": "常用于抽象意义，指掩盖内部真实面目的虚假外表或伪装。",
+      "collocations": [
+        "veneer of civility",
+        "veneer of respectability",
+        "thin veneer"
+      ]
+    },
+    "extraction": {
+      "word": "extraction",
+      "pos": "noun",
+      "ipa": "/ɪkˈstrækʃn/",
+      "meaning_zh": "索取，榨取，提取",
+      "example": "Critics argue that the company's business model relies on the pure extraction of wealth.",
+      "usage_zh": "除指物理上的提取外，也常引申为对资源或利益的无情索取和榨取。",
+      "collocations": [
+        "value extraction",
+        "wealth extraction",
+        "resource extraction"
+      ]
+    },
+    "grapple": {
+      "word": "grapple",
+      "pos": "verb",
+      "ipa": "/ˈɡræpl/",
+      "meaning_zh": "努力解决，全力对付，格斗",
+      "example": "Retailers are currently grappling with severe supply chain disruptions.",
+      "usage_zh": "常与 with 连用，指艰难地试图解决某个棘手问题。",
+      "collocations": [
+        "grapple with",
+        "grapple with challenges",
+        "grapple with issues"
+      ]
+    },
+    "contraction": {
+      "word": "contraction",
+      "pos": "noun",
+      "ipa": "/kənˈtrækʃn/",
+      "meaning_zh": "收缩，紧缩，经济萎缩",
+      "example": "The central bank lowered interest rates to stimulate growth during the economic contraction.",
+      "usage_zh": "在商业经济语境中，特指经济活动或市场规模的缩减、萎缩。",
+      "collocations": [
+        "economic contraction",
+        "market contraction",
+        "sharp contraction"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "conglomerate",
+      "pos": "noun",
+      "ipa": "/kənˈɡlɒmərət/",
+      "meaning_zh": "企业集团",
+      "example": "The luxury conglomerate manages multiple world-renowned fashion brands."
+    },
+    {
+      "word": "clientele",
+      "pos": "noun",
+      "ipa": "/ˌkliːɒnˈtel/",
+      "meaning_zh": "客户群",
+      "example": "High-end retailers rely heavily on an elite and loyal clientele."
+    },
+    {
+      "word": "precipitate",
+      "pos": "verb",
+      "ipa": "/prɪˈsɪpɪteɪt/",
+      "meaning_zh": "促使发生",
+      "example": "The controversial remarks threatened to precipitate a severe PR crisis."
+    },
+    {
+      "word": "valuation",
+      "pos": "noun",
+      "ipa": "/ˌvæljuˈeɪʃn/",
+      "meaning_zh": "估值",
+      "example": "Investors closely monitored the company's valuation after the scandal broke."
+    },
+    {
+      "word": "commensurate",
+      "pos": "adjective",
+      "ipa": "/kəˈmenʃərət/",
+      "meaning_zh": "相称的",
+      "example": "Customers expect service quality commensurate with luxury prices."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "wherein",
+    "explanation_zh": "引导定语从句，意为“在其中/在哪个里面”，比单纯用 in which 更具正式色彩和文学感，常用于法律、商业或正式文体中描述文件、会议或视频发生的内容。",
+    "example": "The executive released an internal memo wherein he apologized for his inappropriate choice of words."
+  },
+  "quiz": [
+    {
+      "question": "What primary consequence did the leaked footage initially trigger for Kering?",
+      "options": [
+        "A complete bankruptcy filing",
+        "A four percent drop in market valuation",
+        "The immediate resignation of all board members",
+        "A merger with a rival conglomerate"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How did luxury consumers and analysts feel about the remarks, according to the text?",
+      "options": [
+        "They found them highly amusing and humorous.",
+        "They believed it strengthened their brand loyalty.",
+        "They felt it proved the relationship was based on pure commercial extraction rather than sincerity.",
+        "They ignored them because such comments are standard practice."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "To what extent can executives afford to be completely candid behind closed doors in the age of viral social media leaks?",
+      "sample_answer": "In the contemporary digital landscape, executives must operate under the assumption that privacy is virtually non-existent; therefore, candor behind closed doors should never compromise basic respect for stakeholders and consumers.",
+      "checklist": [
+        "Examines corporate transparency vs. private speech",
+        "Considers the omnipresence of leaks",
+        "Maintains professional tone and B2+ vocabulary"
+      ]
+    },
+    {
+      "question": "How should luxury brands rebuild trust with high-net-worth individuals after public relations mishaps of this nature?",
+      "sample_answer": "Luxury houses must pivot from superficial apologies to demonstrated operational humility, ensuring personalized client services genuinely reflect appreciation rather than opportunistic monetization.",
+      "checklist": [
+        "Discusses brand reputation management",
+        "Proposes actionable remediation strategies",
+        "Uses advanced linguistic structures"
+      ]
+    }
+  ]
+}
