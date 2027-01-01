@@ -1,0 +1,406 @@
+{
+  "lesson_id": "2027-01-01_intermediate",
+  "date": "2027-01-01",
+  "tier": "intermediate",
+  "target_cefr": "B1+-B2",
+  "word_count": 250,
+  "source_url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+  "category": "social",
+  "title": "US housing market is in a slump – and next year might not be much better",
+  "audio_url": "./data/lessons/2027-01-01/audio_intermediate.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "The United States housing market experienced a difficult year in 2026, and financial experts warn that 2027 might not bring much relief.",
+      "translation_zh": "美國房市在2026年經歷了艱難的一年，金融專家警告2027年可能不會有太多緩解。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Although early 2026 showed promising signs with falling mortgage rates and growing home sales, this initial progress quickly stalled.",
+      "translation_zh": "雖然2026年初隨著房貸利率下降和房屋銷售增加而出現好兆頭，但這一初始進展很快就停滯了。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Subsequent interest rate hikes, driven by rising inflation and international conflicts that pushed up energy prices, sent mortgage rates climbing back up to over seven percent by October.",
+      "translation_zh": "受通膨上升和推高能源價格的國際衝突推動，隨後的升息導致房貸利率在十月前攀升回7%以上。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Because of high interest rates, elevated property prices, and stagnant wage growth, existing-home sales dropped to a sixteen-year low.",
+      "translation_zh": "由於高利率、居高不下的房價和停滯不前的薪資成長，成屋銷售量降至十六年來的低點。",
+      "start_ms": 21000,
+      "end_ms": 28000
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Furthermore, new single-family house construction slowed down significantly to its lowest pace since 2020.",
+      "translation_zh": "此外，單戶住宅的新建案顯著放緩，放緩至2020年以來的最低速度。",
+      "start_ms": 28000,
+      "end_ms": 33070
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "This trend cut off a vital supply source that normally helps stabilize housing prices.",
+      "translation_zh": "這一趨勢切斷了通常有助於穩定房價的重要供應來源。",
+      "start_ms": 33070,
+      "end_ms": 38530
+    },
+    {
+      "id": 7,
+      "paragraph_index": 1,
+      "text": "Economists describe the current situation as a severe housing recession, which leaves many prospective buyers feeling locked out of the market.",
+      "translation_zh": "經濟學家將目前的狀況描述為嚴重的房市衰退，這讓許多潛在買家感到被排除在市場之外。",
+      "start_ms": 38530,
+      "end_ms": 45530
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Looking ahead to 2027, analysts predict that the market will remain stuck in less-than-ideal conditions.",
+      "translation_zh": "展望2027年，分析師預測市場將繼續卡在不盡理想的狀況中。",
+      "start_ms": 45530,
+      "end_ms": 50990
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Although mortgage rates might dip slightly if geopolitical tensions ease, overall borrowing costs are expected to stay relatively high.",
+      "translation_zh": "儘管若地緣政治緊張局勢緩解，房貸利率可能會微幅下降，但預期整體借貸成本仍將保持相對高位。",
+      "start_ms": 50990,
+      "end_ms": 57990
+    },
+    {
+      "id": 10,
+      "paragraph_index": 2,
+      "text": "Consequently, many households will choose to continue renting instead of buying.",
+      "translation_zh": "因此，許多家庭將選擇繼續租房而非購屋。",
+      "start_ms": 57990,
+      "end_ms": 62280
+    },
+    {
+      "id": 11,
+      "paragraph_index": 2,
+      "text": "This sustained demand for rental housing is expected to push median asking rents higher across most parts of the country.",
+      "translation_zh": "對租賃住房的持續需求預計將推高全國大部分地區的叫租中位價。",
+      "start_ms": 62280,
+      "end_ms": 69280
+    },
+    {
+      "id": 12,
+      "paragraph_index": 3,
+      "text": "As affordability challenges persist, regional differences will become more noticeable.",
+      "translation_zh": "隨著負擔能力挑戰持續存在，區域差異將變得更加明顯。",
+      "start_ms": 69280,
+      "end_ms": 73180
+    },
+    {
+      "id": 13,
+      "paragraph_index": 3,
+      "text": "While major metropolitan areas remain extremely expensive, smaller and more affordable cities in the Midwest and Northeast are attracting increased interest.",
+      "translation_zh": "雖然主要大都會區依然極其昂貴，但中西部和東北部較小且較負擔得起的城市正吸引越來越多的關注。",
+      "start_ms": 73180,
+      "end_ms": 80180
+    },
+    {
+      "id": 14,
+      "paragraph_index": 3,
+      "text": "Meanwhile, the newly elected Congress will face intense public pressure to address these housing challenges and find long-term solutions for first-time buyers.",
+      "translation_zh": "與此同時，新一屆國會將面臨巨大的公眾壓力，要求解決這些住房挑戰並為首購族尋找長期解決方案。",
+      "start_ms": 80180,
+      "end_ms": 87180
+    }
+  ],
+  "glossary": {
+    "mortgage": {
+      "word": "mortgage",
+      "pos": "noun",
+      "ipa": "/ˈmɔːr.ɡɪdʒ/",
+      "meaning_zh": "房屋貸款",
+      "example": "High mortgage rates have prevented many young couples from buying homes.",
+      "usage_zh": "指向銀行申請的購屋抵押貸款，常用於房地產交易討論。",
+      "collocations": [
+        "mortgage rate",
+        "apply for a mortgage",
+        "pay off a mortgage"
+      ]
+    },
+    "recession": {
+      "word": "recession",
+      "pos": "noun",
+      "ipa": "/rɪˈseʃ.ən/",
+      "meaning_zh": "經濟衰退",
+      "example": "Economists warned that high interest rates could trigger a housing recession.",
+      "usage_zh": "指經濟或特定產業連續衰退的時期。",
+      "collocations": [
+        "economic recession",
+        "enter a recession",
+        "housing recession"
+      ]
+    },
+    "inflation": {
+      "word": "inflation",
+      "pos": "noun",
+      "ipa": "/ɪnˈfleɪ.ʃən/",
+      "meaning_zh": "通貨膨脹",
+      "example": "Central banks raised rates to combat rising inflation across the nation.",
+      "usage_zh": "指物價持續上漲、貨幣購買力下降的現象。",
+      "collocations": [
+        "rising inflation",
+        "curb inflation",
+        "inflation rate"
+      ]
+    },
+    "stagnant": {
+      "word": "stagnant",
+      "pos": "adjective",
+      "ipa": "/ˈstæɡ.nənt/",
+      "meaning_zh": "停滯不前的",
+      "example": "Stagnant wage growth makes it hard for workers to keep up with high prices.",
+      "usage_zh": "形容經濟、薪資或發展缺乏活力、沒有成長。",
+      "collocations": [
+        "stagnant wages",
+        "stagnant economy",
+        "remain stagnant"
+      ]
+    },
+    "persist": {
+      "word": "persist",
+      "pos": "verb",
+      "ipa": "/pərˈsɪst/",
+      "meaning_zh": "持續；堅持",
+      "example": "If high housing costs persist, more people will be forced to rent.",
+      "usage_zh": "用於描述不良狀況或挑戰長時期持續存在。",
+      "collocations": [
+        "problems persist",
+        "persist in",
+        "continue to persist"
+      ]
+    },
+    "affordability": {
+      "word": "affordability",
+      "pos": "noun",
+      "ipa": "/əˌfɔːr.dəˈbɪl.ə.t̬i/",
+      "meaning_zh": "負擔能力",
+      "example": "Housing affordability has reached its lowest point in decades.",
+      "usage_zh": "指民眾負擔得起商品（尤指住房）的程度。",
+      "collocations": [
+        "housing affordability",
+        "affordability crisis",
+        "improve affordability"
+      ]
+    },
+    "yield": {
+      "word": "yield",
+      "pos": "noun",
+      "ipa": "/jiːld/",
+      "meaning_zh": "收益率；殖利率",
+      "example": "Rising Treasury bond yields usually lead to higher borrowing costs for buyers.",
+      "usage_zh": "金融領域指投資或債券的收益回報率。",
+      "collocations": [
+        "bond yield",
+        "high yield",
+        "yield rate"
+      ]
+    },
+    "prospective": {
+      "word": "prospective",
+      "pos": "adjective",
+      "ipa": "/prəˈspek.tɪv/",
+      "meaning_zh": "潛在的；預期的",
+      "example": "Prospective home buyers are waiting for interest rates to fall.",
+      "usage_zh": "指未來有可能成為某身份或做某事的人。",
+      "collocations": [
+        "prospective buyer",
+        "prospective client",
+        "prospective student"
+      ]
+    },
+    "curb": {
+      "word": "curb",
+      "pos": "verb",
+      "ipa": "/kɜːrb/",
+      "meaning_zh": "抑制；控制",
+      "example": "The government is trying to curb inflation through strict financial policies.",
+      "usage_zh": "表示採取措施控制或限制不好的趨勢發展。",
+      "collocations": [
+        "curb inflation",
+        "curb spending",
+        "curb price hikes"
+      ]
+    },
+    "tension": {
+      "word": "tension",
+      "pos": "noun",
+      "ipa": "/ˈten.ʃən/",
+      "meaning_zh": "緊張局勢",
+      "example": "Geopolitical tensions in the region led to a sudden surge in energy prices.",
+      "usage_zh": "指國家或團體之間的緊張對立狀態。",
+      "collocations": [
+        "geopolitical tensions",
+        "ease tensions",
+        "rising tensions"
+      ]
+    },
+    "metropolitan": {
+      "word": "metropolitan",
+      "pos": "adjective",
+      "ipa": "/ˌmet.rəˈpɑː.lə.tən/",
+      "meaning_zh": "大都市的",
+      "example": "Many workers are moving away from expensive metropolitan areas to cheaper towns.",
+      "usage_zh": "用於形容大城市及其週邊繁華地區。",
+      "collocations": [
+        "metropolitan area",
+        "metropolitan region",
+        "metropolitan population"
+      ]
+    },
+    "refinance": {
+      "word": "refinance",
+      "pos": "verb",
+      "ipa": "/ˌriː.faɪˈnæns/",
+      "meaning_zh": "再融資；重新辦理貸款",
+      "example": "Homeowners rushed to refinance their mortgages when rates dropped briefly.",
+      "usage_zh": "指替換現有貸款以取得更優的利率或條款。",
+      "collocations": [
+        "refinance a mortgage",
+        "refinance a loan",
+        "refinancing opportunity"
+      ]
+    },
+    "inventory": {
+      "word": "inventory",
+      "pos": "noun",
+      "ipa": "/ˈɪn.vən.tɔːr.i/",
+      "meaning_zh": "庫存；待售房屋量",
+      "example": "Low housing inventory in the city keeps property values high.",
+      "usage_zh": "在房地產中指市場上可供銷售或租賃的房屋總量。",
+      "collocations": [
+        "housing inventory",
+        "tight inventory",
+        "low inventory"
+      ]
+    },
+    "peak": {
+      "word": "peak",
+      "pos": "noun",
+      "ipa": "/piːk/",
+      "meaning_zh": "頂峰；最高點",
+      "example": "Mortgage rates hit a peak before slowly adjusting downwards.",
+      "usage_zh": "指數據、價格或活動達到的最高紀錄或頂點。",
+      "collocations": [
+        "reach a peak",
+        "peak level",
+        "generational peak"
+      ]
+    },
+    "shift": {
+      "word": "shift",
+      "pos": "noun",
+      "ipa": "/ʃɪft/",
+      "meaning_zh": "轉變；移動",
+      "example": "A sudden shift in market demand caused home prices to level off.",
+      "usage_zh": "指趨勢、政策或立場的明顯轉變。",
+      "collocations": [
+        "market shift",
+        "shift in demand",
+        "demographic shift"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "slump",
+      "pos": "noun",
+      "ipa": "/slʌmp/",
+      "meaning_zh": "衰退；不景氣",
+      "example": "The housing market entered a deep slump following the sudden rise in borrowing costs."
+    },
+    {
+      "word": "prompt",
+      "pos": "verb",
+      "ipa": "/prɑːmpt/",
+      "meaning_zh": "促使；引起",
+      "example": "Rising inflation prompted the central bank to hike interest rates."
+    },
+    {
+      "word": "tailwind",
+      "pos": "noun",
+      "ipa": "/ˈteɪl.wɪnd/",
+      "meaning_zh": "順風；推動因素",
+      "example": "Lower interest rates served as a strong tailwind for home buyers early in the year."
+    },
+    {
+      "word": "stymie",
+      "pos": "verb",
+      "ipa": "/ˈstaɪ.mi/",
+      "meaning_zh": "妨礙；阻礙",
+      "example": "High construction costs continue to stymie new housing projects."
+    },
+    {
+      "word": "leverage",
+      "pos": "noun",
+      "ipa": "/ˈlev.ɚ.ɪdʒ/",
+      "meaning_zh": "談判籌碼；優勢",
+      "example": "Buyers gained more leverage as housing inventory began to increase."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "With + noun phrase + -ing / past participle phrase, main clause",
+    "explanation_zh": "「With + 名詞短語 + 分詞短語」結構用來表示伴隨狀況、原因或背景條件，說明主句動作發生時的情境。",
+    "example": "With mortgage rates expected to remain high, more families are choosing to stay in rental apartments."
+  },
+  "quiz": [
+    {
+      "question": "What primary factor drove mortgage rates back up to over 7% by October 2026?",
+      "options": [
+        "A decrease in consumer demand for new single-family homes",
+        "International conflicts and rising inflation that pushed up bond yields",
+        "A sharp drop in construction costs across major cities",
+        "New federal tax cuts introduced by the government"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "According to the article, how are housing market conditions expected to affect rents in 2027?",
+      "options": [
+        "Median asking rents will decline steadily due to oversupply",
+        "Rent costs will remain unchanged across all US regions",
+        "Rents are expected to increase as more people are forced to stay in rentals",
+        "Renting will become completely affordable in major metropolitan areas"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How do high mortgage rates affect young first-time buyers compared to existing homeowners looking to move?",
+      "sample_answer": "High mortgage rates significantly increase monthly payments for first-time buyers, making it nearly impossible for many to afford a starter home. On the other hand, existing homeowners who secured low fixed rates years ago are reluctant to sell, because buying a new home would mean replacing their low-rate mortgage with a much costlier one. This creates a locked-in effect that limits available market supply.",
+      "checklist": [
+        "Mention the financial impact on first-time buyers",
+        "Explain the 'locked-in' effect for existing homeowners",
+        "Discuss how supply is affected"
+      ]
+    },
+    {
+      "question": "What actions can governments take to address housing affordability issues when interest rates remain elevated?",
+      "sample_answer": "Governments can introduce targeted incentives to encourage new residential construction, increasing overall housing supply. They can also offer financial assistance or lower down payment requirements for low-income and first-time buyers. Additionally, updating local zoning laws can allow higher-density housing development, making homes more affordable in high-demand areas.",
+      "checklist": [
+        "Propose building incentives or zoning law changes",
+        "Discuss financial support for first-time buyers",
+        "Explain how increasing supply helps lower prices"
+      ]
+    }
+  ]
+}

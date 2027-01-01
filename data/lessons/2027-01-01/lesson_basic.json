@@ -1,0 +1,366 @@
+{
+  "lesson_id": "2027-01-01_basic",
+  "date": "2027-01-01",
+  "tier": "basic",
+  "target_cefr": "A2-B1",
+  "word_count": 88,
+  "source_url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+  "category": "social",
+  "title": "US housing market is in a slump and next year might not be much better",
+  "audio_url": "./data/lessons/2027-01-01/audio_basic.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "The US housing market is having a very rough year.",
+      "translation_zh": "美國房地產市場正在經歷艱難的一年。",
+      "start_ms": 0,
+      "end_ms": 3900
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "High mortgage rates and high house prices have caused big problems.",
+      "translation_zh": "高房貸利率和高房價造成了巨大的問題。",
+      "start_ms": 3900,
+      "end_ms": 8190
+    },
+    {
+      "id": 3,
+      "paragraph_index": 0,
+      "text": "Many people feel that the housing market is stuck.",
+      "translation_zh": "許多人覺得房地產市場陷入停滯。",
+      "start_ms": 8190,
+      "end_ms": 11700
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Mortgage rates went up because of inflation and world events.",
+      "translation_zh": "由於通貨膨脹和世界事件，房貸利率上升了。",
+      "start_ms": 11700,
+      "end_ms": 15600
+    },
+    {
+      "id": 5,
+      "paragraph_index": 1,
+      "text": "Existing home sales reached a 16-year low.",
+      "translation_zh": "現有房屋銷量創下十六年來的最低點。",
+      "start_ms": 15600,
+      "end_ms": 18330
+    },
+    {
+      "id": 6,
+      "paragraph_index": 1,
+      "text": "New housing construction also fell to a very low pace.",
+      "translation_zh": "新房建設也降到了非常緩慢的速度。",
+      "start_ms": 18330,
+      "end_ms": 22230
+    },
+    {
+      "id": 7,
+      "paragraph_index": 2,
+      "text": "Experts think next year will not change very much.",
+      "translation_zh": "專家認為明年不會有太大改變。",
+      "start_ms": 22230,
+      "end_ms": 25740
+    },
+    {
+      "id": 8,
+      "paragraph_index": 2,
+      "text": "Mortgage rates will stay high and rent will keep going up.",
+      "translation_zh": "房貸利率將保持高位，房租也將持續上漲。",
+      "start_ms": 25740,
+      "end_ms": 30030
+    },
+    {
+      "id": 9,
+      "paragraph_index": 2,
+      "text": "Congress and leaders will need to find solutions for housing affordability.",
+      "translation_zh": "國會和領導人需要找到解決住房負擔能力問題的辦法。",
+      "start_ms": 30030,
+      "end_ms": 34320
+    }
+  ],
+  "glossary": {
+    "slump": {
+      "word": "slump",
+      "pos": "noun",
+      "ipa": "/slʌmp/",
+      "meaning_zh": "蕭條，下跌",
+      "example": "The housing market is currently in a deep slump.",
+      "usage_zh": "常用於描述市場、價格或經濟活動突然且嚴重的下降。",
+      "collocations": [
+        "economic slump",
+        "market slump",
+        "sales slump"
+      ]
+    },
+    "mortgage": {
+      "word": "mortgage",
+      "pos": "noun",
+      "ipa": "/ˈmɔːrɡɪdʒ/",
+      "meaning_zh": "房貸，按揭貸款",
+      "example": "They took out a bank mortgage to buy their first home.",
+      "usage_zh": "指為了購買房屋而向銀行借取的長期貸款。",
+      "collocations": [
+        "mortgage rate",
+        "pay a mortgage",
+        "get a mortgage"
+      ]
+    },
+    "inflation": {
+      "word": "inflation",
+      "pos": "noun",
+      "ipa": "/ɪnˈfleɪʃn/",
+      "meaning_zh": "通貨膨脹",
+      "example": "High inflation makes everyday goods much more expensive.",
+      "usage_zh": "用來指物價普遍持續上漲的經濟現象。",
+      "collocations": [
+        "combat inflation",
+        "high inflation",
+        "inflation rate"
+      ]
+    },
+    "construction": {
+      "word": "construction",
+      "pos": "noun",
+      "ipa": "/kənˈstrʌkʃn/",
+      "meaning_zh": "建設，建造",
+      "example": "New housing construction has slowed down this year.",
+      "usage_zh": "指建造建築物或房屋的過程與產業。",
+      "collocations": [
+        "construction cost",
+        "housing construction",
+        "under construction"
+      ]
+    },
+    "affordability": {
+      "word": "affordability",
+      "pos": "noun",
+      "ipa": "/əˌfɔːrdəˈbɪləti/",
+      "meaning_zh": "負擔能力",
+      "example": "Housing affordability is a major concern for young families.",
+      "usage_zh": "用來衡量人們是否有足夠財力支付某項開銷。",
+      "collocations": [
+        "housing affordability",
+        "improve affordability",
+        "cost affordability"
+      ]
+    },
+    "recession": {
+      "word": "recession",
+      "pos": "noun",
+      "ipa": "/rɪˈseʃn/",
+      "meaning_zh": "經濟衰退",
+      "example": "Some economists say the housing sector is in a recession.",
+      "usage_zh": "指經濟活動大幅放緩、商業陷入困境的時期。",
+      "collocations": [
+        "economic recession",
+        "housing recession",
+        "global recession"
+      ]
+    },
+    "median": {
+      "word": "median",
+      "pos": "adjective",
+      "ipa": "/ˈmiːdiən/",
+      "meaning_zh": "中位數的，中間的",
+      "example": "The median home price rose sharply over the last decade.",
+      "usage_zh": "在統計數據中，指將數值由小到大排列居於中間的數字。",
+      "collocations": [
+        "median price",
+        "median income",
+        "median rent"
+      ]
+    },
+    "elusive": {
+      "word": "elusive",
+      "pos": "adjective",
+      "ipa": "/iˈluːsɪv/",
+      "meaning_zh": "難以得到的，捉摸不定的",
+      "example": "Affordable housing remains elusive for many workers.",
+      "usage_zh": "形容某事物很難達到、找到或實現。",
+      "collocations": [
+        "remain elusive",
+        "elusive goal",
+        "elusive target"
+      ]
+    },
+    "negotiate": {
+      "word": "negotiate",
+      "pos": "verb",
+      "ipa": "/nɪˈɡoʊʃieɪt/",
+      "meaning_zh": "談判，協商",
+      "example": "Buyers can negotiate a lower price when sellers outnumber them.",
+      "usage_zh": "指雙方為了達成協議而進行討論與交涉。",
+      "collocations": [
+        "negotiate a price",
+        "negotiate with",
+        "successfully negotiate"
+      ]
+    },
+    "supply": {
+      "word": "supply",
+      "pos": "noun",
+      "ipa": "/səˈplaɪ/",
+      "meaning_zh": "供應，供應量",
+      "example": "A low supply of houses causes prices to stay high.",
+      "usage_zh": "指市場上可供購買或使用的商品總量。",
+      "collocations": [
+        "housing supply",
+        "increase supply",
+        "limited supply"
+      ]
+    },
+    "demand": {
+      "word": "demand",
+      "pos": "noun",
+      "ipa": "/dɪˈmænd/",
+      "meaning_zh": "需求",
+      "example": "High demand for apartments has pushed rents up.",
+      "usage_zh": "指消費者對某種商品或服務的購買意願與需求量。",
+      "collocations": [
+        "high demand",
+        "market demand",
+        "consumer demand"
+      ]
+    },
+    "stymie": {
+      "word": "stymie",
+      "pos": "verb",
+      "ipa": "/ˈstaɪmi/",
+      "meaning_zh": "阻礙，妨礙",
+      "example": "High costs stymie the construction of new apartments.",
+      "usage_zh": "通常用於正式語境，指計畫或行動受到阻撓而難以推進。",
+      "collocations": [
+        "stymie growth",
+        "stymie progress",
+        "stymie development"
+      ]
+    },
+    "inventory": {
+      "word": "inventory",
+      "pos": "noun",
+      "ipa": "/ˈɪnvəntɔːri/",
+      "meaning_zh": "存貨，庫存房源",
+      "example": "The north-east region has very low housing inventory.",
+      "usage_zh": "在房地產中指市場上待售的房屋總數。",
+      "collocations": [
+        "housing inventory",
+        "low inventory",
+        "build inventory"
+      ]
+    },
+    "stalled": {
+      "word": "stalled",
+      "pos": "adjective",
+      "ipa": "/stɔːld/",
+      "meaning_zh": "停滯的，拋錨的",
+      "example": "High interest rates have stalled first-time home sales.",
+      "usage_zh": "形容發展、行程或銷售進度停頓不前。",
+      "collocations": [
+        "stalled market",
+        "stalled growth",
+        "stalled sales"
+      ]
+    },
+    "forecast": {
+      "word": "forecast",
+      "pos": "noun",
+      "ipa": "/ˈfɔːrkæst/",
+      "meaning_zh": "預測，預報",
+      "example": "The latest economic forecast predicts higher interest rates.",
+      "usage_zh": "根據先前數據對未來情況做出推測與評估。",
+      "collocations": [
+        "weather forecast",
+        "economic forecast",
+        "sales forecast"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "slump",
+      "pos": "noun",
+      "ipa": "/slʌmp/",
+      "meaning_zh": "蕭條，下跌",
+      "example": "The housing market is currently in a deep slump."
+    },
+    {
+      "word": "mortgage",
+      "pos": "noun",
+      "ipa": "/ˈmɔːrɡɪdʒ/",
+      "meaning_zh": "房貸，按揭貸款",
+      "example": "They took out a bank mortgage to buy a home."
+    },
+    {
+      "word": "inflation",
+      "pos": "noun",
+      "ipa": "/ɪnˈfleɪʃn/",
+      "meaning_zh": "通貨膨脹",
+      "example": "High inflation makes everyday goods more expensive."
+    },
+    {
+      "word": "construction",
+      "pos": "noun",
+      "ipa": "/kənˈstrʌkʃn/",
+      "meaning_zh": "建設，建造",
+      "example": "New housing construction has slowed down this year."
+    },
+    {
+      "word": "affordability",
+      "pos": "noun",
+      "ipa": "/əˌfɔːrdəˈbɪləti/",
+      "meaning_zh": "負擔能力",
+      "example": "Housing affordability is a major concern for families."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "as ... remain ..., ... will continue to ...",
+    "explanation_zh": "用於表達「隨著某種情況保持不變，另一種情況也將持續發生」的因果與持續狀態句型。",
+    "example": "As mortgage rates remain high, home sales will continue to struggle."
+  },
+  "quiz": [
+    {
+      "question": "What caused mortgage rates to rise according to the text?",
+      "options": [
+        "Lower construction costs",
+        "Inflation and world events like the war in Iran",
+        "More people buying houses in New York",
+        "A sudden drop in home prices"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What do experts predict about mortgage rates for next year?",
+      "options": [
+        "They will drop to zero.",
+        "They will stay completely flat all year.",
+        "They are likely to remain relatively high.",
+        "They will fall below 4% immediately."
+      ],
+      "answer_index": 2
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "Why is buying a first home so difficult for young people today?",
+      "sample_answer": "Buying a first home is difficult because high mortgage rates and expensive house prices make monthly payments too high for many young people.",
+      "checklist": [
+        "Mentions high mortgage rates",
+        "Mentions house prices or affordability",
+        "Uses clear A2-B1 vocabulary"
+      ]
+    },
+    {
+      "question": "What can governments do to help make housing more affordable?",
+      "sample_answer": "Governments can build more affordable houses and help lower construction costs to increase the housing supply.",
+      "checklist": [
+        "Suggests building more homes",
+        "Talks about increasing supply",
+        "Keeps sentences simple and clear"
+      ]
+    }
+  ]
+}

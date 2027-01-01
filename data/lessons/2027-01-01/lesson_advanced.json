@@ -1,0 +1,342 @@
+{
+  "lesson_id": "2027-01-01_advanced",
+  "date": "2027-01-01",
+  "tier": "advanced",
+  "target_cefr": "B2+-C1",
+  "word_count": 127,
+  "source_url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+  "category": "social",
+  "title": "US Housing Market Faces Severe Slump Amid Persistent Affordability Crises",
+  "audio_url": "./data/lessons/2027-01-01/audio_advanced.mp3",
+  "sentences": [
+    {
+      "id": 1,
+      "paragraph_index": 0,
+      "text": "The American housing market has descended into a severe slump, characterized by a pernicious combination of elevated mortgage rates, exorbitant home prices, and anaemic sales.",
+      "translation_zh": "美國房地產市場已陷入嚴重低迷，其特徵在於高房貸利率、昂貴房價以及疲軟銷量的惡性組合。",
+      "start_ms": 0,
+      "end_ms": 7000
+    },
+    {
+      "id": 2,
+      "paragraph_index": 0,
+      "text": "Despite initial optimism at the dawn of the year, macroeconomic headwinds ultimately undermined projected recoveries, leaving numerous prospective buyers locked out of homeownership.",
+      "translation_zh": "儘管今年初曾抱持樂觀態度，但總體經濟逆風最終破壞了預期的復甦，導致許多潛在買家被擋在購屋門檻之外。",
+      "start_ms": 7000,
+      "end_ms": 14000
+    },
+    {
+      "id": 3,
+      "paragraph_index": 1,
+      "text": "Geopolitical turmoil, notably the conflict involving Iran, instigated a surge in global energy prices and subsequently drove treasury yields upward.",
+      "translation_zh": "地緣政治動盪，特別是涉及伊朗的衝突，引發了全球能源價格飆升，並隨之推高了公債殖利率。",
+      "start_ms": 14000,
+      "end_ms": 21000
+    },
+    {
+      "id": 4,
+      "paragraph_index": 1,
+      "text": "Consequently, mortgage rates climbed steeply, severely constricting buyer purchasing power and relegating housing construction to multi-year lows.",
+      "translation_zh": "因此，房貸利率急劇攀升，嚴重壓縮了買家的購買力，並將房屋建設打入多年來的最低點。",
+      "start_ms": 21000,
+      "end_ms": 27630
+    },
+    {
+      "id": 5,
+      "paragraph_index": 2,
+      "text": "Looking ahead, analysts predict that while price appreciation may plateau due to sluggish demand, overall affordability will remain constrained throughout the upcoming year.",
+      "translation_zh": "展望未來，分析師預測，儘管由於需求疲軟，房價漲幅可能會趨於平緩，但在接下來的一年中，整體可負擔性仍將受到限制。",
+      "start_ms": 27630,
+      "end_ms": 34630
+    },
+    {
+      "id": 6,
+      "paragraph_index": 2,
+      "text": "Regional disparities will likely persist, compelling budget-conscious purchasers to seek out secondary markets where capital can be stretched further.",
+      "translation_zh": "區域差異可能會持續存在，迫使精打細算的買家尋找資金可以發揮更大效用的次要市場。",
+      "start_ms": 34630,
+      "end_ms": 41630
+    }
+  ],
+  "glossary": {
+    "slump": {
+      "word": "slump",
+      "pos": "noun",
+      "ipa": "/slʌmp/",
+      "meaning_zh": "蕭條，衰退",
+      "example": "The real estate market suffered a severe slump due to rising interest rates.",
+      "usage_zh": "常用於形容經濟、市場或銷售額的突然或明顯下跌。",
+      "collocations": [
+        "economic slump",
+        "market slump",
+        "sales slump"
+      ]
+    },
+    "pernicious": {
+      "word": "pernicious",
+      "pos": "adjective",
+      "ipa": "/pərˈnɪʃəs/",
+      "meaning_zh": "有害的，惡性的",
+      "example": "Inflation has a pernicious effect on the purchasing power of middle-class families.",
+      "usage_zh": "用來形容具有長期且具破壞性影響的事物。",
+      "collocations": [
+        "pernicious effect",
+        "pernicious influence",
+        "pernicious impact"
+      ]
+    },
+    "exorbitant": {
+      "word": "exorbitant",
+      "pos": "adjective",
+      "ipa": "/ɪɡˈzɔːrbɪtənt/",
+      "meaning_zh": "過高的， exorbitant",
+      "example": "Many young professionals are priced out of the city by exorbitant rents.",
+      "usage_zh": "形容價格、費用或要求遠超合理範圍。",
+      "collocations": [
+        "exorbitant prices",
+        "exorbitant costs",
+        "exorbitant fees"
+      ]
+    },
+    "anaemic": {
+      "word": "anaemic",
+      "pos": "adjective",
+      "ipa": "/əˈniːmɪk/",
+      "meaning_zh": "貧血的，微弱的",
+      "example": "The company reported anaemic growth in the third quarter.",
+      "usage_zh": "比喻毫無生氣、缺乏力量或規模過小。",
+      "collocations": [
+        "anaemic growth",
+        "anaemic sales",
+        "anaemic demand"
+      ]
+    },
+    "macroeconomic": {
+      "word": "macroeconomic",
+      "pos": "adjective",
+      "ipa": "/ˌmækrəʊiːkəˈnɒmɪk/",
+      "meaning_zh": "總體經濟的",
+      "example": "Unfavourable macroeconomic conditions forced the central bank to intervene.",
+      "usage_zh": "專門用於描述國家或全球經濟層面的整體指標與政策。",
+      "collocations": [
+        "macroeconomic conditions",
+        "macroeconomic policy",
+        "macroeconomic stability"
+      ]
+    },
+    "undermine": {
+      "word": "undermine",
+      "pos": "verb",
+      "ipa": "/ˌʌndərˈmaɪn/",
+      "meaning_zh": "逐漸削弱，破壞",
+      "example": "Unstable political conditions can undermine investor confidence.",
+      "usage_zh": "指暗中或逐漸損害某事的基礎或效力。",
+      "collocations": [
+        "undermine confidence",
+        "undermine stability",
+        "undermine efforts"
+      ]
+    },
+    "prospective": {
+      "word": "prospective",
+      "pos": "adjective",
+      "ipa": "/prəˈspektɪv/",
+      "meaning_zh": "預期的，潛在的",
+      "example": "The university hosted an open day for prospective students.",
+      "usage_zh": "用來形容未來可能發生或成為現實的人事物。",
+      "collocations": [
+        "prospective buyers",
+        "prospective clients",
+        "prospective employees"
+      ]
+    },
+    "instigate": {
+      "word": "instigate",
+      "pos": "verb",
+      "ipa": "/ˈɪnstɪɡeɪt/",
+      "meaning_zh": "發起，煽動",
+      "example": "The government decided to instigate structural reforms in the healthcare system.",
+      "usage_zh": "指正式促成或發起某個事件或行動。",
+      "collocations": [
+        "instigate reforms",
+        "instigate changes",
+        "instigate legal proceedings"
+      ]
+    },
+    "constrict": {
+      "word": "constrict",
+      "pos": "verb",
+      "ipa": "/kənˈstrɪkt/",
+      "meaning_zh": "壓縮，限制",
+      "example": "Tight credit conditions can constrict business expansion.",
+      "usage_zh": "形容使空間變窄或使發展受到限制。",
+      "collocations": [
+        "constrict growth",
+        "constrict supply",
+        "constrict credit"
+      ]
+    },
+    "relegate": {
+      "word": "relegate",
+      "pos": "verb",
+      "ipa": "/ˈrelɪɡeɪt/",
+      "meaning_zh": "使降級，使退居",
+      "example": "High mortgage rates have relegated many first-time buyers to the rental market.",
+      "usage_zh": "指將某人或某事降到較低或不重要的地位。",
+      "collocations": [
+        "relegate to the background",
+        "relegate to a lower status",
+        "relegate to second place"
+      ]
+    },
+    "appreciation": {
+      "word": "appreciation",
+      "pos": "noun",
+      "ipa": "/əˌpriːʃiˈeɪʃn/",
+      "meaning_zh": "增值，升值",
+      "example": "Property owners enjoyed steady capital appreciation over the last decade.",
+      "usage_zh": "在金融和地產中專指資產價值的上升。",
+      "collocations": [
+        "price appreciation",
+        "capital appreciation",
+        "currency appreciation"
+      ]
+    },
+    "plateau": {
+      "word": "plateau",
+      "pos": "verb",
+      "ipa": "/ˈplætəʊ/",
+      "meaning_zh": "達到平穩期",
+      "example": "Housing prices are expected to plateau after years of rapid growth.",
+      "usage_zh": "指增長或活動在達到一定水平後停滯不前。",
+      "collocations": [
+        "plateau out",
+        "sales plateau",
+        "growth plateau"
+      ]
+    },
+    "disparity": {
+      "word": "disparity",
+      "pos": "noun",
+      "ipa": "/dɪˈspærəti/",
+      "meaning_zh": "懸殊，差異",
+      "example": "Regional disparities in housing costs have widened significantly.",
+      "usage_zh": "用於強調不同群體或地區之間存在的不平等或顯著差距。",
+      "collocations": [
+        "regional disparity",
+        "income disparity",
+        "economic disparity"
+      ]
+    },
+    "compel": {
+      "word": "compel",
+      "pos": "verb",
+      "ipa": "/kəmˈpel/",
+      "meaning_zh": "強迫，迫使",
+      "example": "Soaring inflation rates compel households to reconsider their spending habits.",
+      "usage_zh": "指由於形勢所迫而不得不做某事。",
+      "collocations": [
+        "compel action",
+        "compel change",
+        "feel compelled"
+      ]
+    },
+    "secondary": {
+      "word": "secondary",
+      "pos": "adjective",
+      "ipa": "/ˈsekəndəri/",
+      "meaning_zh": "次要的，二線的",
+      "example": "Many buyers are looking at secondary cities for more affordable housing.",
+      "usage_zh": "用來形容次要的市場、城市或地位。",
+      "collocations": [
+        "secondary market",
+        "secondary cities",
+        "secondary importance"
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "slump",
+      "pos": "noun",
+      "ipa": "/slʌmp/",
+      "meaning_zh": "蕭條，衰退",
+      "example": "The real estate market suffered a severe slump due to rising interest rates."
+    },
+    {
+      "word": "pernicious",
+      "pos": "adjective",
+      "ipa": "/pərˈnɪʃəs/",
+      "meaning_zh": "有害的，惡性的",
+      "example": "Inflation has a pernicious effect on the purchasing power of middle-class families."
+    },
+    {
+      "word": "exorbitant",
+      "pos": "adjective",
+      "ipa": "/ɪɡˈzɔːrbɪtənt/",
+      "meaning_zh": "過高的",
+      "example": "Many young professionals are priced out of the city by exorbitant rents."
+    },
+    {
+      "word": "anaemic",
+      "pos": "adjective",
+      "ipa": "/əˈniːmɪk/",
+      "meaning_zh": "微弱的",
+      "example": "The company reported anaemic growth in the third quarter."
+    },
+    {
+      "word": "macroeconomic",
+      "pos": "adjective",
+      "ipa": "/ˌmækrəʊiːkəˈnɒmɪk/",
+      "meaning_zh": "總體經濟的",
+      "example": "Unfavourable macroeconomic conditions forced the central bank to intervene."
+    }
+  ],
+  "key_pattern": {
+    "pattern": "characterized by...",
+    "explanation_zh": "用來在句中描述某個主體的核心特徵或狀態，使寫學術或商業文章時更具專業度。",
+    "example": "The American housing market has descended into a severe slump, characterized by a pernicious combination of elevated mortgage rates, exorbitant home prices, and anaemic sales."
+  },
+  "quiz": [
+    {
+      "question": "Which word best describes a severe and sudden decline in economic activity or markets?",
+      "options": [
+        "boom",
+        "slump",
+        "recovery",
+        "plateau"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "What does the adjective 'exorbitant' most accurately mean?",
+      "options": [
+        "moderately priced",
+        "extremely high or unreasonable",
+        "consistently affordable",
+        "temporarily discounted"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "discussion_prompts": [
+    {
+      "question": "How do rising mortgage rates impact younger generations trying to enter the housing market?",
+      "sample_answer": "Rising mortgage rates significantly increase monthly loan repayments, reducing borrowing capacity and effectively locking first-time buyers out of purchasing homes.",
+      "checklist": [
+        "Addresses affordability",
+        "Mentions borrowing capacity",
+        "Uses advanced vocabulary"
+      ]
+    },
+    {
+      "question": "What regional trends are currently observable in the housing market, and why do they occur?",
+      "sample_answer": "While major metropolitan hubs face strict inventory limits and high prices, secondary markets offer lower costs, attracting buyers who are priced out of primary cities.",
+      "checklist": [
+        "Compares primary and secondary markets",
+        "Explains migration or buyer choices",
+        "Maintains clear logical flow"
+      ]
+    }
+  ]
+}
