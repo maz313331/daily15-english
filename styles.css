@@ -480,6 +480,64 @@ h2 { margin: 0 0 16px; }
 
 .glossary-lookup-result button { margin-top: 8px; }
 
+.selection-dictionary-popup {
+  position: fixed;
+  z-index: 1200;
+  width: min(340px, calc(100vw - 24px));
+  max-height: min(520px, calc(100vh - 24px));
+  overflow: auto;
+  border: 1px solid #a7d8ce;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 16px 38px rgba(15, 118, 110, 0.22);
+}
+
+.selection-dictionary-heading {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+  padding: 8px 10px 8px 12px;
+}
+
+.selection-dictionary-heading .icon-button {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.25rem;
+}
+
+.selection-dictionary-result {
+  padding: 12px;
+  line-height: 1.6;
+}
+
+.selection-dictionary-result button {
+  margin: 8px 6px 0 0;
+}
+
+@media (max-width: 760px) {
+  .selection-dictionary-popup {
+    top: auto !important;
+    right: 12px;
+    bottom: 12px;
+    left: 12px !important;
+    width: auto;
+    max-height: 46vh;
+    border-radius: 16px;
+  }
+
+  .selection-dictionary-heading {
+    min-height: 44px;
+  }
+}
+
 .dictionary-definition + .dictionary-definition {
   border-top: 1px solid var(--line);
   padding-top: 4px;

@@ -405,6 +405,7 @@ async function createMember() {
 
 async function loadLesson(tier = state.tier) {
   window.speechSynthesis?.cancel();
+  $("#selectionDictionaryPopup").hidden = true;
   state.currentSentence = null;
   state.currentSentenceButton?.classList.remove("active");
   state.currentSentenceButton = null;
@@ -892,7 +893,7 @@ function findArticleExample(word) {
   return findArticleSentence(word)?.text || "";
 }
 
-function renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry) {
+function renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry, container = $("#glossaryLookupResult")) {
   const entry = glossaryEntry || vocabularyEntry;
   const word = entry?.word || searchTerm.trim();
   const generatedExample = glossaryEntry?.example || vocabularyEntry?.example || "";
@@ -904,8 +905,8 @@ function renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry) 
     ? glossaryEntry.collocations.filter((item) => typeof item === "string" && item.trim())
     : [];
 
-  $("#glossaryLookupResult").hidden = false;
-  $("#glossaryLookupResult").innerHTML = `
+  container.hidden = false;
+  container.innerHTML = `
     <strong>${escapeHtml(word)}</strong>
     ${entry?.ipa || entry?.pos ? `<span> · ${escapeHtml(entry.ipa || "")} · ${escapeHtml(entry.pos || "")}</span>` : ""}
     ${entry?.meaning_zh ? `<p><strong>字典解釋：</strong>${escapeHtml(entry.meaning_zh)}</p>` : ""}
@@ -916,15 +917,18 @@ function renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry) 
     ${example ? `<button id="pronounceLookupExample" class="secondary-button" type="button">🔊 唸例句</button>` : ""}
     <button id="collectLookupWord" class="secondary-button" type="button">收藏單字</button>
   `;
-  $("#pronounceLookupWord").addEventListener("click", () => speakWord(word));
+  container.querySelector("#pronounceLookupWord")?.addEventListener("click", () => speakWord(word));
   if (example) {
-    $("#pronounceLookupExample").addEventListener("click", () => {
+    container.querySelector("#pronounceLookupExample")?.addEventListener("click", () => {
       speakText(example, null, state.utteranceRate);
     });
   }
-  $("#collectLookupWord").addEventListener("click", () =>
+  container.querySelector("#collectLookupWord")?.addEventListener("click", () =>
     addToSrs(entry).catch(handleStorageError)
   );
+  if (container === $("#selectionDictionaryResult")) {
+    positionSelectionDictionaryPopup(window.getSelection());
+  }
 }
 
 function safeHttpsUrl(value) {
@@ -951,8 +955,9 @@ function renderOnlineDictionaryEntry(entry, options = {}) {
     .slice(0, 8);
 
   const example = dictionaryExamples[0]?.example || articleExample;
-  $("#glossaryLookupResult").hidden = false;
-  $("#glossaryLookupResult").innerHTML = `
+  const container = options.container || $("#glossaryLookupResult");
+  container.hidden = false;
+  container.innerHTML = `
     <strong>${escapeHtml(entry.word)}</strong>
     ${entry.phonetic ? `<span> · ${escapeHtml(entry.phonetic)}</span>` : ""}
     ${entry.definitions.map((item) => `
@@ -977,15 +982,18 @@ function renderOnlineDictionaryEntry(entry, options = {}) {
     ${example ? `<button id="pronounceLookupExample" class="secondary-button" type="button">🔊 唸例句</button>` : ""}
     <button id="collectLookupWord" class="secondary-button" type="button">收藏單字</button>
   `;
-  $("#pronounceLookupWord").addEventListener("click", () => speakWord(entry.word));
+  container.querySelector("#pronounceLookupWord")?.addEventListener("click", () => speakWord(entry.word));
   if (example) {
-    $("#pronounceLookupExample").addEventListener("click", () =>
+    container.querySelector("#pronounceLookupExample")?.addEventListener("click", () =>
       speakText(example, null, state.utteranceRate)
     );
   }
-  $("#collectLookupWord").addEventListener("click", () =>
+  container.querySelector("#collectLookupWord")?.addEventListener("click", () =>
     addToSrs(dictionaryEntryForSrs(entry)).catch(handleStorageError)
   );
+  if (container === $("#selectionDictionaryResult")) {
+    positionSelectionDictionaryPopup(window.getSelection());
+  }
 }
 
 function dictionaryEntryForSrs(entry) {
@@ -999,14 +1007,17 @@ function dictionaryEntryForSrs(entry) {
   };
 }
 
-function renderUnlistedWord(searchTerm, message) {
+function renderUnlistedWord(searchTerm, message, container = $("#glossaryLookupResult")) {
   const articleExample = findArticleExample(searchTerm);
-  $("#glossaryLookupResult").hidden = false;
-  $("#glossaryLookupResult").innerHTML = `
+  container.hidden = false;
+  container.innerHTML = `
     <strong>${escapeHtml(searchTerm)}</strong>
     <p>${escapeHtml(message)}</p>
     ${articleExample ? `<p><strong>文章例句：</strong><br>${escapeHtml(articleExample)}</p>` : ""}
   `;
+  if (container === $("#selectionDictionaryResult")) {
+    positionSelectionDictionaryPopup(window.getSelection());
+  }
 }
 
 function fetchWithTimeout(url, timeoutMs = 2500) {
@@ -1097,8 +1108,10 @@ async function addChineseDictionaryTranslations(entry) {
   entry.translationWarning = translationWarning;
 }
 
-async function showGlossaryEntry(searchTerm) {
+async function showGlossaryEntry(searchTerm, options = {}) {
   const requestId = ++state.dictionarySearchId;
+  const container = options.container || $("#glossaryLookupResult");
+  const floatingLookup = Boolean(options.container);
   const searchVariants = dictionaryTermVariants(searchTerm);
   const matchesSearch = (value) => searchVariants.has(normalizeDictionaryTerm(value));
   const glossaryEntry = Object.entries(state.lesson.glossary || {})
@@ -1111,27 +1124,30 @@ async function showGlossaryEntry(searchTerm) {
   );
   const entry = glossaryEntry || vocabularyEntry;
   if (entry) {
-    const card = Array.from(document.querySelectorAll(".glossary-entry"))
-      .find((item) => normalizeDictionaryTerm(item.dataset.word) === normalizeDictionaryTerm(entry.word));
-    const explanation = card?.querySelector(".glossary-explanation");
-    if (explanation) {
-      explanation.open = true;
-      card.scrollIntoView({ behavior: "smooth", block: "center" });
-      $("#glossaryLookupResult").hidden = true;
-    } else {
-      renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry);
+    if (!floatingLookup) {
+      const card = Array.from(document.querySelectorAll(".glossary-entry"))
+        .find((item) => normalizeDictionaryTerm(item.dataset.word) === normalizeDictionaryTerm(entry.word));
+      const explanation = card?.querySelector(".glossary-explanation");
+      if (explanation) {
+        explanation.open = true;
+        card.scrollIntoView({ behavior: "smooth", block: "center" });
+        container.hidden = true;
+        $("#glossarySearchHint").textContent = `離線詞彙：${searchTerm}`;
+        return;
+      }
     }
+    renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry, container);
     $("#glossarySearchHint").textContent = `離線詞彙：${searchTerm}`;
     return;
   }
 
   const queryWord = searchTerm.trim().replace(/^[^A-Za-z]+|[^A-Za-z'-]+$/g, "");
   if (!/^[A-Za-z]+(?:[-'][A-Za-z]+)*$/.test(queryWord)) {
-    renderUnlistedWord(searchTerm, "本課離線詞彙未收錄此詞；線上字典目前支援單一英文單字查詢。");
+    renderUnlistedWord(searchTerm, "本課離線詞彙未收錄此詞；線上字典目前支援單一英文單字查詢。", container);
     return;
   }
 
-  renderUnlistedWord(searchTerm, "離線詞彙未收錄，正在連線查詢字典……");
+  renderUnlistedWord(searchTerm, "離線詞彙未收錄，正在連線查詢字典……", container);
   $("#glossarySearchHint").textContent = "將查詢單字送至線上英文字典；英文釋義會另取得參考中譯，結果快取於本機。";
 
   let cachedEntry = null;
@@ -1144,7 +1160,7 @@ async function showGlossaryEntry(searchTerm) {
   }
   if (requestId !== state.dictionarySearchId) return;
   if (cachedEntry) {
-    renderOnlineDictionaryEntry(cachedEntry, { cached: true });
+    renderOnlineDictionaryEntry(cachedEntry, { cached: true, container });
     $("#glossarySearchHint").textContent = `離線字典快取：${queryWord}`;
     return;
   }
@@ -1155,14 +1171,14 @@ async function showGlossaryEntry(searchTerm) {
   } catch (error) {
     console.error(error);
     if (requestId !== state.dictionarySearchId) return;
-    renderUnlistedWord(searchTerm, `線上字典查詢失敗：${error.message}`);
+    renderUnlistedWord(searchTerm, `線上字典查詢失敗：${error.message}`, container);
     $("#glossarySearchHint").textContent = "查詢失敗；請確認網路後重試。";
     showToast("線上字典查詢失敗");
     return;
   }
   if (requestId !== state.dictionarySearchId) return;
   if (!onlineEntry) {
-    renderUnlistedWord(searchTerm, "本課離線詞彙與線上字典都未收錄此字。");
+    renderUnlistedWord(searchTerm, "本課離線詞彙與線上字典都未收錄此字。", container);
     $("#glossarySearchHint").textContent = "沒有找到字典資料。";
     return;
   }
@@ -1176,7 +1192,7 @@ async function showGlossaryEntry(searchTerm) {
     cacheWarning = "本次結果未能保存至本機，離線時無法查閱。";
   }
   if (requestId !== state.dictionarySearchId) return;
-  renderOnlineDictionaryEntry(onlineEntry, { cacheWarning });
+  renderOnlineDictionaryEntry(onlineEntry, { cacheWarning, container });
   $("#glossarySearchHint").textContent = cacheWarning
     ? "線上查詢完成，但無法儲存離線快取。"
     : `線上查詢完成並已快取：${queryWord}`;
@@ -1259,16 +1275,70 @@ function handleDictionaryLookupError(error) {
   showToast(`字典查詢發生錯誤：${error.message || "請稍後再試"}`);
 }
 
-document.addEventListener("selectionchange", () => {
+let selectionLookupTimer = null;
+
+function positionSelectionDictionaryPopup(selection) {
+  const popup = $("#selectionDictionaryPopup");
+  const range = selection.rangeCount ? selection.getRangeAt(0) : null;
+  if (!range) return;
+  const rect = range.getBoundingClientRect();
+  const popupWidth = Math.min(340, window.innerWidth - 24);
+  const popupHeight = popup.offsetHeight || 220;
+  let left = rect.left;
+  let top = rect.bottom + 8;
+  if (left + popupWidth > window.innerWidth - 12) left = window.innerWidth - popupWidth - 12;
+  if (left < 12) left = 12;
+  if (top + popupHeight > window.innerHeight - 12) top = rect.top - popupHeight - 8;
+  if (top < 12) top = 12;
+  popup.style.left = `${left}px`;
+  popup.style.top = `${top}px`;
+}
+
+function closeSelectionDictionary() {
+  $("#selectionDictionaryPopup").hidden = true;
+  state.dictionarySearchId += 1;
+}
+
+function handleArticleSelection() {
   const selection = window.getSelection();
   const anchor = selection?.anchorNode;
   if (!selection || selection.isCollapsed || !anchor || !$("#articleText").contains(anchor)) return;
 
   const selectedText = selection.toString().trim();
-  if (/^[A-Za-z][A-Za-z\s'-]{0,59}$/.test(selectedText)) {
-    $("#glossarySearch").value = selectedText;
-    $("#glossarySearchHint").textContent = "已帶入選取內容，按「查詢」查看離線詞彙。";
-  }
+  if (!/^[A-Za-z][A-Za-z'-]{0,59}$/.test(selectedText)) return;
+
+  $("#glossarySearch").value = selectedText;
+  $("#glossarySearchHint").textContent = "已選取文章單字，正在查詢……";
+  const popup = $("#selectionDictionaryPopup");
+  const container = $("#selectionDictionaryResult");
+  popup.hidden = false;
+  container.hidden = false;
+  container.innerHTML = `<p>正在查詢「${escapeHtml(selectedText)}」……</p>`;
+  positionSelectionDictionaryPopup(selection);
+  showGlossaryEntry(selectedText, { container }).catch(handleDictionaryLookupError);
+}
+
+$("#articleText").addEventListener("mouseup", () => {
+  window.setTimeout(handleArticleSelection, 0);
+});
+$("#articleText").addEventListener("touchend", () => {
+  window.setTimeout(handleArticleSelection, 180);
+});
+document.addEventListener("selectionchange", () => {
+  window.clearTimeout(selectionLookupTimer);
+  selectionLookupTimer = window.setTimeout(handleArticleSelection, 240);
+});
+$("#closeSelectionDictionary").addEventListener("click", closeSelectionDictionary);
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !$("#selectionDictionaryPopup").hidden) closeSelectionDictionary();
+});
+window.addEventListener("scroll", () => {
+  if ($("#selectionDictionaryPopup").hidden || window.innerWidth <= 760) return;
+  positionSelectionDictionaryPopup(window.getSelection());
+}, { passive: true });
+window.addEventListener("resize", () => {
+  if ($("#selectionDictionaryPopup").hidden) return;
+  positionSelectionDictionaryPopup(window.getSelection());
 });
 
 function renderQuiz() {
