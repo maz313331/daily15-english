@@ -7,7 +7,7 @@
     <meta name="description" content="Daily15 English - 每天十五分鐘英文閱讀練習" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icons/daily15-192.png" />
-    <link rel="stylesheet" href="./styles.css?v=9" />
+    <link rel="stylesheet" href="./styles.css?v=10" />
     <title>Daily15 English</title>
   </head>
   <body>
@@ -54,7 +54,46 @@
       </section>
 
       <section id="phase2" class="phase-panel">
-        <div class="learning-layout">
+        <div class="learning-flow">
+          <section class="card glossary-card">
+            <p id="glossarySectionLabel" class="section-label">本課單字預習</p>
+            <p class="glossary-hint">先瀏覽本課單字；字典意思與用法可個別展開。預習不設門檻，可直接往下閱讀文章。</p>
+            <form id="glossarySearchForm" class="glossary-search">
+              <input
+                id="glossarySearch"
+                type="search"
+                autocomplete="off"
+                aria-label="查詢文章單字"
+                placeholder="輸入或選取文章單字"
+              />
+              <button class="secondary-button" type="submit">查詢</button>
+            </form>
+            <p id="glossarySearchHint" class="glossary-search-hint" aria-live="polite"></p>
+            <div id="glossaryLookupResult" class="glossary-lookup-result" hidden></div>
+            <div id="glossaryList" class="glossary-list"></div>
+            <details class="speech-install-help">
+              <summary>Android／iPhone 語音安裝步驟</summary>
+              <div class="speech-install-steps">
+                <section>
+                  <h3>Android</h3>
+                  <ol>
+                    <li>開啟「設定」，搜尋「文字轉語音輸出」（Text-to-speech output）。</li>
+                    <li>選擇「Speech Services by Google」或 Google 文字轉語音引擎，點選旁邊的設定圖示。</li>
+                    <li>進入「安裝語音資料」，下載並選擇 English (United States)；不同品牌的選單名稱可能不同。</li>
+                  </ol>
+                </section>
+                <section>
+                  <h3>iPhone／iPad</h3>
+                  <ol>
+                    <li>開啟「設定」→「輔助使用」→「朗讀內容」（部分版本名稱可能不同）→「聲音」。</li>
+                    <li>選擇 English，再選擇想使用的英文語音並下載。</li>
+                  </ol>
+                </section>
+                <p>下載完成後重新開啟瀏覽器再試。語音清單與離線支援依裝置和系統版本而異。</p>
+              </div>
+            </details>
+          </section>
+
           <article class="card article-card">
             <p class="section-label">階段 2 · 7 分鐘</p>
             <div class="article-meta">
@@ -82,45 +121,6 @@
             </div>
             <div id="articleText" class="article-text"></div>
           </article>
-
-          <aside class="card glossary-card">
-            <p class="section-label">離線詞彙</p>
-            <p class="glossary-hint">點選詞彙，或選取文章中的單字後查詢。未收錄字會送至線上英文字典；只傳查詢單字與字典釋義，不傳整篇文章，結果會快取在本機。</p>
-            <details class="speech-install-help">
-              <summary>Android／iPhone 語音安裝步驟</summary>
-              <div class="speech-install-steps">
-                <section>
-                  <h3>Android</h3>
-                  <ol>
-                    <li>開啟「設定」，搜尋「文字轉語音輸出」（Text-to-speech output）。</li>
-                    <li>選擇「Speech Services by Google」或 Google 文字轉語音引擎，點選旁邊的設定圖示。</li>
-                    <li>進入「安裝語音資料」，下載並選擇 English (United States)；不同品牌的選單名稱可能不同。</li>
-                  </ol>
-                </section>
-                <section>
-                  <h3>iPhone／iPad</h3>
-                  <ol>
-                    <li>開啟「設定」→「輔助使用」→「朗讀內容」（部分版本名稱可能不同）→「聲音」。</li>
-                    <li>選擇 English，再選擇想使用的英文語音並下載。</li>
-                  </ol>
-                </section>
-                <p>下載完成後重新開啟瀏覽器再試。語音清單與離線支援依裝置和系統版本而異。</p>
-              </div>
-            </details>
-            <form id="glossarySearchForm" class="glossary-search">
-              <input
-                id="glossarySearch"
-                type="search"
-                autocomplete="off"
-                aria-label="查詢文章單字"
-                placeholder="輸入或選取文章單字"
-              />
-              <button class="secondary-button" type="submit">查詢</button>
-            </form>
-            <p id="glossarySearchHint" class="glossary-search-hint" aria-live="polite"></p>
-            <div id="glossaryList" class="glossary-list"></div>
-            <div id="glossaryDetail" class="glossary-detail">點擊單字查看解釋</div>
-          </aside>
         </div>
 
         <div class="card quiz-card">
@@ -302,6 +302,6 @@
         </div>
       </div>
     </dialog>
-    <script src="./app.js?v=27"></script>
+    <script src="./app.js?v=28"></script>
   </body>
 </html>

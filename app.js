@@ -415,6 +415,8 @@ async function loadLesson(tier = state.tier) {
   $("#translationButton").textContent = "逐句對照翻譯";
   $("#glossarySearch").value = "";
   $("#glossarySearchHint").textContent = "";
+  $("#glossaryLookupResult").hidden = true;
+  $("#glossaryLookupResult").replaceChildren();
   state.dictionarySearchId += 1;
   state.tier = tier;
   const lessonEntry = getPreferredLessonEntry();
@@ -879,11 +881,15 @@ function dictionaryTermVariants(value) {
   return variants;
 }
 
-function findArticleExample(word) {
+function findArticleSentence(word) {
   const escaped = word.trim().split(/\s+/).map(escapeRegExp).join("\\s+");
-  if (!escaped) return "";
+  if (!escaped) return null;
   const pattern = new RegExp(`\\b${escaped}\\b`, "i");
-  return state.lesson.sentences?.find((sentence) => pattern.test(sentence.text))?.text || "";
+  return state.lesson.sentences?.find((sentence) => pattern.test(sentence.text)) || null;
+}
+
+function findArticleExample(word) {
+  return findArticleSentence(word)?.text || "";
 }
 
 function renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry) {
@@ -898,24 +904,25 @@ function renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry) 
     ? glossaryEntry.collocations.filter((item) => typeof item === "string" && item.trim())
     : [];
 
-  $("#glossaryDetail").innerHTML = `
+  $("#glossaryLookupResult").hidden = false;
+  $("#glossaryLookupResult").innerHTML = `
     <strong>${escapeHtml(word)}</strong>
     ${entry?.ipa || entry?.pos ? `<span> · ${escapeHtml(entry.ipa || "")} · ${escapeHtml(entry.pos || "")}</span>` : ""}
     ${entry?.meaning_zh ? `<p><strong>字典解釋：</strong>${escapeHtml(entry.meaning_zh)}</p>` : ""}
     ${glossaryEntry?.usage_zh ? `<p><strong>用法：</strong>${escapeHtml(glossaryEntry.usage_zh)}</p>` : ""}
     ${collocations.length ? `<p><strong>常見搭配：</strong>${collocations.map(escapeHtml).join("；")}</p>` : ""}
     ${example ? `<p><strong>${exampleLabel}：</strong><br>${escapeHtml(example)}</p>` : ""}
-    <button id="pronounceGlossaryWord" class="secondary-button" type="button">🔊 唸單字</button>
-    ${example ? `<button id="pronounceGlossaryExample" class="secondary-button" type="button">🔊 唸例句</button>` : ""}
-    <button id="collectGlossaryWord" class="secondary-button" type="button">收藏單字</button>
+    <button id="pronounceLookupWord" class="secondary-button" type="button">🔊 唸單字</button>
+    ${example ? `<button id="pronounceLookupExample" class="secondary-button" type="button">🔊 唸例句</button>` : ""}
+    <button id="collectLookupWord" class="secondary-button" type="button">收藏單字</button>
   `;
-  $("#pronounceGlossaryWord").addEventListener("click", () => speakWord(word));
+  $("#pronounceLookupWord").addEventListener("click", () => speakWord(word));
   if (example) {
-    $("#pronounceGlossaryExample").addEventListener("click", () => {
+    $("#pronounceLookupExample").addEventListener("click", () => {
       speakText(example, null, state.utteranceRate);
     });
   }
-  $("#collectGlossaryWord").addEventListener("click", () =>
+  $("#collectLookupWord").addEventListener("click", () =>
     addToSrs(entry).catch(handleStorageError)
   );
 }
@@ -943,7 +950,9 @@ function renderOnlineDictionaryEntry(entry, options = {}) {
     .filter(Boolean)
     .slice(0, 8);
 
-  $("#glossaryDetail").innerHTML = `
+  const example = dictionaryExamples[0]?.example || articleExample;
+  $("#glossaryLookupResult").hidden = false;
+  $("#glossaryLookupResult").innerHTML = `
     <strong>${escapeHtml(entry.word)}</strong>
     ${entry.phonetic ? `<span> · ${escapeHtml(entry.phonetic)}</span>` : ""}
     ${entry.definitions.map((item) => `
@@ -964,12 +973,36 @@ function renderOnlineDictionaryEntry(entry, options = {}) {
       ${options.cacheWarning ? `<br><span>${escapeHtml(options.cacheWarning)}</span>` : ""}
       ${options.cached ? `<br><span>此結果已儲存在本機，可供離線查閱。</span>` : ""}
     </footer>
+    <button id="pronounceLookupWord" class="secondary-button" type="button">🔊 唸單字</button>
+    ${example ? `<button id="pronounceLookupExample" class="secondary-button" type="button">🔊 唸例句</button>` : ""}
+    <button id="collectLookupWord" class="secondary-button" type="button">收藏單字</button>
   `;
+  $("#pronounceLookupWord").addEventListener("click", () => speakWord(entry.word));
+  if (example) {
+    $("#pronounceLookupExample").addEventListener("click", () =>
+      speakText(example, null, state.utteranceRate)
+    );
+  }
+  $("#collectLookupWord").addEventListener("click", () =>
+    addToSrs(dictionaryEntryForSrs(entry)).catch(handleStorageError)
+  );
+}
+
+function dictionaryEntryForSrs(entry) {
+  const definition = entry.definitions?.[0];
+  return {
+    word: entry.word || entry.queryWord,
+    pos: definition?.partOfSpeech || "",
+    ipa: entry.phonetic || "",
+    meaning_zh: definition?.meaning_zh || `英文解釋：${definition?.definition || ""}`,
+    example: definition?.example || findArticleExample(entry.queryWord || entry.word),
+  };
 }
 
 function renderUnlistedWord(searchTerm, message) {
   const articleExample = findArticleExample(searchTerm);
-  $("#glossaryDetail").innerHTML = `
+  $("#glossaryLookupResult").hidden = false;
+  $("#glossaryLookupResult").innerHTML = `
     <strong>${escapeHtml(searchTerm)}</strong>
     <p>${escapeHtml(message)}</p>
     ${articleExample ? `<p><strong>文章例句：</strong><br>${escapeHtml(articleExample)}</p>` : ""}
@@ -1078,7 +1111,16 @@ async function showGlossaryEntry(searchTerm) {
   );
   const entry = glossaryEntry || vocabularyEntry;
   if (entry) {
-    renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry);
+    const card = Array.from(document.querySelectorAll(".glossary-entry"))
+      .find((item) => normalizeDictionaryTerm(item.dataset.word) === normalizeDictionaryTerm(entry.word));
+    const explanation = card?.querySelector(".glossary-explanation");
+    if (explanation) {
+      explanation.open = true;
+      card.scrollIntoView({ behavior: "smooth", block: "center" });
+      $("#glossaryLookupResult").hidden = true;
+    } else {
+      renderOfflineGlossaryEntry(searchTerm, glossaryEntry, vocabularyEntry);
+    }
     $("#glossarySearchHint").textContent = `離線詞彙：${searchTerm}`;
     return;
   }
@@ -1141,22 +1183,74 @@ async function showGlossaryEntry(searchTerm) {
 }
 
 function renderGlossary() {
-  const entries = Object.entries(state.lesson.glossary);
-  $("#glossaryList").innerHTML = entries.map(([key, entry]) => `
-    <button class="glossary-word" type="button" data-word="${escapeHtml(key)}">
-      ${escapeHtml(entry.word)}
-    </button>
-  `).join("");
-  $("#glossaryDetail").textContent = "點擊單字查看解釋";
-  $("#glossarySearchHint").textContent =
-    "先查本課離線詞彙；未收錄時會線上查詢單字並快取結果。";
+  const entries = Object.entries(state.lesson.glossary || {});
+  const coreWords = new Set((state.lesson.vocabulary || [])
+    .map((item) => normalizeDictionaryTerm(item.word)));
+  $("#glossarySectionLabel").textContent = `本課單字預習 · ${entries.length} 個`;
+  $("#glossaryList").innerHTML = entries.map(([key, entry], index) => {
+    const word = entry.word || key;
+    const articleSentence = findArticleSentence(word);
+    const example = articleSentence?.text || entry.example || "";
+    const translation = articleSentence?.translation_zh || "";
+    const isCoreWord = coreWords.has(normalizeDictionaryTerm(word));
+    const collocations = Array.isArray(entry.collocations)
+      ? entry.collocations.filter((item) => typeof item === "string" && item.trim())
+      : [];
+    const additionalExample = entry.example && entry.example !== example
+      ? `<p><strong>課程例句：</strong>${escapeHtml(entry.example)}</p>`
+      : "";
 
-  document.querySelectorAll(".glossary-word").forEach((button) => {
-    button.addEventListener("click", () => {
-      const entry = state.lesson.glossary[button.dataset.word];
-      $("#glossarySearch").value = entry.word;
-      showGlossaryEntry(entry.word).catch(handleDictionaryLookupError);
-    });
+    return `
+      <article class="glossary-entry${isCoreWord ? " core-vocabulary" : ""}" data-word="${escapeHtml(word)}">
+        <div class="glossary-entry-heading">
+          <span class="glossary-entry-number">${index + 1}</span>
+          <h3 class="glossary-entry-title">
+            <strong>${escapeHtml(word)}</strong>
+            ${entry.ipa ? `<em>${escapeHtml(entry.ipa)}</em>` : ""}
+            ${entry.pos ? `<em>${escapeHtml(entry.pos)}</em>` : ""}
+            ${isCoreWord ? `<span class="core-word-badge">重點單字</span>` : ""}
+          </h3>
+          <div class="glossary-entry-actions">
+            <button class="secondary-button" type="button" data-pronounce-word="${escapeHtml(word)}">🔊 只唸單字</button>
+            ${example ? `<button class="secondary-button" type="button" data-pronounce-example="${escapeHtml(example)}">🔊 唸例句</button>` : ""}
+            <button class="secondary-button" type="button" data-collect-word="${escapeHtml(key)}">收藏單字</button>
+          </div>
+        </div>
+        ${example ? `
+          <p class="glossary-example">
+            <strong>${articleSentence ? "文章例句：" : "課程例句："}</strong>${escapeHtml(example)}
+            ${translation ? `<span class="glossary-example-translation">${escapeHtml(translation)}</span>` : ""}
+          </p>
+        ` : ""}
+        <details class="glossary-explanation">
+          <summary>字典意思與用法</summary>
+          <div class="glossary-explanation-content">
+            <p><strong>字典意思：</strong>${entry.meaning_zh ? escapeHtml(entry.meaning_zh) : "本課未提供中文釋義。"}</p>
+            <p><strong>用法：</strong>${entry.usage_zh ? escapeHtml(entry.usage_zh) : "本課未提供用法說明。"}</p>
+            ${collocations.length ? `<p><strong>常見搭配：</strong>${collocations.map(escapeHtml).join("、")}</p>` : ""}
+            ${additionalExample}
+          </div>
+        </details>
+      </article>
+    `;
+  }).join("");
+  $("#glossaryLookupResult").hidden = true;
+  $("#glossaryLookupResult").replaceChildren();
+  $("#glossarySearchHint").textContent =
+    "點選單字可展開解說；查詢本課未收錄的字時，會嘗試使用線上字典並快取結果。";
+
+  $("#glossaryList").querySelectorAll("[data-pronounce-word]").forEach((button) => {
+    button.addEventListener("click", () => speakWord(button.dataset.pronounceWord));
+  });
+  $("#glossaryList").querySelectorAll("[data-pronounce-example]").forEach((button) => {
+    button.addEventListener("click", () =>
+      speakText(button.dataset.pronounceExample, null, state.utteranceRate)
+    );
+  });
+  $("#glossaryList").querySelectorAll("[data-collect-word]").forEach((button) => {
+    button.addEventListener("click", () =>
+      addToSrs(state.lesson.glossary[button.dataset.collectWord]).catch(handleStorageError)
+    );
   });
 }
 
